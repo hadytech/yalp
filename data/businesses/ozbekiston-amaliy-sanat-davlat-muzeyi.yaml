@@ -1,0 +1,10 @@
+name: "Özbekiston Amaliy Sanʼat Davlat Muzeyi"
+category: "diqqatga-sazovor/muzey"
+district: yakkasaroy
+address: "Rakatboşi köçasi 15/a, Toşkent"
+location:
+  lat: 41.30102
+  lng: 69.25959
+description: "Özbekiston amaliy sanʼati namunalari saqlanadigan muzey."
+status: published
+note: "Manba: OpenStreetMap node/734882527 wd:Q3330166; Wikidata Q3330166. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

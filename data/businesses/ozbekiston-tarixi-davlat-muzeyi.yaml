@@ -1,0 +1,10 @@
+name: "Özbekiston Tarixi Davlat Muzeyi"
+category: "diqqatga-sazovor/muzey"
+district: yunusobod
+address: "Şarof Raşidov köçasi 3, Toşkent"
+location:
+  lat: 41.31162
+  lng: 69.26933
+description: "Özbekiston tarixiga bağişlangan eng yirik muzeylardan biri."
+status: published
+note: "Manba: OpenStreetMap way/31974956 wd:Q1835285; Wikidata Q1835285. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

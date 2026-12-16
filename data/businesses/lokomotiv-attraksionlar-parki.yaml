@@ -1,0 +1,10 @@
+name: "Lokomotiv Attraksionlar Parki"
+category: "diqqatga-sazovor/maydon"
+district: mirzo-ulugbek
+address: "Nemata 5-ötiş köçasi 66, Toşkent"
+location:
+  lat: 41.35347
+  lng: 69.34503
+description: "Toşkentdagi attraksionlar parki."
+status: published
+note: "Manba: OpenStreetMap way/33197774. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

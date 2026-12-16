@@ -1,0 +1,10 @@
+name: "Özbekiston Qurolli Kuçlari Muzeyi"
+category: "diqqatga-sazovor/muzey"
+district: mirzo-ulugbek
+address: "Elobod, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33148
+  lng: 69.33369
+description: "Özbekiston Qurolli Kuçlari tarixi va texnikasi muzeyi."
+status: published
+note: "Manba: OpenStreetMap way/58888812. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

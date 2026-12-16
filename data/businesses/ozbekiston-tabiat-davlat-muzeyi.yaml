@@ -1,0 +1,10 @@
+name: "Özbekiston Tabiat Davlat Muzeyi"
+category: "diqqatga-sazovor/muzey"
+district: olmazor
+address: "Zarqaynar köçasi 12B, Toşkent"
+location:
+  lat: 41.32961
+  lng: 69.23879
+description: "Özbekiston tabiati va hayvonot dunyosiga bağişlangan muzey."
+status: published
+note: "Manba: OpenStreetMap way/142166237. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

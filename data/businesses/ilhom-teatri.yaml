@@ -1,0 +1,10 @@
+name: "Ilhom Teatri"
+category: "diqqatga-sazovor/teatr"
+district: shayxontohur
+address: "Paxtakor köçasi, Toşkent"
+location:
+  lat: 41.31837
+  lng: 69.26159
+description: "1976-yilda asos solingan mustaqil teatr."
+status: published
+note: "Manba: OpenStreetMap node/5599945692 wd:Q2365125; Wikidata Q2365125. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

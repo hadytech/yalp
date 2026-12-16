@@ -1,0 +1,10 @@
+name: "Toşkent Botanika Boği"
+category: "diqqatga-sazovor/maydon"
+district: mirzo-ulugbek
+address: "Oliy Himmat mahalla, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34447
+  lng: 69.31660
+description: "Toşkent şahridagi botanika boği."
+status: published
+note: "Manba: OpenStreetMap relation/2529374 wd:Q12820221; Wikidata Q12820221. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

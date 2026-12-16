@@ -1,0 +1,10 @@
+name: "Toşkent Tarixi Muzeyi"
+category: "diqqatga-sazovor/muzey"
+district: chilonzor
+address: "Rasulov köçasi, Toşkent"
+location:
+  lat: 41.30250
+  lng: 69.23846
+description: "Toşkent şahri tarixiga bağişlangan muzey."
+status: published
+note: "Manba: OpenStreetMap way/137207610. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

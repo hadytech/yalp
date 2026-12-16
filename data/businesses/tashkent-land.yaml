@@ -1,0 +1,10 @@
+name: "Tashkent Land"
+category: "diqqatga-sazovor/maydon"
+district: yunusobod
+address: "Amir Temur şoh köçasi, Toşkent"
+location:
+  lat: 41.33948
+  lng: 69.28442
+description: "Toşkentdagi attraksionlar parki."
+status: published
+note: "Manba: OpenStreetMap way/89665703. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

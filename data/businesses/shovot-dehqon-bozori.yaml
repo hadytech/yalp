@@ -1,0 +1,11 @@
+name: "Şovot Dehqon Bozori"
+city: xorazm
+category: "savdo/bozor"
+district: shovot
+address: "Al Zamahşariy köçasi, Şovot"
+location:
+  lat: 41.65805
+  lng: 60.28700
+description: "Şovot tumanidagi dehqon bozori."
+status: published
+note: "Manba: OpenStreetMap node/5573299960. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

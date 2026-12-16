@@ -1,0 +1,10 @@
+name: "Toşkent Hayvonot Boği"
+category: "diqqatga-sazovor/maydon"
+district: yunusobod
+address: "Bogişamol köçasi 232A, Toşkent"
+location:
+  lat: 41.34001
+  lng: 69.31233
+description: "Toşkent şahridagi hayvonot boği — oilaviy dam olişning mashhur joyi."
+status: published
+note: "Manba: OpenStreetMap relation/5519342 wd:Q4167605; Wikidata Q4167605. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

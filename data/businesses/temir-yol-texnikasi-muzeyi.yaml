@@ -1,0 +1,10 @@
+name: "Temir Yöl Texnikasi Muzeyi"
+category: "diqqatga-sazovor/muzey"
+district: mirobod
+address: "Turkiston köçasi 6, Toşkent"
+location:
+  lat: 41.29592
+  lng: 69.29117
+description: "Toşkentdagi temir yöl texnikasi muzeyi."
+status: published
+note: "Manba: OpenStreetMap way/135401603 wd:Q1283029; Wikidata Q1283029. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

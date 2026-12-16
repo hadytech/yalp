@@ -1,0 +1,10 @@
+name: "Özbekiston Rus Drama Teatri"
+category: "diqqatga-sazovor/teatr"
+district: mirobod
+address: "Zarafşan köçasi 24, Toşkent"
+location:
+  lat: 41.31033
+  lng: 69.27257
+description: "Toşkentdagi rus drama teatri."
+status: published
+note: "Manba: OpenStreetMap way/44865278 wd:Q21193621; Wikidata Q21193621. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."
