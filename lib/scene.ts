@@ -161,20 +161,26 @@ export function formatTemp(t: number): string {
 }
 
 /**
- * The words for the sky, in the site's Uzbek. One headline, chosen by what
- * a person looking out of the window would mention first.
+ * What the sky is doing, as a translation key (`weather.<word>`). One
+ * headline, chosen by what a person looking out of the window would
+ * mention first. The words themselves live in lib/i18n/*.ts, in all three
+ * languages; this only decides WHICH one.
  */
-export function describeScene(s: Scene): string {
+export type SkyWord =
+  | 'clear' | 'partly' | 'cloudy' | 'fog' | 'drizzle' | 'rain' | 'downpour'
+  | 'snow' | 'heavysnow' | 'thunder' | 'windy' | 'dust'
+
+export function describeScene(s: Scene): SkyWord | '' {
   if (!s.known) return ''
-  if (s.thunder) return 'Momaqaldiroq'
-  if (s.snow > 0) return s.snow >= 0.9 ? 'Qalin qor' : 'Qor'
-  if (s.rain > 0) return s.rain >= 0.9 ? 'Jala' : s.rain >= 0.5 ? 'Yömğir' : 'Yengil yömğir'
-  if (s.dust) return 'Çang-tözon'
-  if (s.fog) return 'Tuman'
-  if (s.wind === 'windy') return 'Şamolli'
-  if (s.clouds >= 0.75) return 'Bulutli'
-  if (s.clouds >= 0.35) return 'Qisman bulutli'
-  return 'Oçiq'
+  if (s.thunder) return 'thunder'
+  if (s.snow > 0) return s.snow >= 0.9 ? 'heavysnow' : 'snow'
+  if (s.rain > 0) return s.rain >= 0.9 ? 'downpour' : s.rain >= 0.5 ? 'rain' : 'drizzle'
+  if (s.dust) return 'dust'
+  if (s.fog) return 'fog'
+  if (s.wind === 'windy') return 'windy'
+  if (s.clouds >= 0.75) return 'cloudy'
+  if (s.clouds >= 0.35) return 'partly'
+  return 'clear'
 }
 
 /** One emoji for the chip. The site already uses emoji for categories. */
@@ -192,26 +198,76 @@ export function iconFor(s: Scene): string {
 }
 
 /**
- * `?scene=winter-night-snow` — look at any theme and any weather without
- * waiting for it. A preview aid and a test fixture: never stored, never
- * sent anywhere, ignored if it does not parse.
+ * Which tint the sky takes, or `null` for a clear one. The names are the
+ * keys of TINTS in lib/brand.ts and the values of `data-weather` in the CSS.
  */
-export function parsePreview(q: string): Partial<Scene> & { id?: ThemeId } | null {
-  const parts = q.toLowerCase().split(/[-,_ ]+/).filter(Boolean)
-  const season = SEASONS.find((s) => parts.includes(s))
-  const night = parts.includes('night') ? true : parts.includes('day') ? false : undefined
-  const out: Partial<Scene> = { known: true }
-  if (season) out.season = season
-  if (night !== undefined) out.night = night
-  const has = (w: string) => parts.includes(w)
-  if (has('snow')) { out.snow = 0.8; out.condition = 'snow' }
-  if (has('rain')) { out.rain = 0.7; out.condition = 'rain' }
-  if (has('storm') || has('thunder')) { out.rain = 1; out.thunder = true; out.condition = 'storm' }
-  if (has('fog')) { out.fog = true; out.condition = 'fog' }
-  if (has('dust')) { out.dust = true; out.condition = 'dust' }
-  if (has('cloudy')) { out.clouds = 0.85; out.condition ??= 'cloudy' }
-  if (has('clear') || has('sunny')) { out.clouds = 0.05; out.condition = 'clear' }
-  if (has('windy')) out.wind = 'windy'
-  if (has('breezy')) out.wind = 'breezy'
-  return season || night !== undefined || out.condition || out.wind ? out : null
+export function skyTint(s: Scene): 'cloudy' | 'fog' | 'rain' | 'snow' | 'storm' | 'dust' | null {
+  if (!s.known) return null
+  if (s.thunder) return 'storm'
+  if (s.snow > 0) return 'snow'
+  if (s.rain > 0) return 'rain'
+  if (s.dust) return 'dust'
+  if (s.fog) return 'fog'
+  return s.clouds >= 0.6 ? 'cloudy' : null
+}
+
+/**
+ * The city a page is about, from its URL alone.
+ *
+ * `/xorazm`, `/xorazm/kategoriya/…` and `/xorazm/<district>/…` are
+ * Khorezm; the search page names its city in `?shahar=`; everything else
+ * is the default. Pages whose city is not in the path (a business, a
+ * district) tell the app themselves after they load.
+ */
+export function sceneCityFromRoute(
+  path: string,
+  query: Record<string, unknown>,
+  citySlugs: string[],
+  defaultSlug: string,
+): string {
+  const first = path.split('/').filter(Boolean)[0]
+  if (first && citySlugs.includes(first)) return first
+  if (path === '/qidiruv') {
+    const q = Array.isArray(query.shahar) ? query.shahar[0] : query.shahar
+    if (typeof q === 'string' && citySlugs.includes(q)) return q
+  }
+  return defaultSlug
+}
+
+/** A visitor's day/night choice: held until the sun next changes sides. */
+export interface Override { t: 'dark' | 'light'; until: number }
+
+/** The stored value, if it is a well-formed choice that has not lapsed. */
+export function activeOverride(raw: string | null, now: number): Override | null {
+  if (!raw) return null
+  try {
+    const v = JSON.parse(raw) as Partial<Override> | null
+    if (v && typeof v === 'object' && (v.t === 'dark' || v.t === 'light') && typeof v.until === 'number' && v.until > now) {
+      return v as Override
+    }
+  } catch { /* not ours */ }
+  return null
+}
+
+export const makeOverride = (night: boolean, until: Date): Override => ({ t: night ? 'dark' : 'light', until: until.getTime() })
+
+/**
+ * Lay a `?scene=` preview over the real scene. Anything the preview does
+ * not mention stays as it was; the theme id is recomputed from the result.
+ */
+export function applyPreview(scene: Scene, p: Partial<Scene> | null): Scene {
+  if (!p) return scene
+  const merged = { ...scene, ...p, known: true } as Scene
+  // Weather the preview did not name is weather it wants gone: "winter-night"
+  // alone should show a clear winter night, not tonight's drizzle.
+  if (p.condition !== undefined) {
+    if (p.rain === undefined) merged.rain = 0
+    if (p.snow === undefined) merged.snow = 0
+    if (p.thunder === undefined) merged.thunder = false
+    if (p.fog === undefined) merged.fog = false
+    if (p.dust === undefined) merged.dust = false
+    if (p.clouds === undefined) merged.clouds = p.condition === 'cloudy' ? 0.85 : p.condition === 'clear' ? 0.05 : Math.max(merged.clouds, 0.7)
+  }
+  merged.id = `${merged.season}-${merged.night ? 'night' : 'day'}` as ThemeId
+  return merged
 }

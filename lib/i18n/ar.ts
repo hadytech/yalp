@@ -1,0 +1,25 @@
+import type { uz } from './uz'
+
+export const ar: Record<keyof typeof uz, string> = {
+  'weather.clear': 'صافٍ',
+  'weather.partly': 'غائم جزئيًا',
+  'weather.cloudy': 'غائم',
+  'weather.fog': 'ضباب',
+  'weather.drizzle': 'مطر خفيف',
+  'weather.rain': 'مطر',
+  'weather.downpour': 'مطر غزير',
+  'weather.snow': 'ثلج',
+  'weather.heavysnow': 'ثلوج كثيفة',
+  'weather.thunder': 'عاصفة رعدية',
+  'weather.windy': 'رياح',
+  'weather.dust': 'غبار',
+  'weather.now': 'الآن في {city}',
+  'weather.feels': 'يبدو كأنه {temp}',
+  'weather.wind': 'الرياح {speed} كم/س',
+  'weather.credit': 'بيانات الطقس',
+  'clock.verified': 'ساعة جهازك تطابق وقت الشبكة',
+  'theme.toggle': 'التبديل بين النهار والليل',
+  'theme.toggleNow': 'الآن: {mode}',
+  'theme.day': 'نهار',
+  'theme.night': 'ليل',
+}

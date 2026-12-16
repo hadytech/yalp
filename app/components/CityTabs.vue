@@ -17,6 +17,7 @@ defineProps<{
   /** Where each city's feed lives. `/` for the default one. */
   hrefFor: (slug: string) => string
 }>()
+
 </script>
 
 <template>
@@ -33,7 +34,7 @@ defineProps<{
       :aria-current="c.slug === current ? 'page' : undefined"
     >
       {{ c.name }}
-      <span v-if="c.count" class="ml-1 text-xs text-muted tabular-nums">{{ c.count }}</span>
+      <span v-if="c.count" class="ms-1 text-xs text-muted tabular-nums">{{ c.count }}</span>
       <!-- The underline is the whole indicator. A filled pill would read
            as a button you press rather than the tab you are on. -->
       <span

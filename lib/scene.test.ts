@@ -1,7 +1,7 @@
 import { describe, it, expect } from 'vitest'
 import {
   seasonOf, interpretCode, windOf, sceneFor, formatTemp, describeScene, iconFor,
-  parsePreview, THEME_IDS, DUST_THRESHOLD, type Weather,
+  THEME_IDS, DUST_THRESHOLD, type Weather,
 } from './scene'
 
 const at = (iso: string) => new Date(`${iso}:00+05:00`)
@@ -114,18 +114,28 @@ describe('words and icons', () => {
     expect(formatTemp(-0.2)).toBe('0°C')
     expect(formatTemp(0)).toBe('0°C')
   })
-  it('describes the sky in the site\'s orthography', () => {
-    expect(describeScene(sc({ code: 0 }))).toBe('Oçiq')
-    expect(describeScene(sc({ code: 2, cloud: 50 }))).toBe('Qisman bulutli')
-    expect(describeScene(sc({ code: 3, cloud: 100 }))).toBe('Bulutli')
-    expect(describeScene(sc({ code: 61 }))).toBe('Yengil yömğir')
-    expect(describeScene(sc({ code: 65 }))).toBe('Jala')
-    expect(describeScene(sc({ code: 73 }))).toBe('Qor')
-    expect(describeScene(sc({ code: 75 }))).toBe('Qalin qor')
-    expect(describeScene(sc({ code: 45 }))).toBe('Tuman')
-    expect(describeScene(sc({ code: 95 }))).toBe('Momaqaldiroq')
-    expect(describeScene(sc({ wind: 40 }))).toBe('Şamolli')
-    expect(describeScene(sc({ dust: 300 }))).toBe('Çang-tözon')
+  it('names the sky', () => {
+    expect(describeScene(sc({ code: 0 }))).toBe('clear')
+    expect(describeScene(sc({ code: 2, cloud: 50 }))).toBe('partly')
+    expect(describeScene(sc({ code: 3, cloud: 100 }))).toBe('cloudy')
+    expect(describeScene(sc({ code: 61 }))).toBe('drizzle')
+    expect(describeScene(sc({ code: 63 }))).toBe('rain')
+    expect(describeScene(sc({ code: 65 }))).toBe('downpour')
+    expect(describeScene(sc({ code: 73 }))).toBe('snow')
+    expect(describeScene(sc({ code: 75 }))).toBe('heavysnow')
+    expect(describeScene(sc({ code: 45 }))).toBe('fog')
+    expect(describeScene(sc({ code: 95 }))).toBe('thunder')
+    expect(describeScene(sc({ wind: 40 }))).toBe('windy')
+    expect(describeScene(sc({ dust: 300 }))).toBe('dust')
+  })
+  it('every word it can return has text in all three languages', () => {
+    const words = ['clear', 'partly', 'cloudy', 'fog', 'drizzle', 'rain', 'downpour', 'snow', 'heavysnow', 'thunder', 'windy', 'dust']
+    for (const w of words) for (const [l, d] of Object.entries({ uz, en, ar })) expect((d as Record<string, string>)[`weather.${w}`], `${l}:${w}`).toBeTruthy()
+  })
+  it('the Uzbek words are in the site\'s orthography', () => {
+    expect(uz['weather.clear']).toBe('Oçiq')
+    expect(uz['weather.rain']).toBe('Yömğir')
+    expect(uz['weather.dust']).toBe('Çang-tözon')
   })
   it('says nothing when it does not know', () => {
     expect(describeScene(sceneFor({ at: at('2026-07-01T12:00'), ...TASH, weather: null }))).toBe('')
@@ -146,5 +156,99 @@ describe('?scene= preview', () => {
   it('ignores nonsense', () => {
     expect(parsePreview('banana')).toBeNull()
     expect(parsePreview('')).toBeNull()
+  })
+})
+
+import { uz } from './i18n/uz'
+import { en } from './i18n/en'
+import { ar } from './i18n/ar'
+import { skyTint, sceneCityFromRoute, activeOverride, makeOverride } from './scene'
+import { parsePreview } from './scene-preview'
+
+describe('skyTint', () => {
+  const sc = (w: Partial<Weather>) => sceneFor({ at: at('2026-07-01T12:00'), ...TASH, weather: { ...base, ...w } })
+  it('picks the most dramatic thing in the sky', () => {
+    expect(skyTint(sc({ code: 95 }))).toBe('storm')
+    expect(skyTint(sc({ code: 73 }))).toBe('snow')
+    expect(skyTint(sc({ code: 63 }))).toBe('rain')
+    expect(skyTint(sc({ dust: 400 }))).toBe('dust')
+    expect(skyTint(sc({ code: 45 }))).toBe('fog')
+    expect(skyTint(sc({ code: 3, cloud: 100 }))).toBe('cloudy')
+  })
+  it('a clear sky has no tint, and neither does not knowing', () => {
+    expect(skyTint(sc({ code: 0, cloud: 5 }))).toBeNull()
+    expect(skyTint(sceneFor({ at: at('2026-07-01T12:00'), ...TASH, weather: null }))).toBeNull()
+  })
+})
+
+describe('which city a URL is about', () => {
+  const cities = ['toshkent', 'xorazm']
+  const city = (p: string, q: Record<string, unknown> = {}) => sceneCityFromRoute(p, q, cities, 'toshkent')
+  it('a city in the path wins', () => {
+    expect(city('/xorazm')).toBe('xorazm')
+    expect(city('/xorazm/kategoriya/talim')).toBe('xorazm')
+    expect(city('/xorazm/xiva-shahri/diqqatga-sazovor')).toBe('xorazm')
+  })
+  it('the default city, and the pages that do not name one', () => {
+    expect(city('/')).toBe('toshkent')
+    expect(city('/kategoriya/talim')).toBe('toshkent')
+    expect(city('/b/chorsu-bozori')).toBe('toshkent')
+    expect(city('/tuman/xiva-shahri')).toBe('toshkent') // the page itself corrects this
+  })
+  it('search names its city in the query', () => {
+    expect(city('/qidiruv', { shahar: 'xorazm' })).toBe('xorazm')
+    expect(city('/qidiruv', { shahar: ['xorazm'] })).toBe('xorazm')
+    expect(city('/qidiruv', { shahar: 'hamma' })).toBe('toshkent')
+    expect(city('/qidiruv', { shahar: 'atlantis' })).toBe('toshkent')
+  })
+  it('a path that merely starts with a city name is not that city', () => {
+    expect(city('/xorazmiy')).toBe('toshkent')
+  })
+})
+
+describe('manual day/night choice', () => {
+  const now = at('2026-07-01T12:00').getTime()
+  it('is honoured until it lapses', () => {
+    const o = makeOverride(true, new Date(now + 1000))
+    expect(activeOverride(JSON.stringify(o), now)).toEqual(o)
+    expect(activeOverride(JSON.stringify(o), now + 2000)).toBeNull()
+  })
+  it('round-trips both directions', () => {
+    expect(makeOverride(true, new Date(5)).t).toBe('dark')
+    expect(makeOverride(false, new Date(5)).t).toBe('light')
+  })
+  it('ignores anything that is not a choice', () => {
+    for (const bad of [null, '', 'dark', '{', '[]', '{"t":"blue","until":9e15}', '{"t":"dark"}']) {
+      expect(activeOverride(bad, now), String(bad)).toBeNull()
+    }
+  })
+})
+
+import { applyPreview } from './scene'
+
+describe('applyPreview', () => {
+  const real = sceneFor({ at: at('2026-12-16T12:00'), ...TASH, weather: { ...base, code: 61 } }) // drizzle
+  it('no preview leaves the scene alone', () => {
+    expect(applyPreview(real, null)).toBe(real)
+  })
+  it('a season and a time recompute the theme id', () => {
+    const s = applyPreview(real, parsePreview('summer-night'))
+    expect(s.id).toBe('summer-night')
+    expect(s.season).toBe('summer')
+    expect(s.night).toBe(true)
+  })
+  it('naming a weather replaces the real one', () => {
+    const s = applyPreview(real, parsePreview('winter-night-snow'))
+    expect(s.snow).toBeGreaterThan(0)
+    expect(s.rain).toBe(0) // tonight's drizzle is gone
+    expect(s.id).toBe('winter-night')
+  })
+  it('a preview that names only a time keeps the real weather', () => {
+    const s = applyPreview(real, parsePreview('night'))
+    expect(s.rain).toBeGreaterThan(0)
+    expect(s.night).toBe(true)
+  })
+  it('previews are always "known", so the effects show', () => {
+    expect(applyPreview(sceneFor({ at: at('2026-07-01T12:00'), ...TASH, weather: null }), parsePreview('storm')).known).toBe(true)
   })
 })

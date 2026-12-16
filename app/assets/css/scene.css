@@ -1,0 +1,176 @@
+/**
+ * The sky behind the page, and what is in it.
+ *
+ * Colours come from themes.css (generated from lib/brand.ts and tested for
+ * contrast); this file is only shapes and motion. Everything here sits
+ * BEHIND the content (z-index -1) and the content column carries its own
+ * mostly-opaque background (the "veil"), so no weather can make text
+ * unreadable — that is what lib/brand.test.ts proves.
+ *
+ * Every animation is switched off under prefers-reduced-motion.
+ */
+
+/* Registered, so the sky can fade between seasons, day and night, and
+   between the two cities' weather when the tab changes, instead of snapping. */
+@property --sky-a { syntax: '<color>'; inherits: true; initial-value: #CDEFE3; }
+@property --sky-b { syntax: '<color>'; inherits: true; initial-value: #F6F9F7; }
+@property --tint { syntax: '<color>'; inherits: true; initial-value: transparent; }
+@property --tint-amount { syntax: '<percentage>'; inherits: true; initial-value: 0%; }
+
+:root {
+  transition: --sky-a 1.4s ease, --sky-b 1.4s ease, --tint 1.4s ease, --tint-amount 1.4s ease;
+}
+
+.scene {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  --cloud: rgba(255, 255, 255, 0.62);
+}
+:root[data-theme="dark"] .scene { --cloud: rgba(130, 150, 185, 0.2); }
+:root[data-weather="rain"] .scene,
+:root[data-weather="storm"] .scene { --cloud: rgba(112, 124, 140, 0.55); }
+:root[data-theme="dark"][data-weather="rain"] .scene,
+:root[data-theme="dark"][data-weather="storm"] .scene { --cloud: rgba(40, 50, 68, 0.6); }
+:root[data-weather="snow"] .scene { --cloud: rgba(226, 234, 244, 0.7); }
+:root[data-theme="dark"][data-weather="snow"] .scene { --cloud: rgba(110, 126, 152, 0.34); }
+
+.scene-sky {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--sky-a) calc(100% - var(--tint-amount)), var(--tint)),
+    color-mix(in srgb, var(--sky-b) calc(100% - var(--tint-amount)), var(--tint))
+  );
+}
+
+/* ---- the sun */
+.scene-sun {
+  position: absolute;
+  top: -14vmin;
+  right: -10vmin;
+  width: 60vmin;
+  height: 60vmin;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(255, 238, 178, 0.95) 0 13%,
+    rgba(255, 216, 124, 0.55) 14% 28%,
+    rgba(255, 202, 96, 0.2) 29% 52%,
+    transparent 70%
+  );
+  transition: opacity 1.2s ease;
+  animation: sun-breathe 10s ease-in-out infinite;
+}
+:root[data-season="winter"] .scene-sun {
+  background: radial-gradient(circle, rgba(255, 250, 235, 0.9) 0 12%, rgba(235, 244, 255, 0.5) 13% 28%, rgba(220, 235, 255, 0.18) 29% 52%, transparent 70%);
+}
+:root[data-season="autumn"] .scene-sun {
+  background: radial-gradient(circle, rgba(255, 226, 160, 0.92) 0 13%, rgba(255, 190, 110, 0.5) 14% 28%, rgba(255, 170, 90, 0.18) 29% 52%, transparent 70%);
+}
+@keyframes sun-breathe { 50% { transform: scale(1.06); } }
+
+/* ---- the moon: a crescent, made of one shadow */
+.scene-moon {
+  position: absolute;
+  top: 9vmin;
+  right: 14vmin;
+  width: clamp(56px, 10vmin, 120px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  box-shadow: inset -2.2vmin -0.4vmin 0 0 #f4efd8, 0 0 5vmin rgba(244, 239, 216, 0.22);
+  transition: opacity 1.2s ease;
+}
+
+/* ---- clouds: soft blurred shapes, drifting */
+.scene-cloud {
+  position: absolute;
+  left: 0;
+  width: 40vmin;
+  height: 12vmin;
+  border-radius: 50%;
+  background: var(--cloud);
+  filter: blur(2.4vmin);
+  animation: cloud-drift linear infinite;
+  will-change: transform;
+}
+.scene-cloud::before,
+.scene-cloud::after {
+  content: '';
+  position: absolute;
+  border-radius: 50%;
+  background: inherit;
+}
+.scene-cloud::before { width: 55%; height: 140%; left: 12%; top: -45%; }
+.scene-cloud::after { width: 42%; height: 120%; left: 50%; top: -30%; }
+@keyframes cloud-drift {
+  from { transform: translateX(-55vmin); }
+  to { transform: translateX(calc(100vw + 20vmin)); }
+}
+
+/* ---- fog */
+.scene-fog {
+  position: absolute;
+  inset: 28% -20% 0 -20%;
+  background: linear-gradient(to bottom, transparent, rgba(220, 226, 232, 0.6) 45%, rgba(220, 226, 232, 0.35) 75%, transparent);
+  filter: blur(3vmin);
+  animation: fog-shift 26s ease-in-out infinite alternate;
+}
+:root[data-theme="dark"] .scene-fog {
+  background: linear-gradient(to bottom, transparent, rgba(110, 124, 142, 0.4) 45%, rgba(110, 124, 142, 0.22) 75%, transparent);
+}
+@keyframes fog-shift { from { transform: translateX(-4%); } to { transform: translateX(4%); } }
+
+/* ---- dust: a warm haze over everything */
+.scene-haze {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(ellipse at 72% 18%, rgba(214, 178, 124, 0.5), transparent 60%),
+    linear-gradient(to bottom, rgba(196, 156, 100, 0.3), rgba(160, 118, 66, 0.26));
+  animation: haze-shift 18s ease-in-out infinite alternate;
+}
+:root[data-theme="dark"] .scene-haze {
+  background:
+    radial-gradient(ellipse at 72% 18%, rgba(140, 108, 66, 0.4), transparent 60%),
+    linear-gradient(to bottom, rgba(110, 82, 48, 0.3), rgba(80, 58, 34, 0.26));
+}
+@keyframes haze-shift { from { transform: translateX(-2%) scale(1.02); } to { transform: translateX(2%) scale(1.04); } }
+
+/* ---- lightning: irregular, like the real thing */
+.scene-flash {
+  position: absolute;
+  inset: 0;
+  background: #fff;
+  opacity: 0;
+  animation: lightning 9s linear infinite;
+}
+:root[data-theme="dark"] .scene-flash { background: #cfdcff; }
+@keyframes lightning {
+  0%, 86%, 88.5%, 91.5%, 100% { opacity: 0; }
+  87% { opacity: 0.55; }
+  89% { opacity: 0.18; }
+  90% { opacity: 0.7; }
+}
+
+/* ---- the particle canvas sits above the content but never takes a click */
+.scene-particles {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  pointer-events: none;
+}
+
+/* ---- the content veil: how much of the sky the page lets through */
+.veil-main { background-color: color-mix(in srgb, var(--canvas) var(--veil-main), transparent); }
+.veil-rail { background-color: color-mix(in srgb, var(--canvas) var(--veil-rail), transparent); }
+
+@media (prefers-reduced-motion: reduce) {
+  .scene-sun, .scene-cloud, .scene-fog, .scene-haze, .scene-flash { animation: none; }
+  .scene-flash { display: none; }
+  .scene-cloud { transform: translateX(var(--rest, 30vw)); }
+  :root { transition: none; }
+}

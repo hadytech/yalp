@@ -27,6 +27,8 @@ export default defineEventHandler(() => ({
     slug: c.slug,
     name: c.name,
     default: c.default ?? false,
+    // Where the weather and the sun are measured (data/cities.yaml).
+    center: c.center,
     districts: catalog.districts
       .filter((d) => d.city === c.slug)
       .map((d) => ({ slug: d.slug, name: d.name })),

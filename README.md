@@ -330,6 +330,78 @@ is a banner, and a banner squeezed into a 44px square is a smudge.
   slug to `REJECTED` in `scripts/logos.ts` if one is wrong, so the next
   run does not bring it back.
 
+## Seasons, weather and the sky
+
+The page wears one of **eight themes** — four seasons, each by day and by
+night — and a sky that follows the real weather in the city you are
+looking at.
+
+| | Decided by |
+|---|---|
+| **Season** (spring, summer, autumn, winter) | The calendar, in meteorological blocks: December–February is winter |
+| **Day or night** | Where the sun is, computed from the date and the city's coordinates ([`lib/sun.ts`](lib/sun.ts)) — not the device's colour preference, and not a clock hour |
+| **The sky and what falls from it** | Open-Meteo weather for **Tashkent** and **Urgench** |
+
+Spring is the original mint identity; summer is gold on cream, autumn
+burgundy on paper, winter steel blue on frost, each with its own night.
+There is **no theme menu**. The only manual control is the sun/moon switch:
+it holds the opposite until the sun next changes sides, then lets go by
+itself; a second tap hands control back at once.
+
+**Switching tabs re-themes the page.** Each city has its own sun and its
+own weather, so Toshkent can be snowing in daylight while Xorazm is a clear
+night; the tab you are on decides which one the page wears. (Urgench's
+sunrise is about 35 minutes after Tashkent's.)
+
+What the weather does: clear days show a sun, clear nights a moon and
+twinkling stars; cloud cover draws drifting clouds; rain, snow, fog and
+thunderstorms (with lightning) change the sky and send things falling;
+strong wind blows leaves in autumn, petals in spring and seeds in summer,
+with wind lines on any windy day; and a dusty day (mineral dust above
+80 μg/m³) gets a warm haze and drifting specks. The temperature, in °C,
+sits beside the switch.
+
+```bash
+npm run themes      # regenerate app/assets/css/themes.css from lib/brand.ts
+```
+
+Preview anything without waiting for it — `?scene=` (never stored, never
+sent anywhere):
+
+```
+/?scene=winter-night-snow      /xorazm?scene=summer-day-dust
+/?scene=autumn-day-windy       /?scene=spring-night-storm
+```
+
+### How it stays readable
+Weather never changes the palette; it changes the sky *behind* the page,
+and the page keeps a mostly opaque veil over it. `lib/brand.test.ts` tries
+every theme against every sky and every weather tint at the most
+transparent veil the page uses and requires WCAG AA for text, muted text
+and the accent — a colour change that breaks readability fails the build.
+
+### Where the data comes from
+[Open-Meteo](https://open-meteo.com) (open source, no key, CC BY 4.0), asked by
+**the server**, not the browser: visitors' addresses never reach a weather
+service, the free tier sees one request per ten minutes however many people
+visit, and the Content Security Policy stays as strict as before. If the
+service is down the last good answer is served for up to three hours; with
+none at all the page keeps the season and daylight, which it works out for
+itself, and simply shows no weather.
+
+### The clock
+The top bar shows the time **only while the device clock agrees with network
+time**. The browser asks `/api/time`, assumes the reply spent half the round
+trip travelling each way, and shows the time only if the two clocks are
+within 20 seconds ([`lib/clock.ts`](lib/clock.ts)). A phone with a wrong
+clock shows nothing rather than a confident wrong time; so does a failed
+check. It is the device's own local time, in its own 12/24-hour habit.
+
+`lib/boot-theme.ts` is the few hundred bytes of inline script that picks
+season and day/night before the first paint. It carries its own copy of the
+sunrise equation, and `lib/boot-theme.test.ts` runs it against the real
+implementation over 1,152 dates, times and cities so the two cannot drift.
+
 ## Near me
 
 The search page can sort by distance. Geolocation is requested only on an

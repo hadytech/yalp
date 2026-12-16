@@ -6,6 +6,9 @@ const config = useRuntimeConfig()
 const asset = useAssetUrl()
 const { data: b } = await useFetch(`/api/business/${route.params.slug}`)
 
+// A business belongs to one city, and the sky should be that city's.
+useSceneCity(() => b.value?.city)
+
 if (!b.value) throw createError({ statusCode: 404, statusMessage: 'Joy topilmadi' })
 
 const DAY_LABELS: Record<string, string> = {

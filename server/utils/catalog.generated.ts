@@ -3214,6 +3214,10 @@ export const CATALOG: {
         "lngMin": 69.1,
         "lngMax": 69.55
       },
+      "center": {
+        "lat": 41.2995,
+        "lng": 69.2401
+      },
       "default": true
     },
     {
@@ -3224,6 +3228,10 @@ export const CATALOG: {
         "latMax": 42.2,
         "lngMin": 59.9,
         "lngMax": 61.6
+      },
+      "center": {
+        "lat": 41.55,
+        "lng": 60.6333
       }
     }
   ],

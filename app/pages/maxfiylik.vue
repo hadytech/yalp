@@ -116,6 +116,19 @@ const REPO = 'https://github.com/hadytech/yalp'
           taşlandi.
         </li>
         <li>Tahlil ölçagiçi sozlanmagan; sozlansa, u bu sahifada aytiladi.</li>
+        <li>
+          Havo maʼlumoti Open-Meteo'dan (oçiq manba) olinadi — lekin brauzeringiz
+          emas, serverimiz söraydi, şuning uçun Open-Meteo sizning manzilingizni
+          körmaydi. Faqat Toşkent va Urganç uçun, har 10 daqiqada bir marta.
+        </li>
+        <li>
+          Yuqoridagi soat qurilmangiz vaqtini serverimiz vaqti bilan solişturadi;
+          ikkisi mos kelmasa, soat körsatilmaydi. Heç narsa saqlanmaydi.
+        </li>
+        <li>
+          Kunduz yoki tun tanlovingiz faqat brauzeringizda saqlanadi, serverga
+          yuborilmaydi va quyoş çiqqanda yoki botganda özi öçadi.
+        </li>
         <li>Cookie faqat ikkita, ikkovi ham özimizning: biri şarh muallifi uçun, ikkinçisi hisobga kirsangiz sessiya uçun. Heç biri saytlar orasida kuzatmaydi.</li>
       </ul>
     </section>
