@@ -412,22 +412,86 @@ ranking the whole directory by how far away it is.
 
 ## Map
 
-MapLibre + a self-hosted PMTiles archive. No API key, no tile server, no
-per-request cost.
+The home page is a map (`app/components/AppMap.vue`, MapLibre). The same
+component serves four jobs, chosen by props:
 
-```bash
-BUILD=20260901 npm run tiles      # extracts a Toshkent slice, ~tens of MB
-npm run vendor:glyphs             # optional: serve label fonts yourself
-```
+| where | `mode` | what it draws |
+| --- | --- | --- |
+| `/`, `/xorazm` | `city` | the city's places as 3D icons, logos as round badges, metro, route ends |
+| `/ozbekiston`, `/xarita` away from the two cities | `country` | regions, districts, rivers, lakes, the Aral Sea, peaks, hills, waterfalls |
+| a place page, search results | `plain` + `pin` / `markers` | only the basemap and the pins |
 
-The archive is gitignored — it would eat the repo budget. Build it locally
-for development, or attach it to a GitHub Release and point
-`NUXT_PUBLIC_PMTILES_URL` at that asset.
+**Basemap.** Satellite by default (Esri World Imagery plus its place-name
+layer), with a switch to OpenStreetMap's street map. Both are raster tiles
+fetched from those servers by the visitor's browser, so there is no tile
+archive to host and no key; the privacy page says so, and the CSP allows
+exactly those two hosts. Esri's terms apply to the imagery: it is shown with
+its required credit, and anyone running this at scale should read them. If
+the satellite server is slow or blocked the map falls back to the street
+layer by itself.
 
-The map is strictly opt-in: MapLibre is 264KB gzipped, more than triple
-the rest of a business page, so nothing loads until the visitor taps
-"Xaritani körsatiş". Every failure path falls back to a plain
-OpenStreetMap link that works with no JavaScript at all.
+**Speed.** The data files (`public/geo/places-<city>.json`, a few KB) are
+fetched while the map library downloads; 3D icons load when a layer first
+asks for one; logos are drawn only for what is in view and only once zoomed
+in (`BADGE_ZOOM`); the satellite place names are switched on after the first
+picture. Nothing loads until the map is on screen.
+
+**Layers.** Eight buttons down the right (`lib/mapgroups.ts`): public
+transport, universities and colleges, schools, kindergartens, markets and
+supermarkets, food chains, coffee shops, mosques. A place belongs to a layer
+by its category (and, for chains, its name); adding a place needs no change
+here. `npm run places` rebuilds the per-city point files.
+
+**Icons.** 3D, from Microsoft's Fluent Emoji (MIT), downloaded by
+`npm run icons` into `public/icons3d/` (WebP, ~3 KB each, licence kept next
+to them). `<Icon3d name="bus">` also takes the emoji the data uses.
+
+### Sharing and finding a location
+
+`lib/geoshare.ts` turns what someone pastes into a point — decimal degrees,
+degrees-minutes-seconds, hemisphere letters, and links from Google, Yandex,
+OpenStreetMap, 2GIS, Apple Maps, a `geo:` URI or yalp itself — and a point
+into links. `/xarita?ll=41.3111,69.2797&z=16&n=Name` is the whole message: no
+server stores it. Tap the map to drop a pin and share it; paste anything in
+the search box and it answers with the spot. Short links (`maps.app.goo.gl`)
+carry no coordinates and need a request to a third party, so the page asks
+for the coordinates instead of guessing.
+
+### The whole country
+
+`npm run uzbekistan` builds four files in `public/geo/` from OpenStreetMap
+downloads (kept out of the repository because they are tens of MB): 14
+regions, their districts and cities, and the natural features. District
+shapes come from the best source available — the detailed outlines already
+in `districts.json` for Tashkent and Khorezm, OpenStreetMap where it was
+downloaded in full, otherwise geoBoundaries (CC BY 3.0 IGO, 2020 outlines,
+so a district created since then has a name but no shape). Names and ids
+are OpenStreetMap's. Regional population is the Statistics Agency's figure
+for 1 October 2026 (`data/osm/uz-region-population.json`); a district shows a
+population only where there is a figure from 2020 or later — most do not.
+Sirdaryo carries "Turon" as the proposed new name (2 December 2026, not yet
+law), not as its name.
+
+### Distance and travel time
+
+`lib/eta.ts` estimates distance and door-to-door time on foot, by bike, car,
+bus, train and plane between any two points. There is no routing server and
+none is wanted — sending a visitor's route to a third party for every
+question is a privacy cost this site has refused elsewhere. The estimate is
+made over a skeleton of the main roads, the railway and the airports, each
+with a named speed and curve factor at the top of the file, and a street
+estimate for short trips. It knows nothing of traffic, roadworks, border
+queues or timetables, and says so beside the numbers.
+
+### Khorezm routes
+
+The regional transport department's tender notices list each route's number
+and its two ends. `npm run xorazm` finds those ends on the map by matching
+names against OpenStreetMap, Wikidata and the directory's own listings
+(unmatched ends go to `data/osm/xorazm-unmatched.txt` for a person to fix —
+they are never guessed) and builds a two-stop-per-route network for the trip
+planner, with a longer walking allowance and a notice that only the ends are
+known.
 
 ## Identity
 
@@ -573,6 +637,43 @@ different addresses.
 Categories like barber shops are deliberately empty: there is no public
 record to seed them from, and inventing entries would be worse than an
 empty category.
+
+## Rate limits
+
+Two layers, for two different jobs.
+
+**Daily caps on writing** (`server/utils/ratelimit.ts`, counted in Postgres):
+reviews, reports, submissions, ownership requests and magic links, per author
+and per network. Exact, they survive a cold start, and they are what stops
+spam over a day.
+
+**A per-minute limit on every request that reaches the server**
+(`server/middleware/ratelimit.ts`, rules in `lib/ratelimit-core.ts`): all of
+`/api`, plus `/sitemap.xml` and `/robots.txt`. A token bucket per client per
+kind of endpoint:
+
+| class | per minute | endpoints |
+| --- | --- | --- |
+| sensitive | 6 | `/api/auth/request` (sends email), `/api/admin/session` (the admin token) |
+| resolve-link | 10 | `/api/resolve-link` (fetches a URL the caller chose) |
+| weather | 30 | `/api/weather` (reaches a third party when the cache is cold) |
+| write | 20 | every POST/PUT/PATCH/DELETE, `/api/owner/*`, admin writes |
+| db-read | 90 | reviews, business, ratings, `/api/auth/me` |
+| read | 120 | facets, list, time, locale |
+| default | 60 | the sitemap, robots.txt, and any route nobody classified |
+
+A route nobody classified is limited, never free. A refused request gets
+`429` with `Retry-After`; every answer carries `X-RateLimit-Limit`,
+`-Remaining` and `-Reset`. The client is a daily pseudonym of its address
+(`lib/privacy.ts`) — the address is not stored or logged.
+
+The buckets live in memory, so on a serverless host the limit is per running
+instance: a burst from one client is stopped, one spread across many instances
+gets somewhat more than the figure above. That is deliberate. A shared counter
+would put a database or cache write on every request, which costs more than
+the abuse it prevents; the exact limits are the daily caps. A request with no
+address (the build prerendering) and a genuine loopback connection with no
+proxy header (a developer's machine, the CI browser tests) are not counted.
 
 ## Reviews
 

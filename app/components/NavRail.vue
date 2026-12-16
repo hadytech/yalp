@@ -30,8 +30,10 @@ const LINKS = computed(() => [
 <template>
   <!-- Wide screens: a sticky rail. -->
   <nav v-if="variant === 'rail'" class="flex flex-col gap-1" :aria-label="t('nav.main')">
+    <!-- One search box, one add button: the rail keeps the better of each. The links are only the two views. -->
+    <SideSearch class="mb-2 px-1" />
     <NuxtLink
-      v-for="l in LINKS"
+      v-for="l in LINKS.slice(0, 2)"
       :key="l.to"
       :to="l.to"
       class="group flex items-center gap-4 rounded-pill px-3.5 py-2.5 text-lg
@@ -42,15 +44,6 @@ const LINKS = computed(() => [
       <span>{{ t(l.label) }}</span>
     </NuxtLink>
 
-    <NuxtLink
-      v-if="loaded && enabled"
-      to="/kirish"
-      class="flex items-center gap-4 rounded-pill px-3.5 py-2.5 text-lg hover:bg-raised"
-      active-class="font-bold"
-    >
-      <Icon3d name="user" :size="28" />
-      <span class="truncate">{{ user ? user.name : t('nav.signIn') }}</span>
-    </NuxtLink>
 
     <NuxtLink
       to="/qoshish"

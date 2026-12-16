@@ -86,6 +86,15 @@
 html {
   -webkit-text-size-adjust: 100%;
   background: var(--canvas);
+  /* Scrolling something into view (a focused field, an anchor, a test) must
+     leave it clear of the bars that are fixed to the screen: the phone's
+     header above and its tab bar below. Without this a field scrolled "into
+     view" can sit exactly behind the tab bar, and a tap there hits the bar. */
+  scroll-padding-top: 4.5rem;
+  scroll-padding-bottom: 6rem;
+}
+@media (min-width: 1024px) {
+  html { scroll-padding-top: 1rem; scroll-padding-bottom: 1rem; }
 }
 
 body { font-feature-settings: "cv11"; }

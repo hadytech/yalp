@@ -234,7 +234,18 @@ useHead({
 
     <section class="mt-6">
       <h2 class="font-semibold mb-2">{{ t('biz.onMap') }}</h2>
-      <MapView :markers="[{ lat: b.location.lat, lng: b.location.lng, name: b.name }]" height="16rem" />
+      <div class="relative h-72 overflow-hidden rounded-soft border border-line">
+        <ClientOnly>
+          <LazyAppMap
+            plain city="toshkent" mode="city" :zoom="16"
+            :bbox="[b.location.lng - 0.3, b.location.lat - 0.3, b.location.lng + 0.3, b.location.lat + 0.3]"
+            :center="[b.location.lng, b.location.lat]"
+            :pin="{ lat: b.location.lat, lng: b.location.lng }"
+          />
+          <template #fallback><div class="absolute inset-0 bg-raised" /></template>
+        </ClientOnly>
+      </div>
+      <LazyShareLocation hydrate-on-visible class="mt-3" :point="{ lat: b.location.lat, lng: b.location.lng }" :label="b.name" />
     </section>
 
     <LazyTransitNear hydrate-on-visible :slug="b.slug" :lat="b.location.lat" :lng="b.location.lng" :city="b.city" />

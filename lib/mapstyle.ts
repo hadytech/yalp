@@ -35,7 +35,8 @@ export function baseStyle(initial: Basemap = 'satellite') {
     layers: [
       { id: 'osm', type: 'raster' as const, source: 'osm', layout: { visibility: sat ? 'none' as const : 'visible' as const } },
       { id: 'sat', type: 'raster' as const, source: 'sat', layout: { visibility: sat ? 'visible' as const : 'none' as const } },
-      { id: 'names', type: 'raster' as const, source: 'names', layout: { visibility: sat ? 'visible' as const : 'none' as const } },
+      // The labels start hidden and are switched on after the picture has drawn (AppMap).
+      { id: 'names', type: 'raster' as const, source: 'names', layout: { visibility: 'none' as const } },
     ],
   }
 }

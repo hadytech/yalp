@@ -294,7 +294,7 @@ await page.goto(`${ORIGIN}/qoshish`, { waitUntil: 'networkidle' })
 await page.waitForTimeout(500)
 // Everything below the first field is hidden until there is a name. That
 // is the form's own design, tested in scripts/smoke.mjs.
-await page.locator('input').first().fill('Registon qahvaxonasi')
+await page.locator('#f-primary').fill('Registon qahvaxonasi')
 await page.waitForTimeout(400)
 const submitLabel = (await page.locator('form button[type=submit]').innerText()).trim()
 check('the form posts to the server when there is one',
@@ -491,7 +491,7 @@ check('an unknown city 404s rather than rendering an empty feed',
 console.log('\nJoy qöşiş — tanlov tugmalari:\n')
 
 await page.goto(`${ORIGIN}/qoshish`, { waitUntil: 'networkidle' })
-await page.locator('input').first().fill('Registon qahvaxonasi')
+await page.locator('#f-primary').fill('Registon qahvaxonasi')
 await page.waitForTimeout(900)
 
 check('no dropdown is left on the form',
