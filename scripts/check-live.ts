@@ -27,7 +27,7 @@ async function get(path: string) {
 
 /** The pages a visitor can actually land on. */
 async function checkPages() {
-  const home = await get('/')
+  const home = await get('/royxat')
   add('bosh sahifa yuklandi', home.status === 200, `HTTP ${home.status}`)
   if (home.status !== 200) return null
 
@@ -157,7 +157,7 @@ async function checkVersion() {
   const privacy = await get('/maxfiylik')
   add('maxfiylik sahifasi bor', privacy.status === 200, `HTTP ${privacy.status}`)
 
-  const home = await get('/')
+  const home = await get('/royxat')
   if (home.status !== 200) return
   // The webfont was removed for privacy. Its absence is the cheapest
   // single marker of "this is the current build", and its presence means
@@ -219,7 +219,7 @@ async function checkWriteSide() {
   if (!enabled) return
 
   // A listing's slug, taken from the site rather than guessed.
-  const home = await get('/')
+  const home = await get('/royxat')
   const slug = home.body.match(/href="[^"]*\/b\/([^"/]+)/)?.[1]
   if (!slug) return
 
