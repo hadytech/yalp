@@ -1,3 +1,4 @@
+import { REGION_SLUGS } from '../../lib/uzregions'
 import { catalog, lastModified, DEFAULT_CITY } from '../utils/catalog'
 
 export default defineEventHandler((event) => {
@@ -10,6 +11,11 @@ export default defineEventHandler((event) => {
     { loc: '/qoshish', priority: '0.5' },
     { loc: '/tumanlar', priority: '0.6' },
     { loc: '/royxat', priority: '0.8' },
+    { loc: '/ozbekiston', priority: '0.7' },
+    { loc: '/viloyatlar', priority: '0.7' },
+    { loc: '/masofa', priority: '0.6' },
+    { loc: '/xarita', priority: '0.5' },
+    ...REGION_SLUGS.map((s) => ({ loc: `/viloyat/${s}`, priority: '0.6' })),
     { loc: '/metro', priority: '0.7' },
     { loc: '/yol', priority: '0.6' },
     { loc: '/yonalishlar', priority: '0.5' },

@@ -8,13 +8,15 @@
  * timeline lives at /royxat.
  */
 const props = defineProps<{ city?: string }>()
+// The satellite tiles come from far away: open that connection while the map library downloads.
+useHead({ link: [{ rel: 'preconnect', href: 'https://server.arcgisonline.com', crossorigin: 'anonymous' }, { rel: 'dns-prefetch', href: 'https://server.arcgisonline.com' }] })
 const { t, name } = useI18n()
 const { data } = await useFetch('/api/facets', { key: 'facets-map' })
 
 const cities = computed(() => data.value?.cities ?? [])
 const current = computed(() => cities.value.find((c) => (props.city ? c.slug === props.city : c.default)) ?? cities.value[0])
 const defaultSlug = computed(() => cities.value.find((c) => c.default)?.slug ?? 'toshkent')
-const hrefFor = (slug: string) => (slug === defaultSlug.value ? '/' : `/${slug}`)
+const hrefFor = (slug: string) => (slug === 'ozbekiston' ? '/ozbekiston' : slug === defaultSlug.value ? '/' : `/${slug}`)
 const listHref = computed(() => (current.value?.slug === defaultSlug.value ? '/royxat' : `/${current.value?.slug}/royxat`))
 
 // So the bottom bar's "Xarita" and "Röyxat" stay in the city being viewed.
@@ -35,7 +37,7 @@ const view = computed(() => {
 
 <template>
   <div class="map-page flex flex-col">
-    <CityTabs v-if="cities.length > 1" :current="current?.slug ?? ''" :cities="cities.map((c) => ({ slug: c.slug, name: c.name }))" :href-for="hrefFor" />
+    <CityTabs v-if="cities.length > 0" :current="current?.slug ?? ''" :cities="[...cities.map((c) => ({ slug: c.slug, name: c.name })), { slug: 'ozbekiston', name: 'Özbekiston' }]" :href-for="hrefFor" />
 
     <h1 class="sr-only">{{ t('feed.title') }} — {{ name('city', current?.slug, current?.name ?? '') }}</h1>
 

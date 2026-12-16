@@ -14,7 +14,7 @@ const EMOJI: Record<string, string> = {
   '🚗': 'car', '🏨': 'hotel', '🏢': 'office', '⚽': 'sport', '📍': 'pin', '🚌': 'bus', '🚶': 'walk', '🔁': 'swap',
   '☀': 'sun', '🌙': 'moon', '⛈': 'storm', '❄': 'snow', '🌧': 'rain', '🌪': 'tornado', '🌫': 'fog', '💨': 'wind', '☁': 'cloud', '🌤': 'partly',
 }
-const KEYS = new Set(Object.values(EMOJI).concat(['minibus', 'trolleybus', 'ebus', 'train', 'plane', 'mosque', 'school', 'kindergarten', 'college', 'chain', 'coffee', 'library', 'bookshop', 'transport', 'shop', 'fuel', 'other', 'layers', 'map', 'list', 'search', 'plus', 'user']))
+const KEYS = new Set(Object.values(EMOJI).concat(['minibus', 'trolleybus', 'ebus', 'train', 'plane', 'mosque', 'school', 'kindergarten', 'college', 'chain', 'coffee', 'library', 'bookshop', 'transport', 'shop', 'fuel', 'other', 'layers', 'map', 'list', 'search', 'plus', 'user', 'mountain', 'water', 'border', 'link', 'satellite', 'bike', 'hill', 'falls', 'lake', 'river', 'share', 'car', 'bus', 'train', 'plane', 'walk']))
 const key = computed(() => {
   const n = props.name.replace(/️/g, '')
   return EMOJI[n] ?? (KEYS.has(n) ? n : null)

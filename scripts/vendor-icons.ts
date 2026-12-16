@@ -22,6 +22,7 @@ const ICONS: Record<string, string> = {
   sun: 'Sun', moon: 'Crescent moon', storm: 'Cloud with lightning and rain', snow: 'Snowflake', rain: 'Cloud with rain', tornado: 'Tornado', fog: 'Fog', wind: 'Wind face', cloud: 'Cloud', partly: 'Sun behind small cloud',
   search: 'Magnifying glass tilted left', plus: 'Plus', user: 'Bust in silhouette',
   car: 'Automobile', office: 'Office building', swap: 'Counterclockwise arrows button',
+  mountain: 'Snow-capped mountain', water: 'Droplet', border: 'Triangular flag', link: 'Link', satellite: 'Satellite', bike: 'Bicycle', hill: 'Mountain', falls: 'Water wave', lake: 'Water wave', river: 'Droplet', share: 'Link',
   food: 'Fork and knife with plate', beauty: 'Lipstick', health: 'Stethoscope', sights: 'Classical building',
   transport: 'Bus', pin: 'Round pushpin', walk: 'Footprints', shop: 'Shopping bags', bank: 'Bank', hotel: 'Hotel',
   fuel: 'Fuel pump', sport: 'Soccer ball', other: 'Round pushpin', layers: 'Compass', map: 'World map', list: 'Clipboard',

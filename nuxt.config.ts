@@ -193,6 +193,11 @@ export default defineNuxtConfig({
         // Every city's districts overview: the default city's is /tumanlar.
         '/tumanlar',
         '/royxat',
+        '/ozbekiston',
+        '/viloyatlar',
+        '/xarita',
+        '/masofa',
+        ...['toshkent', 'toshkent-viloyati', 'andijon', 'namangan', 'fargona', 'sirdaryo', 'jizzax', 'samarqand', 'buxoro', 'navoiy', 'qashqadaryo', 'surxondaryo', 'xorazm', 'qoraqalpogiston'].map((s) => `/viloyat/${s}`),
         '/metro',
         '/yol',
         '/yonalishlar',

@@ -2,6 +2,7 @@
 import type { IndexedBusiness } from '../../lib/search'
 import { distanceMetres, formatDistance, inTashkent, type Point } from '../../lib/geo'
 import { ALL_CITIES, byName, filterBrowsable, initialCity } from '../../lib/browse'
+import { parseLocation, formatCoords } from '../../lib/geoshare'
 
 const route = useRoute()
 const { t, ensureExtras } = useI18n()
@@ -10,6 +11,8 @@ const router = useRouter()
 const { load } = useSearchIndex()
 
 const q = ref(String(route.query.q ?? ''))
+/** The search box also takes coordinates and map links: if what was typed is a place on the map, say so first. */
+const pasted = computed(() => { const r = parseLocation(q.value); return r.ok ? r.point : null })
 const loading = ref(false)
 const ready = ref(false)
 const view = ref<'list' | 'map'>('list')
@@ -172,6 +175,20 @@ useHead({
       class="w-full rounded-soft border border-line px-4 py-3 bg-transparent mb-3"
     >
 
+    <!-- A pasted coordinate or map link is answered with the spot itself, ahead of any name match. -->
+    <NuxtLink
+      v-if="pasted"
+      :to="{ path: '/xarita', query: { ll: `${pasted.lat.toFixed(5)},${pasted.lng.toFixed(5)}` } }"
+      class="mb-3 flex items-center gap-3 rounded-soft border border-accent bg-accent-soft px-4 py-3 hover:opacity-90"
+    >
+      <Icon3d name="pin" :size="32" />
+      <span class="min-w-0 flex-1">
+        <span class="block font-semibold">{{ t('loc.result') }}</span>
+        <span class="block tabular-nums text-sm text-muted">{{ formatCoords(pasted) }}</span>
+      </span>
+      <span class="text-accent">{{ t('loc.openMap') }} ›</span>
+    </NuxtLink>
+
     <!-- Always here. These used to appear only after a search had already
          returned something, so there was no way to browse by city,
          district or category without first guessing a word to type. -->
@@ -253,7 +270,15 @@ useHead({
         </template>
       </p>
 
-      <MapView v-else-if="view === 'map'" :key="shown.length" :markers="markers" height="24rem" />
+      <div v-else-if="view === 'map'" class="relative h-[26rem] overflow-hidden rounded-soft border border-line">
+        <ClientOnly>
+          <LazyAppMap
+            :key="shown.length" plain city="toshkent" mode="city" :zoom="11"
+            :bbox="[55.9, 37.1, 73.2, 45.6]" :center="markers[0] ? [markers[0].lng, markers[0].lat] : [69.28, 41.31]" :markers="markers"
+          />
+          <template #fallback><div class="absolute inset-0 bg-raised" /></template>
+        </ClientOnly>
+      </div>
 
       <template v-else>
         <ul class="grid gap-3 sm:grid-cols-2">

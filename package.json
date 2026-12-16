@@ -40,7 +40,8 @@
     "transit": "tsx scripts/build-transit.ts",
     "icons": "tsx scripts/vendor-icons.ts",
     "places": "tsx scripts/build-places.ts",
-    "xorazm": "tsx scripts/build-xorazm-transit.ts"
+    "xorazm": "tsx scripts/build-xorazm-transit.ts",
+    "uzbekistan": "tsx scripts/build-uzbekistan.ts"
   },
   "dependencies": {
     "@protomaps/basemaps": "^5.7.2",

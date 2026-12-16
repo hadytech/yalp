@@ -131,14 +131,12 @@ if (!indexable) {
       <!-- Right rail: the things a timeline pushes out of the way. -->
       <aside v-if="!wide" class="veil-rail hidden xl:block w-[320px] shrink-0 px-5 py-3">
         <div class="sticky top-3 space-y-4">
-          <SideSearch />
           <div class="rounded-soft border border-line p-4 text-sm">
             <p class="font-semibold">yalp.uz</p>
             <p class="mt-1 text-muted text-pretty">
               {{ t('site.tagline') }}
             </p>
             <nav class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-muted">
-              <NuxtLink to="/qoshish" class="hover:text-ink">{{ t('nav.addPlace') }}</NuxtLink>
               <NuxtLink to="/maxfiylik" class="hover:text-ink">{{ t('nav.privacy') }}</NuxtLink>
               <a :href="repoUrl" rel="noopener" class="hover:text-ink">{{ t('nav.source') }}</a>
             </nav>
