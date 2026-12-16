@@ -11,6 +11,8 @@
  * Keeping it undefined rather than resolving it here is what lets `/`
  * stay the canonical home rather than a synonym for `/toshkent`.
  */
+import { categoryPath } from '../../lib/browse'
+
 const props = defineProps<{ city?: string }>()
 
 // Eight rows, not the whole directory — see the limit in /api/list.
@@ -65,13 +67,15 @@ const feed = computed(() =>
   (data.value?.items ?? []).map((b) => ({ ...b, icon: iconFor(b.categoryTop) })))
 
 /**
- * Browse links stay inside the city being browsed.
+ * Browse links stay inside the city being browsed — by PATH, not query.
  *
  * A category page reached from the Khorezm tab that quietly shows
- * Tashkent bakeries is worse than no link: it looks like the filter is
- * broken, and there is nothing on the page saying which city it is.
+ * Tashkent bakeries is worse than no link. It used to be `?shahar=`, and
+ * because these pages are prerendered files the query was invisible to the
+ * server: the HTML, the title and the canonical were Tashkent's.
  */
-const citySuffix = computed(() => (props.city ? `?shahar=${props.city}` : ''))
+const categoryHref = (slug: string) =>
+  categoryPath(data.value?.city, data.value?.defaultCity ?? '', slug)
 </script>
 
 <template>
@@ -117,7 +121,7 @@ const citySuffix = computed(() => (props.city ? `?shahar=${props.city}` : ''))
 
     <NuxtLink
       v-if="data?.total && data.total > feed.length"
-      :to="{ path: '/qidiruv', query: city ? { shahar: city } : {} }"
+      :to="{ path: '/qidiruv', query: { shahar: data?.city } }"
       class="block border-b border-line px-4 py-4 text-accent hover:bg-raised/40"
     >Hammasini köriş ({{ data.total }} ta)</NuxtLink>
 
@@ -129,7 +133,7 @@ const citySuffix = computed(() => (props.city ? `?shahar=${props.city}` : ''))
         <NuxtLink
           v-for="c in liveCategories"
           :key="c.slug"
-          :to="`/kategoriya/${c.slug}${citySuffix}`"
+          :to="categoryHref(c.slug)"
           class="rounded-pill border border-line px-3.5 py-1.5 text-sm hover:border-accent"
         >
           <span aria-hidden="true">{{ c.icon }}</span>

@@ -39,9 +39,16 @@ const landingRoutes = categories.flatMap((c) =>
 const districtRoutes = [...new Set(published.map((b) => b.district))]
   .map((d) => `/tuman/${d}`)
 
-/** One page per category, city-wide. */
-const categoryRoutes = [...new Set(published.map((b) => b.categoryTop))]
-  .map((c) => `/kategoriya/${c}`)
+/**
+ * One page per category per city. The default city keeps /kategoriya/<cat>;
+ * the others live under their own slug, in the path, because a prerendered
+ * file cannot read a query string.
+ */
+const categoryRoutes = [...new Set(published.map((b) => `${b.city}/${b.categoryTop}`))]
+  .map((pair) => {
+    const [city, cat] = pair.split('/')
+    return city === DEFAULT_CITY ? `/kategoriya/${cat}` : `/${city}/kategoriya/${cat}`
+  })
 
 /**
  * Whether this is the no-server build.

@@ -1,4 +1,4 @@
-import { catalog, lastModified } from '../utils/catalog'
+import { catalog, lastModified, DEFAULT_CITY } from '../utils/catalog'
 
 export default defineEventHandler((event) => {
   const base = (useRuntimeConfig().public.siteUrl as string).replace(/\/$/, '')
@@ -8,6 +8,8 @@ export default defineEventHandler((event) => {
     // /qidiruv is deliberately absent — it is noindex, being thin and
     // duplicative of the pages it links to.
     { loc: '/qoshish', priority: '0.5' },
+    // Each non-default city's own home page (the default city is '/').
+    ...catalog.cities.filter((c) => !c.default).map((c) => ({ loc: `/${c.slug}`, priority: '0.9' })),
     ...catalog.businesses.map((b) => ({
       loc: `/b/${b.slug}`,
       priority: '0.8',
@@ -15,12 +17,17 @@ export default defineEventHandler((event) => {
     })),
     ...[...new Set(catalog.businesses.map((b) => b.district))]
       .map((d) => ({ loc: `/tuman/${d}`, priority: '0.7' })),
-    ...[...new Set(catalog.businesses.map((b) => b.categoryTop))]
-      .map((c) => ({ loc: `/kategoriya/${c}`, priority: '0.7' })),
-    ...catalog.categories.flatMap((c) =>
-      [...new Set(catalog.businesses.filter((b) => b.categoryTop === c.slug).map((b) => b.district))]
-        .map((d) => ({ loc: `/toshkent/${d}/${c.slug}`, priority: '0.7' })),
-    ),
+    // One category page per city that has listings in it; the default
+    // city keeps the short URL.
+    ...[...new Set(catalog.businesses.map((b) => `${b.city}/${b.categoryTop}`))]
+      .map((pair) => {
+        const [city, cat] = pair.split('/')
+        return { loc: city === DEFAULT_CITY.slug ? `/kategoriya/${cat}` : `/${city}/kategoriya/${cat}`, priority: '0.7' }
+      }),
+    // The city belongs to the listing, not to a literal: this used to write
+    // every landing page under /toshkent/, Khorezm's included.
+    ...[...new Set(catalog.businesses.map((b) => `${b.city}/${b.district}/${b.categoryTop}`))]
+      .map((p) => ({ loc: `/${p}`, priority: '0.7' })),
   ]
 
   setHeader(event, 'content-type', 'application/xml; charset=utf-8')

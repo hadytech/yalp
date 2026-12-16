@@ -1,13 +1,14 @@
 <script setup lang="ts">
 import type { IndexedBusiness } from '../../lib/search'
 import { distanceMetres, formatDistance, inTashkent, type Point } from '../../lib/geo'
+import MiniSearch from 'minisearch'
+import { ALL_CITIES, byName, filterBrowsable, initialCity } from '../../lib/browse'
 
 const route = useRoute()
 const router = useRouter()
 const { load } = useSearchIndex()
 
 const q = ref(String(route.query.q ?? ''))
-const results = ref<(IndexedBusiness & { id: string })[]>([])
 const loading = ref(false)
 const ready = ref(false)
 const view = ref<'list' | 'map'>('list')
@@ -55,54 +56,98 @@ const district = ref(String(route.query.tuman ?? ''))
 const category = ref(String(route.query.kat ?? ''))
 
 /**
- * Filters narrow an existing query rather than browsing on their own —
- * browsing by category and district is what the /<city>/... landing
- * pages are for, and they are prerendered and indexable.
- *
- * Matching is on the display name because that is what the index stores.
+ * Which city. See initialCity(): an explicit ?shahar= wins; browsing opens
+ * on the default city; a search looks everywhere.
  */
+const defaultCity = computed(() => facets.value?.cities.find((c) => c.default)?.slug ?? 'toshkent')
+const city = ref(initialCity(
+  route.query.shahar ? String(route.query.shahar) : undefined,
+  Boolean(String(route.query.q ?? '').trim()),
+  defaultCity.value,
+))
+
+/** The district menu offers the districts of the city being looked at, and only those. */
+/** City tabs for the filter row, ending with "everywhere". */
+const cityChips = computed(() => [
+  ...(facets.value?.cities ?? []).map((x) => ({ slug: x.slug, name: x.name })),
+  { slug: ALL_CITIES, name: 'Hamma şaharlar' },
+])
+
+const districtOptions = computed(() =>
+  (facets.value?.districts ?? []).filter((d) => city.value === ALL_CITIES || d.city === city.value))
+
+/** Every match, before filters. Browsing (no term) is every place there is. */
+const matches = ref<(IndexedBusiness & { id: string })[]>([])
+
+/**
+ * Browsing needs no search term.
+ *
+ * This page used to be a search box and nothing else: with no term it
+ * showed nothing, and the city, district and category filters did not even
+ * appear until a search had already returned something. So "show all" led
+ * here and found an empty page, and filtering by category or district was
+ * impossible unless you could already guess a word to type.
+ */
+const filtered = computed(() => {
+  const list = filterBrowsable(matches.value as never[], {
+    city: city.value, district: district.value, category: category.value,
+  }) as typeof matches.value
+  return q.value.trim() ? list : byName(list)
+})
+
 const shown = computed(() => {
-  const filtered = results.value.filter((r) => {
-    const d = facets.value?.districts.find((x) => x.slug === district.value)?.name
-    const c = facets.value?.categories.find((x) => x.slug === category.value)?.name
-    return (!d || r.district === d) && (!c || r.category.startsWith(c))
-  })
-
   const from = here.value
-  if (!from) return filtered.map((r) => ({ ...r, metres: null as number | null }))
-
+  if (!from) return filtered.value.map((r) => ({ ...r, metres: null as number | null }))
   // With a position, distance replaces relevance as the sort key — that
   // is the whole point of asking for it.
-  return filtered
+  return filtered.value
     .map((r) => ({ ...r, metres: distanceMetres(from, { lat: r.lat, lng: r.lng }) }))
     .sort((a, b) => a.metres! - b.metres!)
 })
 
+/** Long lists arrive in steps; a whole city is a lot of cards on a phone. */
+const PAGE = 60
+const limit = ref(PAGE)
+const visible = computed(() => shown.value.slice(0, limit.value))
+
 const markers = computed(() =>
   shown.value.map((r) => ({ lat: r.lat, lng: r.lng, name: r.name, slug: r.id })))
 
-async function run() {
+const hasIntent = computed(() =>
+  Boolean(q.value.trim() || route.query.shahar || district.value || category.value))
+
+async function refresh() {
   const term = q.value.trim()
   router.replace({ query: {
     ...(term ? { q: term } : {}),
+    ...(city.value ? { shahar: city.value } : {}),
     ...(district.value ? { tuman: district.value } : {}),
     ...(category.value ? { kat: category.value } : {}),
   } })
-  if (!term) { results.value = []; return }
 
   loading.value = true
   const index = await load()
   ready.value = true
-  results.value = index.search(term).slice(0, 50) as never
+  // No cap here: filters apply to ALL matches, then the list is paged.
+  // Capping at 50 first meant a filter could only narrow the best 50.
+  matches.value = (term
+    ? index.search(term)
+    : index.search(MiniSearch.wildcard)) as never
+  limit.value = PAGE
   loading.value = false
 }
 
-// Index loads on first interaction, never on page load.
-watch(q, run)
-// Filters only reshape results already in hand, so they need no re-search
-// — just keep the URL shareable.
-watch([district, category], () => run())
-onMounted(() => { if (q.value) run() })
+let timer: ReturnType<typeof setTimeout> | undefined
+watch(q, () => { clearTimeout(timer); timer = setTimeout(refresh, 120) })
+// Changing the city invalidates a district that belongs to another one.
+watch(city, () => {
+  if (district.value && !districtOptions.value.some((d) => d.slug === district.value)) district.value = ''
+  refresh()
+})
+watch([district, category], refresh)
+// The index loads on arrival only when the visitor came to browse or with a
+// term; a bare /qidiruv waits for the first keystroke, as before.
+onMounted(() => { if (hasIntent.value) refresh() })
 
 useHead({
   title: 'Qidiruv — yalp.uz',
@@ -120,10 +165,25 @@ useHead({
       aria-label="Joy qidiriş"
       autofocus
       placeholder="Nom, tuman yoki turi…"
-      class="w-full rounded-soft border border-line px-4 py-3 bg-transparent mb-4"
+      class="w-full rounded-soft border border-line px-4 py-3 bg-transparent mb-3"
     >
 
-    <div v-if="results.length" class="flex flex-wrap gap-2 mb-3 text-sm">
+    <!-- Always here. These used to appear only after a search had already
+         returned something, so there was no way to browse by city,
+         district or category without first guessing a word to type. -->
+    <div class="flex flex-wrap gap-2 mb-3" role="group" aria-label="Şahar">
+      <button
+        v-for="c in cityChips"
+        :key="c.slug"
+        type="button"
+        class="rounded-pill border px-3.5 py-1.5 text-sm"
+        :class="city === c.slug ? 'border-accent text-accent font-medium' : 'border-line text-muted hover:border-accent'"
+        :aria-pressed="city === c.slug"
+        @click="city = c.slug"
+      >{{ c.name }}</button>
+    </div>
+
+    <div class="flex flex-wrap gap-2 mb-3 text-sm">
       <select
         v-model="category"
         aria-label="Turi böyiça tanlaş"
@@ -132,15 +192,6 @@ useHead({
         <option value="">Hamma turlar</option>
         <option v-for="c in facets?.categories" :key="c.slug" :value="c.slug">{{ c.name }}</option>
       </select>
-      <button
-        type="button"
-        class="rounded-soft border px-3 py-1"
-        :class="here
-          ? 'border-accent text-accent'
-          : 'border-line opacity-80'"
-        :disabled="locating"
-        @click="here ? (here = null) : locate()"
-      >{{ locating ? 'Aniqlanmoqda…' : here ? '✓ Yaqinimdagi' : 'Yaqinimdagi' }}</button>
 
       <select
         v-model="district"
@@ -148,54 +199,84 @@ useHead({
         class="rounded-soft border border-line px-2 py-1 bg-transparent"
       >
         <option value="">Hamma tumanlar</option>
-        <option v-for="d in facets?.districts" :key="d.slug" :value="d.slug">{{ d.name }}</option>
+        <option v-for="d in districtOptions" :key="d.slug" :value="d.slug">{{ d.name }}</option>
       </select>
-    </div>
 
-    <div v-if="results.length" class="flex gap-1 mb-3 text-sm">
       <button
-        v-for="v in (['list', 'map'] as const)"
-        :key="v"
         type="button"
-        class="px-3 py-1 rounded-pill border"
-        :class="view === v
-          ? 'border-accent text-accent'
-          : 'border-line text-muted'"
-        @click="view = v"
-      >{{ v === 'list' ? 'Röyxat' : 'Xarita' }}</button>
+        class="rounded-soft border px-3 py-1"
+        :class="here ? 'border-accent text-accent' : 'border-line opacity-80'"
+        :disabled="locating"
+        @click="here ? (here = null) : locate()"
+      >{{ locating ? 'Aniqlanmoqda…' : here ? '✓ Yaqinimdagi' : 'Yaqinimdagi' }}</button>
     </div>
 
     <p v-if="locateError" class="text-sm text-muted mb-3">{{ locateError }}</p>
 
-    <p v-if="loading" class="text-muted text-sm">Qidirilmoqda…</p>
+    <!-- Nothing asked for yet: offer the obvious next step instead of a blank page. -->
+    <div v-if="!hasIntent && !ready && !loading" class="py-6">
+      <p class="text-muted text-sm mb-3">Nom yozing, yoki şahar, tur va tumanni tanlang.</p>
+      <button
+        type="button"
+        class="rounded-pill bg-accent px-5 py-2.5 font-medium text-accent-ink"
+        @click="refresh"
+      >Hammasini köriş</button>
+    </div>
 
-    <p v-else-if="q.trim() && ready && !shown.length" class="text-muted text-sm">
-      <template v-if="results.length">
-        Tanlovga mos joy yöq. Şartlarni kengaytirib köring.
-      </template>
+    <p v-else-if="loading && !ready" class="text-muted text-sm">Yuklanmoqda…</p>
+
+    <template v-else-if="ready">
+      <div class="flex items-center justify-between mb-3">
+        <p class="text-sm text-muted" aria-live="polite">{{ shown.length }} ta joy</p>
+        <div v-if="shown.length" class="flex gap-1 text-sm">
+          <button
+            v-for="v in (['list', 'map'] as const)"
+            :key="v"
+            type="button"
+            class="px-3 py-1 rounded-pill border"
+            :class="view === v ? 'border-accent text-accent' : 'border-line text-muted'"
+            @click="view = v"
+          >{{ v === 'list' ? 'Röyxat' : 'Xarita' }}</button>
+        </div>
+      </div>
+
+      <p v-if="!shown.length" class="text-muted text-sm">
+        <template v-if="q.trim() && !matches.length">
+          Heç narsa topilmadi. Boşqaça yozib köring — istagan alifbo işlaydi.
+        </template>
+        <template v-else>
+          Tanlovga mos joy yöq. Şartlarni kengaytirib köring.
+        </template>
+      </p>
+
+      <MapView v-else-if="view === 'map'" :key="shown.length" :markers="markers" height="24rem" />
+
       <template v-else>
-        Heç narsa topilmadi. Boşqaça yozib köring — istagan alifbo işlaydi.
+        <ul class="grid gap-3 sm:grid-cols-2">
+          <li v-for="r in visible" :key="r.id">
+            <NuxtLink
+              :to="`/b/${r.id}`"
+              class="card block h-full rounded-soft border border-line bg-surface p-4 hover:border-accent hover:shadow-sm"
+            >
+              <div class="font-medium">{{ r.name }}</div>
+              <div class="text-sm text-muted">
+                {{ r.category }} · {{ r.district }}
+                <span v-if="r.metres !== null" class="text-accent">
+                  · {{ formatDistance(r.metres) }}
+                </span>
+              </div>
+              <div class="text-sm text-muted">{{ r.address }}</div>
+            </NuxtLink>
+          </li>
+        </ul>
+
+        <button
+          v-if="shown.length > visible.length"
+          type="button"
+          class="mt-4 w-full rounded-soft border border-line px-4 py-3 text-accent hover:border-accent"
+          @click="limit += PAGE"
+        >Yana körsatiş ({{ shown.length - visible.length }} ta qoldi)</button>
       </template>
-    </p>
-
-    <MapView v-else-if="view === 'map'" :key="shown.length" :markers="markers" height="24rem" />
-
-    <ul v-else class="grid gap-3 sm:grid-cols-2">
-      <li v-for="r in shown" :key="r.id">
-        <NuxtLink
-          :to="`/b/${r.id}`"
-          class="card block h-full rounded-soft border border-line bg-surface p-4 hover:border-accent hover:shadow-sm"
-        >
-          <div class="font-medium">{{ r.name }}</div>
-          <div class="text-sm text-muted">
-            {{ r.category }} · {{ r.district }}
-            <span v-if="r.metres !== null" class="text-accent">
-              · {{ formatDistance(r.metres) }}
-            </span>
-          </div>
-          <div class="text-sm text-muted">{{ r.address }}</div>
-        </NuxtLink>
-      </li>
-    </ul>
+    </template>
   </div>
 </template>
