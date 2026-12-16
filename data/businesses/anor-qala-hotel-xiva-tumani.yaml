@@ -1,0 +1,13 @@
+name: "Anor Qalʼa Hotel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Mustaqillik köçasi 17B, Xiva tumani, Xorazm"
+location:
+  lat: 41.38113
+  lng: 60.35582
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 98 001 59 99"]
+website: "https://anorqala.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11047895910 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

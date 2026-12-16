@@ -1,0 +1,12 @@
+name: "“Fotima Mokhira” pharmacy"
+city: xorazm
+category: "sogliq/dorixona"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.69595
+  lng: 60.28240
+description: "Şovotdagi dorixona."
+phones: ["+998 62 345 13 12"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5645484321 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

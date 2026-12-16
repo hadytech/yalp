@@ -1,0 +1,11 @@
+name: "Yangibozor SES"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71396
+  lng: 60.53673
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989879687 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xiva Naqşi"
+city: xorazm
+category: "xizmat/boshqa"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38632
+  lng: 60.36169
+description: "Xiva tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11958986298 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

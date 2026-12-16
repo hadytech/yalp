@@ -1,0 +1,11 @@
+name: "Yangiariq HETK"
+city: xorazm
+category: "xizmat/boshqa"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36841
+  lng: 60.59261
+description: "Yangiariqdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/988631847 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

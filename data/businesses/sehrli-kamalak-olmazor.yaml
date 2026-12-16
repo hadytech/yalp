@@ -1,0 +1,11 @@
+name: "Sehrli Kamalak"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Yangier ​köça 26a, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34767
+  lng: 69.25503
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/973051181 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

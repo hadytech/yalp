@@ -1,0 +1,11 @@
+name: "Şinomontaj"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84292
+  lng: 60.37538
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11828306988 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

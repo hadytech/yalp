@@ -1,0 +1,11 @@
+name: "Uçebniy tsentr Koreyskogo yazika"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31985
+  lng: 69.29519
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5261678931 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

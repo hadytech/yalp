@@ -1,0 +1,11 @@
+name: "Çoyxona"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70106
+  lng: 60.52558
+description: "Yangibozordagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11986972648 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

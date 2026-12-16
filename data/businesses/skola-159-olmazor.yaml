@@ -1,0 +1,12 @@
+name: "Şkola №159"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Minora köça 3, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34655
+  lng: 69.24523
+description: "Olmazordagi maktab."
+phones: ["+998 71 248 33 46"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/110245197 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

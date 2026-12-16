@@ -1,0 +1,11 @@
+name: "Şkola №170"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.26895
+  lng: 69.31820
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/164850803 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

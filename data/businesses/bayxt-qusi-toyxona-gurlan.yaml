@@ -1,0 +1,11 @@
+name: "Bayxt quşi töyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83931
+  lng: 60.36857
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11868469866 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

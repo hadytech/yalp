@@ -1,0 +1,11 @@
+name: "№289 \"Tabassum\""
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28640
+  lng: 69.20066
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/776293418 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

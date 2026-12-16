@@ -1,0 +1,11 @@
+name: "Detskiy sad №83 \"Podsnejnik\""
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34557
+  lng: 69.38663
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/527047906 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "12-sonli bolalar musiqa va sanʼat maktabi"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24835
+  lng: 69.32183
+description: "Miroboddagi maktab."
+website: "https://bmsm12tashkent.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1543952497 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

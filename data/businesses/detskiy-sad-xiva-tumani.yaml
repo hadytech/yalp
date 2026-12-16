@@ -1,0 +1,11 @@
+name: "detskiy sad"
+city: xorazm
+category: "talim/bogcha"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.39245
+  lng: 60.36577
+description: "Xiva tumanidagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/679414657 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

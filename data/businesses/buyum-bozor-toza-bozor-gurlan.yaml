@@ -1,0 +1,11 @@
+name: "Buyum bozor, toza bozor"
+city: xorazm
+category: "savdo/bozor"
+district: gurlan
+address: "Mustaqillik köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.83997
+  lng: 60.39091
+description: "Gurlandagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198133655 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

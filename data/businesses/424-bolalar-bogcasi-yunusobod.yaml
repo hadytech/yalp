@@ -1,0 +1,11 @@
+name: "424-bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.31962
+  lng: 69.27918
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/486025622 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

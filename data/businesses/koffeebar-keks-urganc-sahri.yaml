@@ -1,0 +1,11 @@
+name: "KOFFEEBAR KEKS"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55579
+  lng: 60.64352
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896722141 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

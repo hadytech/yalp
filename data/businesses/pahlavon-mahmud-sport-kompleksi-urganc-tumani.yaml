@@ -1,0 +1,11 @@
+name: "Pahlavon Mahmud sport kompleksi"
+city: xorazm
+category: "sport/sport-zal"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.61852
+  lng: 60.58232
+description: "Urganç tumanidagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1303046280 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

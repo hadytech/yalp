@@ -1,0 +1,11 @@
+name: "230-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.26619
+  lng: 69.35537
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/384276373 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

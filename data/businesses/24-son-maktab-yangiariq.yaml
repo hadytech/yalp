@@ -1,0 +1,11 @@
+name: "24-son maktab"
+city: xorazm
+category: "talim/maktab"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.40644
+  lng: 60.58449
+description: "Yangiariqdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/676458832 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

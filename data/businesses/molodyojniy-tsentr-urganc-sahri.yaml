@@ -1,0 +1,11 @@
+name: "Molodyojniy tsentr"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55752
+  lng: 60.61593
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/699628277 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

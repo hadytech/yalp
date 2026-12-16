@@ -1,0 +1,11 @@
+name: "Veterinariya dorixona"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56264
+  lng: 60.62268
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875865568 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

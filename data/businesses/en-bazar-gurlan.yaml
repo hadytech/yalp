@@ -1,0 +1,11 @@
+name: "EN-BAZAR"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84251
+  lng: 60.40515
+description: "Gurlandagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1285548953 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

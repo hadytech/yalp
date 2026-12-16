@@ -1,0 +1,11 @@
+name: "Abbosbek Dorixonasi"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54523
+  lng: 60.60497
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4609557828 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

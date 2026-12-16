@@ -1,0 +1,11 @@
+name: "NIGINA MEDIA"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47249
+  lng: 60.78569
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097819544 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

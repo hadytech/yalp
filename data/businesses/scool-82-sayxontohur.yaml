@@ -1,0 +1,11 @@
+name: "school №82"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "1А, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31997
+  lng: 69.22897
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/1951466 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

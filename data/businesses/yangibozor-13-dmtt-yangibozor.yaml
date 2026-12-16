@@ -1,0 +1,11 @@
+name: "Yangibozor 13-DMTT"
+city: xorazm
+category: "talim/bogcha"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.79349
+  lng: 60.43550
+description: "Yangibozordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043288620 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

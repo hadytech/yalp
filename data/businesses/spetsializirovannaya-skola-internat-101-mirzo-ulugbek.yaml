@@ -1,0 +1,11 @@
+name: "Spetsializirovannaya şkola-internat №101"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33609
+  lng: 69.35245
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/443595491 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "Learning center \"5+\""
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Oybek köçasi 16, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29696
+  lng: 69.27454
+description: "Miroboddagi maktab."
+phones: ["+998 98 303 82 45"]
+website: "https://5plus.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4571199590 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

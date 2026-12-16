@@ -1,0 +1,11 @@
+name: "SMASH BURGER"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46922
+  lng: 60.79280
+description: "Xonqadagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123079536 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

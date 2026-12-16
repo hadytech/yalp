@@ -1,0 +1,11 @@
+name: "Şkola №7"
+city: toshkent
+category: "talim/maktab"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.21275
+  lng: 69.23325
+description: "Sergelidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/176278013 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

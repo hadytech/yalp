@@ -1,0 +1,11 @@
+name: "Mebelniy Tsex \"U Sergeya\""
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53932
+  lng: 60.64736
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4481017594 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

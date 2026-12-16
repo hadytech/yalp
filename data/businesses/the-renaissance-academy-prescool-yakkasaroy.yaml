@@ -1,0 +1,11 @@
+name: "The Renaissance academy preschool"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28879
+  lng: 69.24383
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13135615393 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

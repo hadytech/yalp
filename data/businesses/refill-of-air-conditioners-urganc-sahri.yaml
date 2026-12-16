@@ -1,0 +1,12 @@
+name: "refill of air conditioners"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "J.Manguberdi koçasi 1 yulak 71, Urganç şahri, Xorazm"
+location:
+  lat: 41.54917
+  lng: 60.64680
+description: "Urganç şahridagi avtoservis."
+phones: ["+998 93 741 17 77"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6514796785 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

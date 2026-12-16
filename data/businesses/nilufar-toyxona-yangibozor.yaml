@@ -1,0 +1,11 @@
+name: "Nilufar töyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70923
+  lng: 60.52783
+description: "Yangibozordagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989879694 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

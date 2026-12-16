@@ -1,0 +1,11 @@
+name: "IDIAL FOTO STUDIYA"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84279
+  lng: 60.39374
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12855231035 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

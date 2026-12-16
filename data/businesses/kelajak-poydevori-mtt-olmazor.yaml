@@ -1,0 +1,12 @@
+name: "\"Kelajak poydevori\" MTT"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Çigatoy Oqtepa 11-ötiş köçasi 8, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35553
+  lng: 69.18935
+description: "Olmazordagi boğça."
+phones: ["+998 90 346 66 47"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8594168717 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

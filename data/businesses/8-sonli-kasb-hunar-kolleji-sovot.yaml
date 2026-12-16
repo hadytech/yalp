@@ -1,0 +1,11 @@
+name: "8-sonli Kasb Hunar Kolleji"
+city: xorazm
+category: "talim/kollej"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66820
+  lng: 60.27036
+description: "Şovotdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/583255005 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

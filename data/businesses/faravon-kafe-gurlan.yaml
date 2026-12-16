@@ -1,0 +1,11 @@
+name: "Faravon kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83102
+  lng: 60.37586
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924654184 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

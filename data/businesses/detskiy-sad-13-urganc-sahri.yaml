@@ -1,0 +1,11 @@
+name: "detskiy sad 13"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56555
+  lng: 60.63468
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/697625709 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

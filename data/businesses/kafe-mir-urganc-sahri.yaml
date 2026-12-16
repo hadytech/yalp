@@ -1,0 +1,11 @@
+name: "Kafe \"Mir\""
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "Islom Karimov köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55257
+  lng: 60.63534
+description: "Urganç şahridagi qahvaxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4609557840 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

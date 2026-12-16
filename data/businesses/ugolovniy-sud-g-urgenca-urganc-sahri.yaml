@@ -1,0 +1,11 @@
+name: "Ugolovniy Sud g.Urgença"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Шерозий улица 14, Urganç şahri, Xorazm"
+location:
+  lat: 41.55584
+  lng: 60.62864
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125542194 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

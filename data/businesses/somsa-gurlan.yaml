@@ -1,0 +1,11 @@
+name: "Sömsa"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84298
+  lng: 60.39355
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924825044 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

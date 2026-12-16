@@ -1,0 +1,13 @@
+name: "Museum of Communication History"
+city: xorazm
+category: "diqqatga-sazovor/muzey"
+district: xiva
+address: "Amir Temur köçasi, Xiva tumani, Xorazm"
+location:
+  lat: 41.38687
+  lng: 60.36312
+description: "Xiva tumanidagi muzey."
+website: "http://xorazmiy.uz/oz/pages/view/183"
+logo: museum-of-communication-history-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/497537062 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

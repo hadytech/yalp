@@ -1,0 +1,11 @@
+name: "ZAGS"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "10, Urganç şahri, Xorazm"
+location:
+  lat: 41.55947
+  lng: 60.62343
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/456288736 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

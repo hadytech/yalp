@@ -1,0 +1,11 @@
+name: "Çanel Parfum"
+city: xorazm
+category: "savdo/dokon"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38135
+  lng: 60.35649
+description: "Xiva tumanidagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11022812327 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Milliy bank"
+city: xorazm
+category: "moliya/bank"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84454
+  lng: 60.39085
+description: "Gurlandagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866507682 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

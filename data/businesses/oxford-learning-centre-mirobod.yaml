@@ -1,0 +1,12 @@
+name: "OXFORD Learning Centre"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29466
+  lng: 69.27618
+description: "Miroboddagi maktab."
+phones: ["+998 90 334 51 11"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5107757139 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

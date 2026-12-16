@@ -1,0 +1,11 @@
+name: "Yangibazar Dexqon Bozori"
+city: xorazm
+category: "savdo/bozor"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70617
+  lng: 60.52936
+description: "Yangibozordagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1287654177 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

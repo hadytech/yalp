@@ -1,0 +1,11 @@
+name: "Genesis education"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28455
+  lng: 69.23007
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1562277731 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

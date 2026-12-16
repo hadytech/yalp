@@ -1,0 +1,11 @@
+name: "Asaka bank Xazorasp filiali"
+city: xorazm
+category: "moliya/bank"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32950
+  lng: 61.07219
+description: "Hazoraspdagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7353858868 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

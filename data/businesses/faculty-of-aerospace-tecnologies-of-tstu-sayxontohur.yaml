@@ -1,0 +1,11 @@
+name: "Faculty of aerospace teçnologies of TSTU"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Labzak köçasi 107, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33332
+  lng: 69.26292
+description: "Şayxontohurdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32781080 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

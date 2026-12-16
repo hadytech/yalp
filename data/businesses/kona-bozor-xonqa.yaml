@@ -1,0 +1,11 @@
+name: "KONA BOZOR"
+city: xorazm
+category: "savdo/bozor"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47301
+  lng: 60.78950
+description: "Xonqadagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13105497567 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

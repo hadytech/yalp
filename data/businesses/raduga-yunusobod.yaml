@@ -1,0 +1,11 @@
+name: "Raduga"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36595
+  lng: 69.27933
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/240374567 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "SHOH mebel"
+city: xorazm
+category: "savdo/dokon"
+district: urganch
+address: "Yoşlik köçasi 5, Urganç tumani, Xorazm"
+location:
+  lat: 41.57407
+  lng: 60.60227
+description: "Urganç tumanidagi dökon."
+phones: ["+998 91 424 92 92"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6639562186 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

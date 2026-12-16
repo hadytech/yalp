@@ -1,0 +1,11 @@
+name: "Makon milliy taomlar"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53492
+  lng: 60.65712
+description: "Urganç şahridagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893017352 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

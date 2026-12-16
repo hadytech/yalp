@@ -1,0 +1,11 @@
+name: "Detskiy sad \"Malenkiy geniy\""
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26430
+  lng: 69.21257
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5466929721 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

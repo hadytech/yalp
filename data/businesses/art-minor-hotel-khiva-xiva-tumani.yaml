@@ -1,0 +1,11 @@
+name: "Art Minor Hotel Khiva"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37611
+  lng: 60.36173
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13936415704 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

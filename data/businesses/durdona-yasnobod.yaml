@@ -1,0 +1,11 @@
+name: "Durdona"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28600
+  lng: 69.33927
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/444125202 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

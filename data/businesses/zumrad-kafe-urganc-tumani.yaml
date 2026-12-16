@@ -1,0 +1,12 @@
+name: "Zumrad Kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.53860
+  lng: 60.54012
+description: "Urganç tumanidagi kafe."
+phones: ["+998 95 620 75 52"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5807032554 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

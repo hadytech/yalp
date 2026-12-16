@@ -1,0 +1,11 @@
+name: "Kompyuter shop Urgench"
+city: xorazm
+category: "savdo/kompyuter"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55610
+  lng: 60.62572
+description: "Urganç şahridagi kompyuter dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11883368103 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

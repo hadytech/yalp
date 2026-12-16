@@ -1,0 +1,11 @@
+name: "Det sad № 604 (Turon Nuri)"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.26863
+  lng: 69.15509
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1550636525 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

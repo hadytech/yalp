@@ -1,0 +1,14 @@
+name: "Intermed Inovation"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Ал-Хоразмий 21/3, Urganç şahri, Xorazm"
+location:
+  lat: 41.54433
+  lng: 60.63103
+description: "Urganç şahridagi dorixona."
+phones: ["+998 91 422 48 44"]
+website: "https://imed.uz/"
+logo: intermed-inovation-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7097592868 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

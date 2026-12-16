@@ -1,0 +1,11 @@
+name: "Billiyard"
+city: xorazm
+category: "savdo/dokon"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84551
+  lng: 60.39045
+description: "Gurlandagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799151586 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

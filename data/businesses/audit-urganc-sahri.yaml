@@ -1,0 +1,11 @@
+name: "AUDIT"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Islom Karimov köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55224
+  lng: 60.63312
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4456108990 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

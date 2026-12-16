@@ -1,0 +1,11 @@
+name: "Yakka Saroy töyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84253
+  lng: 60.37689
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1273806013 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

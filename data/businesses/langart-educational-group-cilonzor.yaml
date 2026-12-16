@@ -1,0 +1,11 @@
+name: "LangArt Educational Group"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Muqimiy köçasi 158, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29471
+  lng: 69.22044
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/44421903 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "AhmadÇiz"
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55683
+  lng: 60.63691
+description: "Urganç şahridagi qahvaxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5377277223 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

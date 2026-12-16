@@ -1,0 +1,11 @@
+name: "Secondary general education school number 59"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32298
+  lng: 69.24765
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/521748977 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

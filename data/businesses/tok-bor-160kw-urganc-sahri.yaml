@@ -1,0 +1,13 @@
+name: "Tok Bor 160kW"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54530
+  lng: 60.62259
+description: "Urganç şahridagi yoqilği quyiş."
+website: "https://tokbor.uz/"
+logo: tok-bor-160kw-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12071354909 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

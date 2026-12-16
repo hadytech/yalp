@@ -1,0 +1,11 @@
+name: "218-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24708
+  lng: 69.31426
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/229243194 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

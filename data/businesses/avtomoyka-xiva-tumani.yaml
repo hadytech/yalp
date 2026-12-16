@@ -1,0 +1,11 @@
+name: "Avtomoyka"
+city: xorazm
+category: "avto/avtoservis"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38321
+  lng: 60.37149
+description: "Xiva tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4908528521 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

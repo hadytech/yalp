@@ -1,0 +1,11 @@
+name: "27"
+city: xorazm
+category: "xizmat/pochta"
+district: gurlan
+address: "Аккум, Gurlan tumani, Xorazm"
+location:
+  lat: 41.94214
+  lng: 60.30660
+description: "Gurlandagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4786841521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

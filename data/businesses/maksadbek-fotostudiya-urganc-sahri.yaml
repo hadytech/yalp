@@ -1,0 +1,11 @@
+name: "\"Maksadbek\" FotoStudiya"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Шерозий улица 10, Urganç şahri, Xorazm"
+location:
+  lat: 41.55417
+  lng: 60.62728
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4393160290 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

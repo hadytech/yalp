@@ -1,0 +1,12 @@
+name: "D.I.Mendeleev nomidagi Rossiya kimyo-texnologiya universiteti Toşkent filiali"
+city: toshkent
+category: "talim/kollej"
+district: mirzo-ulugbek
+address: "TT3-1 47, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.36449
+  lng: 69.39276
+description: "Mirzo Uluğbekdagi kollej."
+website: "https://muctr.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/190375531 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

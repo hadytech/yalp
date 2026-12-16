@@ -1,0 +1,11 @@
+name: "PÖLAT MANTI"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71554
+  lng: 60.51940
+description: "Yangibozordagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1366487773 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

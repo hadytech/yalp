@@ -1,0 +1,11 @@
+name: "290"
+city: toshkent
+category: "talim/maktab"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.23431
+  lng: 69.35101
+description: "Bektemirdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/384282711 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

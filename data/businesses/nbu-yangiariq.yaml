@@ -1,0 +1,14 @@
+name: "NBU"
+city: xorazm
+category: "moliya/bank"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36370
+  lng: 60.60858
+description: "Yangiariqdagi bank."
+phones: ["+998 78 147 15 62"]
+website: "https://nbu.uz"
+logo: nbu-yangiariq.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12211156661 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

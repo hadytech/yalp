@@ -1,0 +1,11 @@
+name: "Turon"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Xonqa köçasi 107, Urganç şahri, Xorazm"
+location:
+  lat: 41.53440
+  lng: 60.66148
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6436160608 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

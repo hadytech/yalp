@@ -1,0 +1,11 @@
+name: "Lazzat dökon"
+city: xorazm
+category: "savdo/bozor"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83505
+  lng: 60.41164
+description: "Gurlandagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11117374194 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

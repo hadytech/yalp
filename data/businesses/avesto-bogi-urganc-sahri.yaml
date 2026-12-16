@@ -1,0 +1,11 @@
+name: "Avesto Boği"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: urganch-shahri
+address: "Avesto köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54760
+  lng: 60.62825
+description: "Urganç şahridagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/327668758 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

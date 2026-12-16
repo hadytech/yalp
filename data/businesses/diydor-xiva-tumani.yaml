@@ -1,0 +1,11 @@
+name: "Diydor"
+city: xorazm
+category: "savdo/texnika"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38654
+  lng: 60.35869
+description: "Xiva tumanidagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/790667335 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

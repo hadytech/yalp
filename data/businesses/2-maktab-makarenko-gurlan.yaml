@@ -1,0 +1,11 @@
+name: "2-maktab, makarenko"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Sohibkor köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.84248
+  lng: 60.39538
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/736718063 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

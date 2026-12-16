@@ -1,0 +1,11 @@
+name: "Bolalar uyi"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Buxoro köçasi 11, Urganç şahri, Xorazm"
+location:
+  lat: 41.56443
+  lng: 60.61023
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827802368 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Dorixona 24/7"
+city: xorazm
+category: "sogliq/dorixona"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84304
+  lng: 60.40835
+description: "Gurlandagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11868202352 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

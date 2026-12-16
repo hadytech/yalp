@@ -1,0 +1,12 @@
+name: "Toşkent avtomobil yöllar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29980
+  lng: 69.21384
+description: "Çilonzordagi kollej."
+website: "http://www.tayk.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/476213818 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

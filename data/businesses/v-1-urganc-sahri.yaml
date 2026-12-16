@@ -1,0 +1,11 @@
+name: "V-1"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53491
+  lng: 60.66069
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5365524421 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

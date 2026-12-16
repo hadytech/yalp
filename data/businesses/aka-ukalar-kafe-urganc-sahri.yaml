@@ -1,0 +1,11 @@
+name: "Aka ukalar kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Fidokorlar köçasi 1, Urganç şahri, Xorazm"
+location:
+  lat: 41.56775
+  lng: 60.59236
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125375169 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

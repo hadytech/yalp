@@ -1,0 +1,11 @@
+name: "Şkola №245"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31069
+  lng: 69.18098
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/335699120 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

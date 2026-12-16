@@ -1,0 +1,11 @@
+name: "School 155"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28493
+  lng: 69.32738
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/591218284 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

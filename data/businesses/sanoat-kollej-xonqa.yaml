@@ -1,0 +1,11 @@
+name: "SANOAT KOLLEJ"
+city: xorazm
+category: "talim/kollej"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48518
+  lng: 60.77491
+description: "Xonqadagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762046961 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

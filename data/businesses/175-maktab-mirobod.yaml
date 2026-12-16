@@ -1,0 +1,11 @@
+name: "175-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27562
+  lng: 69.28940
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2369763 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

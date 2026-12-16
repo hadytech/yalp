@@ -1,0 +1,11 @@
+name: "\"Muso\" (market)"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55207
+  lng: 60.59752
+description: "Urganç tumanidagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5380733530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

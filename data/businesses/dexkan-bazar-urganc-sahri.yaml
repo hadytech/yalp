@@ -1,0 +1,11 @@
+name: "Dexkan bazar"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56487
+  lng: 60.60718
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/438274617 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

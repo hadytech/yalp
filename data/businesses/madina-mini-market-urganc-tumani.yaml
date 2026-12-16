@@ -1,0 +1,11 @@
+name: "Madina mini market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58583
+  lng: 60.61472
+description: "Urganç tumanidagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11882972394 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Milliy gvardiya"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71591
+  lng: 60.53374
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989879684 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

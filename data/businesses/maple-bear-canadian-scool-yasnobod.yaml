@@ -1,0 +1,11 @@
+name: "Maple Bear Canadian School"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Mirzo Bobur köçasi 35, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.33120
+  lng: 69.38154
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/720877100 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

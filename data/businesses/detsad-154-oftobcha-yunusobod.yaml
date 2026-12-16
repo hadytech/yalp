@@ -1,0 +1,11 @@
+name: "Detsad 154 \"Oftobcha\""
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32950
+  lng: 69.27803
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/557853775 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

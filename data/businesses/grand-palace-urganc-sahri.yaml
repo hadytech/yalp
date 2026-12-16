@@ -1,0 +1,11 @@
+name: "Grand Palace"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54582
+  lng: 60.61656
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/187012896 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

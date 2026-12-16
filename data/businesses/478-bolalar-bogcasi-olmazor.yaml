@@ -1,0 +1,11 @@
+name: "478--bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36579
+  lng: 69.20703
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/452247769 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

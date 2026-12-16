@@ -1,0 +1,13 @@
+name: "Islambek Travel"
+city: xorazm
+category: "savdo/dokon"
+district: xiva
+address: "Zargarlar 60, Xiva tumani, Xorazm"
+location:
+  lat: 41.37912
+  lng: 60.36238
+description: "Xiva tumanidagi dökon."
+phones: ["+998 91 999 33 22"]
+website: "https://www.islambektravel.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6652487987 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

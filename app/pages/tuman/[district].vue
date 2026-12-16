@@ -38,7 +38,8 @@ const total = computed(() => data.value?.items.length ?? 0)
 
 // The district's facts and its place on the map. The boundaries load in the
 // browser (useDistrictGeo), so the page itself stays light.
-const { t, name, locale } = useI18n()
+const { t, ensureExtras, name, locale } = useI18n()
+await ensureExtras()
 const me = computed(() => data.value?.districts.find((d) => d.slug === district))
 const names = computed(() => Object.fromEntries((data.value?.districts ?? []).map((d) => [d.slug, d.name])))
 const geo = useDistrictGeo()
@@ -120,7 +121,7 @@ useHead({
 
     <section v-for="g in groups" :key="g.slug" class="mb-8">
       <div class="flex items-baseline justify-between mb-2">
-        <h2 class="font-semibold">{{ g.icon }} {{ name('cat', g.slug, g.name) }}</h2>
+        <h2 class="font-semibold"><Icon3d v-if="g.icon" :name="g.icon" :size="22" /> {{ name('cat', g.slug, g.name) }}</h2>
         <NuxtLink
           :to="`/${cityOf}/${district}/${g.slug}`"
           class="text-sm text-accent"

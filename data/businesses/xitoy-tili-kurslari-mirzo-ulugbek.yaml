@@ -1,0 +1,12 @@
+name: "Xitoy tili kurslari"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31806
+  lng: 69.29632
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 95 198 86 85"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4917007824 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

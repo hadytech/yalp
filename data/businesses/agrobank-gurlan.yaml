@@ -1,0 +1,11 @@
+name: "Agrobank"
+city: xorazm
+category: "moliya/bank"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84462
+  lng: 60.39274
+description: "Gurlandagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7955003985 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

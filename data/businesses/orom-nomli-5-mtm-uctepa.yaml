@@ -1,0 +1,11 @@
+name: "\"Orom\" nomli 5-MTM"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31442
+  lng: 69.17549
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/660680926 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

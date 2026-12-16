@@ -1,0 +1,11 @@
+name: "Tavallud Kafe"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi 27, Urganç şahri, Xorazm"
+location:
+  lat: 41.55338
+  lng: 60.63205
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/640327352 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

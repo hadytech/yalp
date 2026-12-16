@@ -1,0 +1,11 @@
+name: "Kafe Nodirbek elegant taomlar"
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53939
+  lng: 60.63253
+description: "Urganç şahridagi qahvaxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5353244940 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

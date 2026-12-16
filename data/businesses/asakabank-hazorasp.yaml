@@ -1,0 +1,13 @@
+name: "Asakabank"
+city: xorazm
+category: "moliya/bank"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.28427
+  lng: 61.14096
+description: "Hazoraspdagi bank."
+phones: ["+998 78 147 65 90"]
+website: "https://www.asakabank.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10542973304 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "TsUM"
+city: xorazm
+category: "savdo/supermarket"
+district: urganch-shahri
+address: "Özbekiston köçasi 2, Urganç şahri, Xorazm"
+location:
+  lat: 41.55571
+  lng: 60.62166
+description: "Urganç şahridagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/276926519 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

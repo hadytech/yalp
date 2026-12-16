@@ -1,0 +1,11 @@
+name: "Boği Sebzor"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "27, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33536
+  lng: 69.24932
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/237768616 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

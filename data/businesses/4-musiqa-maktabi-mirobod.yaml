@@ -1,0 +1,11 @@
+name: "№4 musiqa maktabi"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27216
+  lng: 69.27492
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/466584126 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

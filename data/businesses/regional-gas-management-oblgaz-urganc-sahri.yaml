@@ -1,0 +1,11 @@
+name: "Regional Gas Management (OblGaz)"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Узбекистон овози улица 62, Urganç şahri, Xorazm"
+location:
+  lat: 41.55547
+  lng: 60.63991
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4395794996 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

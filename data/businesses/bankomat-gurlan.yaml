@@ -1,0 +1,11 @@
+name: "Bankomat"
+city: xorazm
+category: "moliya/bank"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82905
+  lng: 60.37781
+description: "Gurlandagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270364768 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

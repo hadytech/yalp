@@ -1,0 +1,11 @@
+name: "Metan zapravka"
+city: xorazm
+category: "avto/yoqilgi"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.69614
+  lng: 60.53368
+description: "Yangibozordagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1300698371 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

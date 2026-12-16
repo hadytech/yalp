@@ -1,0 +1,11 @@
+name: "Çertovo koleso"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55187
+  lng: 60.61381
+description: "Urganç şahridagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5056224127 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xoçu steyk"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi 52, Urganç şahri, Xorazm"
+location:
+  lat: 41.55647
+  lng: 60.63175
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/929180260 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

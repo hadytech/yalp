@@ -1,0 +1,11 @@
+name: "Detskiy sad №588"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33832
+  lng: 69.17249
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/510249748 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

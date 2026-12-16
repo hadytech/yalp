@@ -1,0 +1,11 @@
+name: "Torgovie ryadi"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "Jizzah köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55376
+  lng: 60.62134
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/187012899 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

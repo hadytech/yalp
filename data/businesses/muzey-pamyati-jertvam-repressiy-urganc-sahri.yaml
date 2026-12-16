@@ -1,0 +1,11 @@
+name: "Muzey pamyati jertvam repressiy"
+city: xorazm
+category: "diqqatga-sazovor/muzey"
+district: urganch-shahri
+address: "8/1, Urganç şahri, Xorazm"
+location:
+  lat: 41.56478
+  lng: 60.62296
+description: "Urganç şahridagi muzey."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/456488831 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "ANDALIB RUS BOQCHA"
+city: xorazm
+category: "talim/bogcha"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47939
+  lng: 60.77181
+description: "Xonqadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13108521987 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,14 @@
+name: "Özsanoatqurilişbank"
+city: xorazm
+category: "moliya/bank"
+district: xiva
+address: "Amir Temur köçasi, Xiva tumani, Xorazm"
+location:
+  lat: 41.37828
+  lng: 60.37476
+description: "Xiva tumanidagi bank."
+phones: ["+998 71 200 43 43"]
+website: "https://sqb.uz"
+logo: ozsanoatqurilisbank-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10002830401 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Komiljon Otaniyozov markazi"
+city: xorazm
+category: "diqqatga-sazovor/muzey"
+district: urganch
+address: "уллица Комилжона Атаниязова, Urganç tumani, Xorazm"
+location:
+  lat: 41.54795
+  lng: 60.59746
+description: "Urganç tumanidagi muzey."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/699628257 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

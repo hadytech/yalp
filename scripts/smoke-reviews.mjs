@@ -352,7 +352,7 @@ check('a submission from another origin is refused',
 // for eight things.
 console.log('\nLentadagi bitta oyna:\n')
 
-await page.goto(`${ORIGIN}/`, { waitUntil: 'networkidle' })
+await page.goto(`${ORIGIN}/royxat`, { waitUntil: 'networkidle' })
 await page.waitForTimeout(600)
 
 const box = page.locator('section textarea').first()
@@ -407,7 +407,7 @@ check('the box is empty again', (await box.inputValue()) === '')
 // A place the directory does not have: same box, no category asked.
 const fresh = await browser.newContext()
 const freshPage = await fresh.newPage()
-await freshPage.goto(`${ORIGIN}/`, { waitUntil: 'networkidle' })
+await freshPage.goto(`${ORIGIN}/royxat`, { waitUntil: 'networkidle' })
 await freshPage.waitForTimeout(600)
 const box2 = freshPage.locator('section textarea').first()
 await box2.fill('Lolazor qahvaxonasi, ertalabki non hali issiq böladi.')
@@ -442,7 +442,7 @@ await fresh.close()
 // row in a YAML file nothing reads.
 console.log('\nIkki şahar:\n')
 
-await page.goto(`${ORIGIN}/`, { waitUntil: 'networkidle' })
+await page.goto(`${ORIGIN}/royxat`, { waitUntil: 'networkidle' })
 await page.waitForTimeout(400)
 
 /**
@@ -464,11 +464,11 @@ check('the default city is first and current',
 const otherTab = tabs.nth(1)
 const otherName = (await otherTab.innerText()).trim()
 check('the second tab is Xorazm', /xorazm/i.test(otherName), otherName)
-check('each tab is its own page', (await otherTab.getAttribute('href')) === '/xorazm',
+check('each tab is its own page', (await otherTab.getAttribute('href')) === '/xorazm/royxat',
   String(await otherTab.getAttribute('href')))
 
 // A file, not a filtered render: it has to be right before any JS runs.
-const xorazmHtml = await (await fetch(`${ORIGIN}/xorazm`)).text()
+const xorazmHtml = await (await fetch(`${ORIGIN}/xorazm/royxat`)).text()
 check('the Xorazm page is served as its own document',
   xorazmHtml.includes('Xorazm') && xorazmHtml.includes('Şahar tanlaş'))
 

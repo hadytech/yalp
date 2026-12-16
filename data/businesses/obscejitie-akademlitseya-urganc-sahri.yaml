@@ -1,0 +1,11 @@
+name: "Obşçejitie AkademLitseya"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55256
+  lng: 60.62740
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4508731392 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

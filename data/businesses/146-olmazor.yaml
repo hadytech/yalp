@@ -1,0 +1,11 @@
+name: "146"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36799
+  lng: 69.21184
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/452247768 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

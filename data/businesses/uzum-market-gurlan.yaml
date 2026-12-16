@@ -1,0 +1,11 @@
+name: "UZUM MARKET"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83436
+  lng: 60.38587
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1269302059 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

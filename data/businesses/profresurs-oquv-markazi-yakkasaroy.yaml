@@ -1,0 +1,11 @@
+name: "PROFRESURS - Öquv markazi"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Bogibuston 4-ötiş köçasi, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.26428
+  lng: 69.22366
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4702018821 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

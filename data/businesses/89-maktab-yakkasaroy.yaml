@@ -1,0 +1,11 @@
+name: "89-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28558
+  lng: 69.25179
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1553434803 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Detskaya bolnitsa"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56666
+  lng: 60.62744
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2233622 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

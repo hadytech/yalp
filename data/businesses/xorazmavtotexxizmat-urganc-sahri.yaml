@@ -1,0 +1,12 @@
+name: "Xorazmavtotexxizmat"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52763
+  lng: 60.63706
+description: "Urganç şahridagi avtoservis."
+website: "http://www.xorazmatx.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/7805470 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

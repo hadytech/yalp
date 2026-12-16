@@ -1,0 +1,13 @@
+name: "KINGDOM EDUCATION"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Furqat köçasi 11А, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30813
+  lng: 69.24510
+description: "Çilonzordagi maktab."
+phones: ["+998 93 500 22 00"]
+website: "http://www.kingdomedu.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8772421817 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

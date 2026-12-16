@@ -1,0 +1,11 @@
+name: "Gurlan hayoti gazetasi"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83788
+  lng: 60.39974
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11925410238 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

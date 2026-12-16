@@ -1,0 +1,11 @@
+name: "Farsaj avtazapçast"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85407
+  lng: 60.38416
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866526551 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

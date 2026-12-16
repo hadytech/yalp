@@ -1,0 +1,11 @@
+name: "Tuyamuyin-Urganç MSKFB"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "43/3, Urganç şahri, Xorazm"
+location:
+  lat: 41.56837
+  lng: 60.61061
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1127507946 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

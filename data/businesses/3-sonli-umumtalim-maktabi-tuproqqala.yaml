@@ -1,0 +1,11 @@
+name: "3 - sonli umumtaʼlim maktabi"
+city: xorazm
+category: "talim/maktab"
+district: tuproqqala
+address: "P. Rizayev köçasi 5, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21063
+  lng: 61.32460
+description: "Tuproqqalʼadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672333097 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

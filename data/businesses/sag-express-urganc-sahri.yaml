@@ -1,0 +1,13 @@
+name: "SAG Express"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53082
+  lng: 60.61144
+description: "Urganç şahridagi dökon."
+phones: ["+998 55 701 04 04"]
+website: "https://sag.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11854257637 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "401- bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28946
+  lng: 69.17635
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1482469749 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

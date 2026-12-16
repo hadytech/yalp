@@ -1,0 +1,11 @@
+name: "33 maktab"
+city: xorazm
+category: "talim/maktab"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.50854
+  lng: 60.66417
+description: "Urganç tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827889290 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "EMU poçta"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi 67, Urganç şahri, Xorazm"
+location:
+  lat: 41.55576
+  lng: 60.63119
+description: "Urganç şahridagi poçta."
+phones: ["+998 93 381 19 49"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10708948205 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

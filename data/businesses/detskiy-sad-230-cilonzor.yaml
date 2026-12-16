@@ -1,0 +1,11 @@
+name: "Detskiy sad №230"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Чиланзар 3 квартал, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28549
+  lng: 69.22198
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/589211914 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Akademik litsey"
+city: toshkent
+category: "talim/kollej"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.25359
+  lng: 69.38137
+description: "Bektemirdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/417204027 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

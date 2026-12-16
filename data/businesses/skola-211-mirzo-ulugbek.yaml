@@ -1,0 +1,11 @@
+name: "Şkola №211"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35466
+  lng: 69.38818
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/190375439 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "BENZIN MRTAN"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55327
+  lng: 60.67059
+description: "Urganç tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11898033631 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

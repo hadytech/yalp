@@ -1,0 +1,11 @@
+name: "26 maktab"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Islom Karimov köçasi 215, Urganç şahri, Xorazm"
+location:
+  lat: 41.55374
+  lng: 60.66678
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827237122 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

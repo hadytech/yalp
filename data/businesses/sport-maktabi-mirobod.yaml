@@ -1,0 +1,11 @@
+name: "Sport maktabi"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24889
+  lng: 69.31085
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/425974427 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

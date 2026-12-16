@@ -1,0 +1,11 @@
+name: "ECO METAN"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53015
+  lng: 60.67254
+description: "Urganç şahridagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11042778713 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

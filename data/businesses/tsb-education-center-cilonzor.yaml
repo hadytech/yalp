@@ -1,0 +1,14 @@
+name: "TSB education center"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26096
+  lng: 69.19582
+description: "Çilonzordagi maktab."
+phones: ["+998 94 617 47 98"]
+website: "https://t.me/Tsb777"
+logo: tsb-education-center-cilonzor.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6187425285 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

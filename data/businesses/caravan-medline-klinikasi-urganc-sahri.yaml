@@ -1,0 +1,11 @@
+name: "Caravan Medline klinikasi"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53064
+  lng: 60.67205
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/828143679 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

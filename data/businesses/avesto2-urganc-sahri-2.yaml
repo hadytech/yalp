@@ -1,0 +1,11 @@
+name: "Avesto2"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Шерозий улица 5, Urganç şahri, Xorazm"
+location:
+  lat: 41.55363
+  lng: 60.62640
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/986953222 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

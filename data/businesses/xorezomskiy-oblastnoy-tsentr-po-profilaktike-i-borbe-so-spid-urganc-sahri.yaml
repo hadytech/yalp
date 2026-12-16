@@ -1,0 +1,11 @@
+name: "Xorezomskiy oblastnoy Tsentr po profilaktike i borbe so SPID"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Xonqa köçasi 62B, Urganç şahri, Xorazm"
+location:
+  lat: 41.53929
+  lng: 60.64118
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/463196833 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

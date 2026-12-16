@@ -1,0 +1,11 @@
+name: "Gor GAI"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Xonka köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53195
+  lng: 60.67011
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/828143654 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

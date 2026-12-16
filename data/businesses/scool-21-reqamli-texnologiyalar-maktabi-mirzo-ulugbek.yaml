@@ -1,0 +1,12 @@
+name: "School 21 - Reqamli Texnologiyalar Maktabi"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Ziyolilar köçasi 13, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33836
+  lng: 69.33602
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 93 039 44 47"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1551984517 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

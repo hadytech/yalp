@@ -1,0 +1,12 @@
+name: "Bekimmatov Rahmatjon"
+city: xorazm
+category: "savdo/dokon"
+district: yangibozor
+address: "oslar 10, Yangibozor tumani, Xorazm"
+location:
+  lat: 41.74702
+  lng: 60.52105
+description: "Yangibozordagi dökon."
+phones: ["+998 88 116 84 79"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10140170622 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "102-maktab"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32959
+  lng: 69.22031
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1376324530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

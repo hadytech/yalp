@@ -1,0 +1,11 @@
+name: "Şörtak kafe & bar"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53022
+  lng: 60.67384
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893549776 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

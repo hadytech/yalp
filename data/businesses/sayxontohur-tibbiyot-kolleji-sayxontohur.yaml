@@ -1,0 +1,11 @@
+name: "Şayxontohur Tibbiyot Kolleji"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32606
+  lng: 69.21090
+description: "Şayxontohurdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/518865257 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

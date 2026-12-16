@@ -1,0 +1,11 @@
+name: "Detskiy sad №575"
+city: toshkent
+category: "talim/bogcha"
+district: bektemir
+address: "Rohat köçasi 12a, Bektemir tumani, Toşkent"
+location:
+  lat: 41.24764
+  lng: 69.37273
+description: "Bektemirdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/142457653 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

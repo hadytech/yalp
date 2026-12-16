@@ -1,0 +1,11 @@
+name: "Taşkentskiy professionalniy kolledj miloserdiya"
+city: toshkent
+category: "talim/kollej"
+district: yakkasaroy
+address: "116, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29554
+  lng: 69.26419
+description: "Yakkasaroydagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/182247012 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Metan+Propan Şark Guzali"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.61250
+  lng: 60.51951
+description: "Urganç tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7234557886 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

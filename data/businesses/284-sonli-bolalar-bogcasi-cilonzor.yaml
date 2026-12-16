@@ -1,0 +1,11 @@
+name: "284-sonli bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29256
+  lng: 69.20288
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/506019974 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

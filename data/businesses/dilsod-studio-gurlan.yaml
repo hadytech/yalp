@@ -1,0 +1,11 @@
+name: "Dilshod studio"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83549
+  lng: 60.38606
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11118948959 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

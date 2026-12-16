@@ -1,0 +1,11 @@
+name: "\"Nodira Çoliş\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Puşkinl köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55582
+  lng: 60.66181
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5484142934 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

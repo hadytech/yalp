@@ -22,7 +22,8 @@ const props = defineProps<{
   label: string
 }>()
 
-const { t } = useI18n()
+const { t, ensureExtras } = useI18n()
+await ensureExtras()
 
 const view = computed(() => {
   const pts = allPoints(props.features)

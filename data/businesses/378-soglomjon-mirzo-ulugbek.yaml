@@ -1,0 +1,11 @@
+name: "№378 Soğlomjon"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35218
+  lng: 69.36103
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/476217529 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

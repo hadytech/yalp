@@ -1,0 +1,11 @@
+name: "POST GAI"
+city: xorazm
+category: "xizmat/idora"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46745
+  lng: 60.75329
+description: "Xonqadagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1487605228 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

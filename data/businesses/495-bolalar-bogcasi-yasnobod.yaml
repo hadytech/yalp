@@ -1,0 +1,11 @@
+name: "№495 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29612
+  lng: 69.35626
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/143700123 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

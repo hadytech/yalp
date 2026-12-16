@@ -1,0 +1,11 @@
+name: "Pensiya jamğarmasi (SABZ)"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71769
+  lng: 60.51799
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989840491 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

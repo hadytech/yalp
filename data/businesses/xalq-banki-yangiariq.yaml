@@ -1,0 +1,13 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.37007
+  lng: 60.59923
+description: "Yangiariqdagi bank."
+website: "https://xb.uz"
+logo: xalq-banki-yangiariq.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7353858850 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

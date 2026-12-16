@@ -1,0 +1,11 @@
+name: "School №308"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Qorasuv 1 mavzesi 17/2, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33842
+  lng: 69.37422
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/123067106 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

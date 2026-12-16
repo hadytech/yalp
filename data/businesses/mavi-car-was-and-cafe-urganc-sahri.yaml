@@ -1,0 +1,11 @@
+name: "Mavi car wash and cafe"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.58167
+  lng: 60.60767
+description: "Urganç şahridagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11882972389 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

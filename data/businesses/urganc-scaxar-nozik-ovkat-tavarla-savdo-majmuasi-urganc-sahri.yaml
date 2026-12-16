@@ -1,0 +1,11 @@
+name: "Urganç şçaxar \"Nozik Ovkat tavarla\" savdo majmuasi"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56715
+  lng: 60.59495
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1132739009 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

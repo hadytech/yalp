@@ -1,0 +1,11 @@
+name: "Daşa kala steni"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37293
+  lng: 60.35936
+description: "Xiva tumanidagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/496551914 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

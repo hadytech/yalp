@@ -1,0 +1,11 @@
+name: "Aka Ukalar 1"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58131
+  lng: 60.57041
+description: "Urganç tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1280206065 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

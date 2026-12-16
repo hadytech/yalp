@@ -1,0 +1,11 @@
+name: "Detskiy sad №286 \"Navruz\""
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29649
+  lng: 69.20835
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1378047001 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

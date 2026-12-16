@@ -1,0 +1,11 @@
+name: "Kolledj sferi uslug"
+city: toshkent
+category: "talim/kollej"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27373
+  lng: 69.24374
+description: "Yakkasaroydagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1925791814 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

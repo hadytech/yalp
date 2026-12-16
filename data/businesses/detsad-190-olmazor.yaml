@@ -1,0 +1,11 @@
+name: "Detsad №190"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33261
+  lng: 69.24929
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/425312209 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

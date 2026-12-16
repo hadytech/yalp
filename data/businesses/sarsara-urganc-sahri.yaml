@@ -1,0 +1,11 @@
+name: "Şarşara"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54230
+  lng: 60.60383
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/809996779 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

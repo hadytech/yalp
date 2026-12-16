@@ -1,0 +1,11 @@
+name: "Akadem. Litsey №1"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Islom Karimov köçasi 57, Urganç şahri, Xorazm"
+location:
+  lat: 41.55247
+  lng: 60.62694
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/448138552 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

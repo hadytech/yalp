@@ -1,0 +1,11 @@
+name: "Toşkent quriliş va milliy hunarmandçilik kasb-hunar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.34690
+  lng: 69.22319
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1396579412 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

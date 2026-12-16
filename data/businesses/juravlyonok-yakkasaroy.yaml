@@ -1,0 +1,11 @@
+name: "Juravlyonok"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28210
+  lng: 69.25417
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/442700818 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

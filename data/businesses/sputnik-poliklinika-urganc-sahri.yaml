@@ -1,0 +1,11 @@
+name: "Sputnik poliklinika"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Navruz köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.58787
+  lng: 60.58371
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015826821 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

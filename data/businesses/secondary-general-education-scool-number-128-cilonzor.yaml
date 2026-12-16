@@ -1,0 +1,11 @@
+name: "Secondary general education school number 128"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Seul köçasi 49, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29981
+  lng: 69.22850
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/107531513 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

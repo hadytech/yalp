@@ -1,0 +1,11 @@
+name: "ANVAR METON"
+city: xorazm
+category: "avto/yoqilgi"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46805
+  lng: 60.75074
+description: "Xonqadagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1483706548 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

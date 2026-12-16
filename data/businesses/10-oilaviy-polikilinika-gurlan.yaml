@@ -1,0 +1,11 @@
+name: "10 - oilaviy polikilinika"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.87036
+  lng: 60.35075
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11119067242 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

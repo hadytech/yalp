@@ -1,0 +1,11 @@
+name: "MY.CAR TYUNING"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58373
+  lng: 60.61982
+description: "Urganç tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11881021239 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

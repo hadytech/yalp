@@ -1,0 +1,11 @@
+name: "Grizin taomlari"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56421
+  lng: 60.62064
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875632138 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

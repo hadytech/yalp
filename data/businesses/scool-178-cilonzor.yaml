@@ -1,0 +1,12 @@
+name: "School №178"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28773
+  lng: 69.21269
+description: "Çilonzordagi maktab."
+phones: ["+998 71 273 63 56"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13233308916 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

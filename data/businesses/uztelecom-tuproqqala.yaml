@@ -1,0 +1,11 @@
+name: "UZTELECOM"
+city: xorazm
+category: "xizmat/boshqa"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21753
+  lng: 61.30951
+description: "Tuproqqalʼadagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6295742282 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

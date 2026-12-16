@@ -1,0 +1,11 @@
+name: "maktab"
+city: xorazm
+category: "talim/maktab"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.19902
+  lng: 61.30073
+description: "Tuproqqalʼadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/834272799 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

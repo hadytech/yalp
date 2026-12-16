@@ -1,0 +1,11 @@
+name: "Yangibozor OIL"
+city: xorazm
+category: "avto/yoqilgi"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71773
+  lng: 60.49746
+description: "Yangibozordagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7117460807 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

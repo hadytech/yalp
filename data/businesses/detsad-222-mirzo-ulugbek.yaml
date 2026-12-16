@@ -1,0 +1,11 @@
+name: "detsad 222"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.40301
+  lng: 69.45225
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/178266375 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

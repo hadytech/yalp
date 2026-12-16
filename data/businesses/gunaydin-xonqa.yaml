@@ -1,0 +1,11 @@
+name: "GUNAYDIN"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47274
+  lng: 60.77443
+description: "Xonqadagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097837172 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

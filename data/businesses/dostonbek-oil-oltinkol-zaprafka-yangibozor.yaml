@@ -1,0 +1,11 @@
+name: "Dostonbek Oil (Oltinköl zaprafka)"
+city: xorazm
+category: "avto/yoqilgi"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.74844
+  lng: 60.51020
+description: "Yangibozordagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11941993507 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

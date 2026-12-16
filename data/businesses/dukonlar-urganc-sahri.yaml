@@ -1,0 +1,11 @@
+name: "Dukonlar"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "улица Зарбулок, Urganç şahri, Xorazm"
+location:
+  lat: 41.56893
+  lng: 60.60766
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1127507948 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

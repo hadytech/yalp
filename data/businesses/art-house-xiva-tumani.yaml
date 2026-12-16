@@ -1,0 +1,12 @@
+name: "Art House"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Abdulla Baltayev kòçasi 59, Xiva tumani, Xorazm"
+location:
+  lat: 41.38020
+  lng: 60.35852
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 429 83 03"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5684292521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

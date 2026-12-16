@@ -1,0 +1,11 @@
+name: "IT Center"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84159
+  lng: 60.39569
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11873952009 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

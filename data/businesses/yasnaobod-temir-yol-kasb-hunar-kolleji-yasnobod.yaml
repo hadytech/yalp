@@ -1,0 +1,11 @@
+name: "Yaşnaobod temir yöl kasb-hunar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Asalobod köçasi 113, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.27905
+  lng: 69.33766
+description: "Yaşnoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/114994530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

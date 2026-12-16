@@ -1,0 +1,13 @@
+name: "Viloyat kordiologiya markazi"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55597
+  lng: 60.68969
+description: "Urganç tumanidagi şifoxona."
+website: "https://cardiokhorezm.uz/"
+logo: viloyat-kordiologiya-markazi-urganc-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/375664592 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

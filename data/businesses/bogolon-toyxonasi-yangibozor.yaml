@@ -1,0 +1,11 @@
+name: "Boğolon töyxonasi"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.78837
+  lng: 60.43358
+description: "Yangibozordagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1300407794 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Muradbek 394"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22064
+  lng: 61.30061
+description: "Tuproqqalʼadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6295938861 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

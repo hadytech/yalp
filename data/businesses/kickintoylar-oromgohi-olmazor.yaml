@@ -1,0 +1,11 @@
+name: "Kiçkintoylar Oromgohi"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36912
+  lng: 69.19780
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10275688517 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "277-maktab"
+city: toshkent
+category: "talim/maktab"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.24756
+  lng: 69.28785
+description: "Sergelidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/220476928 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Goldstars International School"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Sağbon 30-berk köçasi 79, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34324
+  lng: 69.23270
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1509396910 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

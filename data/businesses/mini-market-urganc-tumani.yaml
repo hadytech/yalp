@@ -1,0 +1,11 @@
+name: "Mini Market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58228
+  lng: 60.60414
+description: "Urganç tumanidagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874253092 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

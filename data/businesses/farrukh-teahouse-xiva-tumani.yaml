@@ -1,0 +1,11 @@
+name: "Farrukh Teahouse"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37788
+  lng: 60.36059
+description: "Xiva tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/13916510 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

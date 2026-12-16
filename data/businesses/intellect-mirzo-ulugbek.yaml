@@ -1,0 +1,11 @@
+name: "Intellect"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzakalon Ismoiliy köçasi 1B, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31931
+  lng: 69.30404
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/150927235 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

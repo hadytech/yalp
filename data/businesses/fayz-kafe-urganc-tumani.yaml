@@ -1,0 +1,11 @@
+name: "Fayz kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.52549
+  lng: 60.58269
+description: "Urganç tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6809283185 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

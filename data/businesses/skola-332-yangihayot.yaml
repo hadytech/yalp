@@ -1,0 +1,11 @@
+name: "Şkola №332"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.21257
+  lng: 69.19544
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1210854847 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

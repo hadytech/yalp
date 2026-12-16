@@ -1,0 +1,11 @@
+name: "Kuba"
+city: xorazm
+category: "sport/sport-zal"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83563
+  lng: 60.38539
+description: "Gurlandagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11118962775 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

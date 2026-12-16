@@ -1,0 +1,11 @@
+name: "Poçta"
+city: xorazm
+category: "xizmat/pochta"
+district: gurlan
+address: "P.Mahmud köçasi 70, Gurlan tumani, Xorazm"
+location:
+  lat: 41.84170
+  lng: 60.39591
+description: "Gurlandagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270364797 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

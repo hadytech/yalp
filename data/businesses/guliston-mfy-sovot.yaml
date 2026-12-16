@@ -1,0 +1,11 @@
+name: "Guliston MFY"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.68745
+  lng: 60.20153
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035608428 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

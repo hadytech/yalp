@@ -1,0 +1,11 @@
+name: "Caramell"
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55624
+  lng: 60.63082
+description: "Urganç şahridagi qahvaxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6032272147 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

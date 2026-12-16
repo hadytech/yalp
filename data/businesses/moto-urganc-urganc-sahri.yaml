@@ -1,0 +1,11 @@
+name: "Moto Urganç"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Xonka köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.52950
+  lng: 60.67876
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5365334821 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

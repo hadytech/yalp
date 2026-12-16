@@ -1,0 +1,11 @@
+name: "hilook kamera dukoni"
+city: xorazm
+category: "savdo/dokon"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32634
+  lng: 61.07122
+description: "Hazoraspdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1315280868 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

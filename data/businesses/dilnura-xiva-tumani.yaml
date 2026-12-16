@@ -1,0 +1,11 @@
+name: "Dilnura"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37741
+  lng: 60.37300
+description: "Xiva tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5845477888 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

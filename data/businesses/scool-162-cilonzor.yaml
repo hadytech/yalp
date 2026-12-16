@@ -1,0 +1,11 @@
+name: "School №162"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor 3 mavzesi 52, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28532
+  lng: 69.22110
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/8461264 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

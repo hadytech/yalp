@@ -1,0 +1,11 @@
+name: "Muzikalnaya şkola"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28052
+  lng: 69.18735
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/110852584 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

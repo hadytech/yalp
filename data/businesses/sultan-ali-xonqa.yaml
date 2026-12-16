@@ -1,0 +1,11 @@
+name: "SULTAN ALI"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47681
+  lng: 60.77409
+description: "Xonqadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13111847335 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

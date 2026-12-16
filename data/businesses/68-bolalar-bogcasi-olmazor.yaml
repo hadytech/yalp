@@ -1,0 +1,11 @@
+name: "№68 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36268
+  lng: 69.18154
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/409967179 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

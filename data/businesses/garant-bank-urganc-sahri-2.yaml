@@ -1,0 +1,13 @@
+name: "Garant bank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55647
+  lng: 60.63709
+description: "Urganç şahridagi bank."
+phones: ["+998 62 228 46 43"]
+website: "https://www.garantbank.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11962648714 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

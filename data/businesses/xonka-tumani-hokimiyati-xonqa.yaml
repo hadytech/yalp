@@ -1,0 +1,11 @@
+name: "Xonka tumani hokimiyati"
+city: xorazm
+category: "xizmat/idora"
+district: xonqa
+address: "Xalqlar döstligi köçasi 30, Xonqa tumani, Xorazm"
+location:
+  lat: 41.47014
+  lng: 60.77320
+description: "Xonqadagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/394526163 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Yangiariq Market"
+city: xorazm
+category: "savdo/supermarket"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36637
+  lng: 60.59874
+description: "Yangiariqdagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762662540 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

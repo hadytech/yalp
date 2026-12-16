@@ -1,0 +1,11 @@
+name: "Family shop"
+city: xorazm
+category: "savdo/kiyim"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83707
+  lng: 60.38817
+description: "Gurlandagi kiyim dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866158501 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

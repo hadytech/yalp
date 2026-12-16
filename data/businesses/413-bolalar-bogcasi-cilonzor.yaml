@@ -1,0 +1,11 @@
+name: "413-bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27286
+  lng: 69.18967
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/139095067 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

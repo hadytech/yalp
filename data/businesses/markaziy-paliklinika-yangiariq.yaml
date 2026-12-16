@@ -1,0 +1,11 @@
+name: "Markaziy paliklinika"
+city: xorazm
+category: "sogliq/klinika"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.37197
+  lng: 60.60269
+description: "Yangiariqdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6187527685 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

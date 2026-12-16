@@ -4,14 +4,34 @@
     "icon": "https://urdu.uz/martxa/martxa/assets/images/logoursu.png",
     "kind": "page logo"
   },
+  "academic-lyceum-at-the-taskent-state-pedagogical-university-nizami-after-name-ya": {
+    "website": "https://www.uzmpu-al.uz/",
+    "icon": "https://www.uzmpu-al.uz/wp-content/uploads/2021/05/cropped-site_icon-180x180.png",
+    "kind": "apple-touch-icon"
+  },
+  "academic-lyceum-at-ttpu-olmazor": {
+    "website": "http://turin.uz",
+    "icon": "https://turin.uz/wp-content/uploads/2024/03/cropped-TTPU_logo_white-180x180.png",
+    "kind": "apple-touch-icon"
+  },
   "akfa-university": {
     "website": "https://centralasian.uz",
     "icon": "https://static.tildacdn.net/tild6461-3035-4331-a235-613030386137/152.png",
     "kind": "apple-touch-icon"
   },
+  "al-qala-xiva-tumani": {
+    "website": "https://booking.com/",
+    "icon": "https://www.booking.com/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
   "aliser-navoiy-nomli-ozbekiston-milliy-kutubxonasi-yunusobod": {
     "website": "https://www.natlib.uz/",
     "icon": "https://uznel.natlib.uz:444/FN/dl_image/uload/homepage/r00/image/uz/logo-e1428916338102.png",
+    "kind": "page logo"
+  },
+  "annex-hotel-khiva-xiva-tumani": {
+    "website": "https://annexhotel.uz/",
+    "icon": "https://annexhotel.uz/img/7748e14f09ac006c.webp",
     "kind": "page logo"
   },
   "baraka-cilonzor": {
@@ -209,6 +229,16 @@
     "icon": "https://barakamarket.uz/assets/logoOrange-PXfkVhm9.png",
     "kind": "svg icon"
   },
+  "beauty-saloon-kosmetologist-urganc-sahri": {
+    "website": "https://t.me/sadoqat_kosmetolog",
+    "icon": "https://telegram.org/img/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "beeline-urganc-sahri": {
+    "website": "https://beeline.uz",
+    "icon": "https://beeline.uz/img/logo/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
   "bellanitta-coffee-desserts-yakkasaroy": {
     "website": "https://bellanitta.taplink.ws/",
     "icon": "https://taplink.st/a/b/2/7/a/d93459.png?1",
@@ -358,6 +388,56 @@
     "website": "https://bellissimo.uz/",
     "icon": "https://bellissimo.uz/apple-touch-icon.png",
     "kind": "default apple-touch-icon"
+  },
+  "biznesni-rivojlantiris-banki-urganc-sahri": {
+    "website": "https://brb.uz",
+    "icon": "https://brb.uz/assets/chatbot/images/logo.jpg",
+    "kind": "page logo"
+  },
+  "biznesni-rivojlantiris-banki-xiva-tumani": {
+    "website": "https://brb.uz",
+    "icon": "https://brb.uz/assets/chatbot/images/logo.jpg",
+    "kind": "page logo"
+  },
+  "biznesni-rivojlantiris-banki-xonqa": {
+    "website": "https://brb.uz",
+    "icon": "https://brb.uz/assets/chatbot/images/logo.jpg",
+    "kind": "page logo"
+  },
+  "bts-express-urganc-sahri": {
+    "website": "https://www.bts.uz",
+    "icon": "https://bts.uz/logo.svg",
+    "kind": "svg icon"
+  },
+  "bts-express-xiva-tumani": {
+    "website": "https://www.bts.uz",
+    "icon": "https://bts.uz/logo.svg",
+    "kind": "svg icon"
+  },
+  "cafe-korabl-urganc-sahri": {
+    "website": "https://youtu.be/X4I7ibDy7Lo",
+    "icon": "https://www.youtube.com/s/desktop/70df5e9a/img/favicon_144x144.png",
+    "kind": "png icon"
+  },
+  "castnaya-skola-virtus-international-school-cilonzor": {
+    "website": "http://virtusschool.uz",
+    "icon": "https://virtusschool.uz/favicon.ico?favicon.9791ee39.ico",
+    "kind": "ico"
+  },
+  "dendy-food-xonqa": {
+    "website": "https://t.me/DenDyFoodbot",
+    "icon": "https://telegram.org/img/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "deutscsmart-internationale-scule-yasnobod": {
+    "website": "https://www.deutschsmart.uz/en",
+    "icon": "https://www.deutschsmart.uz/favicon.ico?favicon.0x3dzn~oxb6tn.ico?dpl=dpl_AL7oBgBtatfiiULQi8QNJeDQKRDk",
+    "kind": "ico"
+  },
+  "diplomat-international-scool-yasnobod": {
+    "website": "https://diplomat.school/",
+    "icon": "http://diplomat.school/assets/images/apple-touch-icon-180x180.png",
+    "kind": "apple-touch-icon"
   },
   "evos-bektemir": {
     "website": "https://evos.uz/",
@@ -609,6 +689,56 @@
     "icon": "https://evos.uz/icon.svg?icon.10yqwch4hpmu4.svg",
     "kind": "svg icon"
   },
+  "fargo-parcel-service-pocta-urganc-sahri": {
+    "website": "https://www.fargo.uz/",
+    "icon": "https://www.fargo.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "gbo-4-servis-diognostika-cng-lpg-urganc-sahri": {
+    "website": "https://youtu.be/YUQBgaEUq9U",
+    "icon": "https://www.youtube.com/s/desktop/70df5e9a/img/favicon_144x144.png",
+    "kind": "png icon"
+  },
+  "grand-castle-urganc-sahri": {
+    "website": "https://grandcastle.uz/",
+    "icon": "https://grandcastle.uz/img/0fc8c2da53dd5612.webp",
+    "kind": "page logo"
+  },
+  "grand-talim-olmazor": {
+    "website": "https://www.grandtalim.uz/",
+    "icon": "https://grandtalim.uz/favicon.svg",
+    "kind": "apple-touch-icon"
+  },
+  "gross-urganc-sahri": {
+    "website": "https://gross.uz",
+    "icon": "https://gross.uz/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "gross-urganc-sahri-2": {
+    "website": "https://gross.uz",
+    "icon": "https://gross.uz/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "gross-xonqa": {
+    "website": "https://gross.uz",
+    "icon": "https://gross.uz/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "hamkorbank-hazorasp": {
+    "website": "https://hamkorbank.uz/",
+    "icon": "https://hamkorbank.uz/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
+  "hamkorbank-urganc-sahri": {
+    "website": "https://hamkorbank.uz/",
+    "icon": "https://hamkorbank.uz/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
+  "hamkorbank-urganc-sahri-2": {
+    "website": "https://hamkorbank.uz/",
+    "icon": "https://hamkorbank.uz/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
   "havas-cilonzor": {
     "website": "http://sdelaynomer.uz",
     "icon": "https://sdelaynomer.uz/static/images/apple-touch-icon.png?v=20260822",
@@ -629,14 +759,74 @@
     "icon": "https://hilolnashr.uz/image/cache/catalog/009-Category/nashriyotlar/Hilol-logo-new-web-250x250.jpg",
     "kind": "page logo"
   },
+  "humans-urganc-sahri": {
+    "website": "https://humans.uz",
+    "icon": "https://humans.uz/app-icons/apple-touch-icon-1024x1024.png",
+    "kind": "apple-touch-icon"
+  },
+  "humans-urganc-sahri-2": {
+    "website": "https://humans.uz",
+    "icon": "https://humans.uz/app-icons/apple-touch-icon-1024x1024.png",
+    "kind": "apple-touch-icon"
+  },
+  "humans-xiva-tumani": {
+    "website": "https://humans.uz",
+    "icon": "https://humans.uz/app-icons/apple-touch-icon-1024x1024.png",
+    "kind": "apple-touch-icon"
+  },
+  "idea-urganc-sahri": {
+    "website": "https://idea.uz",
+    "icon": "https://idea.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "infinbank-sovot": {
+    "website": "https://www.infinbank.com",
+    "icon": "https://www.infinbank.com/local/templates/infinbank/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "infinbank-urganc-sahri": {
+    "website": "https://www.infinbank.com",
+    "icon": "https://www.infinbank.com/local/templates/infinbank/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
   "inha-university-in-tashkent": {
     "website": "https://inha.uz",
     "icon": "https://inha.uz/wp-content/uploads/2021/01/cropped-icon-blue-min-180x180.png",
     "kind": "apple-touch-icon"
   },
+  "insurance-urganc-sahri": {
+    "website": "https://t.me/xushaniki",
+    "icon": "https://telegram.org/img/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "intermed-inovation-urganc-sahri": {
+    "website": "https://imed.uz/",
+    "icon": "https://imed.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ipoteka-bank-urganc-sahri": {
+    "website": "https://www.ipotekabank.uz",
+    "icon": "https://www.ipotekabank.uz/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
+  "ipoteka-bank-urganc-sahri-2": {
+    "website": "https://www.ipotekabank.uz",
+    "icon": "https://www.ipotekabank.uz/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
+  "it-forelead-urganc-sahri": {
+    "website": "https://it-forelead.uz",
+    "icon": "https://it-forelead.uz/images/logo.png",
+    "kind": "png icon"
+  },
   "java-coffee-and-bakery-mirobod": {
     "website": "https://www.instagram.com/_javacoffee_",
     "icon": "https://static.cdninstagram.com/rsrc.php/yw/r/icwX0xAk0pz.webp",
+    "kind": "apple-touch-icon"
+  },
+  "junior-code-programming-scool-for-cildren-mirobod": {
+    "website": "https://juniorcode.net/",
+    "icon": "https://www.juniorcode.net/images/system/favicon/apple-touch-icon.png",
     "kind": "apple-touch-icon"
   },
   "kfc-bektemir": {
@@ -727,6 +917,21 @@
   "kfc-yunusobod": {
     "website": "https://kfc.com.uz",
     "icon": "https://kfc.com.uz/6a2a5b1476dcb8d4afe8194d/6a4cc946bf323ed27382304b_Webclip.png",
+    "kind": "apple-touch-icon"
+  },
+  "khiva-residence-xiva-tumani": {
+    "website": "https://khivaresidence.uz",
+    "icon": "https://khivaresidence.uz/assets/images/logo.png",
+    "kind": "page logo"
+  },
+  "khusaniki-urganc-sahri": {
+    "website": "https://t.me/xushaniki",
+    "icon": "https://telegram.org/img/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "legion-co-urganc-sahri": {
+    "website": "https://legionco.uz/",
+    "icon": "https://legionco.uz/wp-content/uploads/2021/04/cropped-favicon-48x48-1-180x180.png",
     "kind": "apple-touch-icon"
   },
   "magnit-mirzo-ulugbek": {
@@ -874,6 +1079,81 @@
     "icon": "https://makromarket.uz/apple-icon.png?apple-icon.00z2kqyvqfvaq.png",
     "kind": "apple-touch-icon"
   },
+  "mediapark-urganc-sahri": {
+    "website": "https://mediapark.uz",
+    "icon": "https://mediapark.uz/48x48.png",
+    "kind": "apple-touch-icon"
+  },
+  "mediapark-urganc-sahri-2": {
+    "website": "https://mediapark.uz",
+    "icon": "https://mediapark.uz/48x48.png",
+    "kind": "apple-touch-icon"
+  },
+  "mediapark-xiva-tumani": {
+    "website": "https://mediapark.uz",
+    "icon": "https://mediapark.uz/48x48.png",
+    "kind": "apple-touch-icon"
+  },
+  "meros-b-b-xiva-tumani": {
+    "website": "http://www.meroskhiva.com/",
+    "icon": "https://folder.imagesi.site/image/icon-sawit138.png",
+    "kind": "apple-touch-icon"
+  },
+  "muhammad-al-xorazmiy-nomidagi-toskent-axborot-texnologiyalari-universiteti-akade": {
+    "website": "https://tatual.uz/",
+    "icon": "https://www.tatual.uz/logo.png",
+    "kind": "apple-touch-icon"
+  },
+  "museum-of-communication-history-xiva-tumani": {
+    "website": "http://xorazmiy.uz/oz/pages/view/183",
+    "icon": "http://xorazmiy.uz/img/logo.png",
+    "kind": "page logo"
+  },
+  "nbu-gurlan": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "nbu-hazorasp": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "nbu-qoskopir": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "nbu-sovot": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "nbu-urganc-sahri": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "nbu-xiva-tumani": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "nbu-xiva-tumani-2": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "nbu-yangiariq": {
+    "website": "https://nbu.uz",
+    "icon": "https://nbu.uz/img/containers/assets/theme/nbu-logo_favicon.png/c35f4b851337ec833463ff7942f1eb8a/nbu-logo_favicon.png",
+    "kind": "png icon"
+  },
+  "orient-star-khiva-xiva-tumani": {
+    "website": "https://globalconnect.uz/uzbekistan/hotels/khiva/orient-star",
+    "icon": "https://globalconnect.uz/favicon.svg",
+    "kind": "svg icon"
+  },
   "orqoyin-talim-dargohi": {
     "website": "https://orqoyin.uz",
     "icon": "https://www.orqoyin.uz/favicon.svg?v=20260718",
@@ -894,10 +1174,115 @@
     "icon": "https://nuu.uz/wp-content/themes/nuunew/assets/imgs/NUU%20LOGO%204.svg",
     "kind": "page logo"
   },
+  "ozsanoatqurilisbank-tuproqqala": {
+    "website": "https://sqb.uz",
+    "icon": "https://sqb.uz/upload/new-img/ic-card.svg",
+    "kind": "page logo"
+  },
+  "ozsanoatqurilisbank-urganc-sahri": {
+    "website": "https://sqb.uz",
+    "icon": "https://sqb.uz/upload/new-img/ic-card.svg",
+    "kind": "page logo"
+  },
+  "ozsanoatqurilisbank-urganc-sahri-2": {
+    "website": "https://sqb.uz",
+    "icon": "https://sqb.uz/upload/new-img/ic-card.svg",
+    "kind": "page logo"
+  },
+  "ozsanoatqurilisbank-xiva-tumani": {
+    "website": "https://sqb.uz",
+    "icon": "https://sqb.uz/upload/new-img/ic-card.svg",
+    "kind": "page logo"
+  },
+  "paynet-dealer-urganc-sahri": {
+    "website": "https://t.me/xushaniki",
+    "icon": "https://telegram.org/img/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "primecoac-learning-center-of-englis-language-mirobod": {
+    "website": "https://primecoach.uz/",
+    "icon": "https://primecoach.uz/wp-content/uploads/2025/11/manager.svg",
+    "kind": "apple-touch-icon"
+  },
+  "private-clinic-ooo-iqbol-shifo-qoskopir": {
+    "website": "https://instagram.com/iqbol_shifo_clinice",
+    "icon": "https://static.cdninstagram.com/rsrc.php/yw/r/icwX0xAk0pz.webp",
+    "kind": "apple-touch-icon"
+  },
   "safia-mirzo-ulugbek": {
     "website": "https://safiabakery.uz",
     "icon": "https://safiabakery.uz/icon.png?icon.3phf2e2ir5zos.png",
     "kind": "png icon"
+  },
+  "seven-scool-istirohat-sayxontohur": {
+    "website": "https://sevenschool.uz",
+    "icon": "https://sevenschool.uz/icon.jpg?ed148fd4f0a9fa95",
+    "kind": "png icon"
+  },
+  "smart-tennis-scool-mirzo-ulugbek": {
+    "website": "http://www.facebook.com/smarttennisschool",
+    "icon": "https://www.facebook.com/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
+  "sodiq-scool-istirohat-sayxontohur": {
+    "website": "https://sodiqschool.uz",
+    "icon": "https://sodiqschool.uz/icon.jpg?ed148fd4f0a9fa95",
+    "kind": "png icon"
+  },
+  "speakup-language-center-uctepa": {
+    "website": "http://www.speak-up.uz",
+    "icon": "https://www.speak-up.uz/logo.png",
+    "kind": "apple-touch-icon"
+  },
+  "statistika-bosqarmasi-urganc-sahri": {
+    "website": "https://www.xorazmstat.uz/",
+    "icon": "https://xorazmstat.uz/images/logo.png",
+    "kind": "page logo"
+  },
+  "taskent-international-scool-mirobod": {
+    "website": "https://www.tashschool.org/",
+    "icon": "https://i0.wp.com/www.tashschool.org/wp-content/uploads/2025/08/cropped-TIS-Ico-for-Website.jpg?fit=180%2C180&#038;ssl=1",
+    "kind": "apple-touch-icon"
+  },
+  "tbc-bank-bogot": {
+    "website": "https://tbcbank.uz",
+    "icon": "https://tbcbank.uz/images/favicon/apple-icon-180x180.png",
+    "kind": "apple-touch-icon"
+  },
+  "tbc-bank-hazorasp": {
+    "website": "https://tbcbank.uz",
+    "icon": "https://tbcbank.uz/images/favicon/apple-icon-180x180.png",
+    "kind": "apple-touch-icon"
+  },
+  "tdiu-akademik-litseyi-cilonzor": {
+    "website": "https://www.tdiual.uz/",
+    "icon": "https://www.tdiual.uz/wp-content/uploads/2026/11/cropped-logotip-180x180.jpg",
+    "kind": "apple-touch-icon"
+  },
+  "thompson-scool-cilonzor": {
+    "website": "https://thompson.uz/",
+    "icon": "https://thompson.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "tok-bor-120kw-urganc-sahri": {
+    "website": "https://tokbor.uz/",
+    "icon": "https://tokbor.uz/themes/tokbor-oz/assets/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "tok-bor-160kw-urganc-sahri": {
+    "website": "https://tokbor.uz/",
+    "icon": "https://tokbor.uz/themes/tokbor-oz/assets/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "tok-bor-urganc-sahri": {
+    "website": "https://tokbor.uz/",
+    "icon": "https://tokbor.uz/themes/tokbor-oz/assets/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "tok-bor-xiva-tumani": {
+    "website": "https://tokbor.uz/",
+    "icon": "https://tokbor.uz/themes/tokbor-oz/assets/favicon/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
   },
   "toshkent-axborot-texnologiyalari-universiteti": {
     "website": "https://tuit.uz",
@@ -929,10 +1314,65 @@
     "icon": "https://tkti.uz/assets/logo-Bj_3mMDH.png",
     "kind": "png icon"
   },
+  "tsb-education-center-cilonzor": {
+    "website": "https://t.me/Tsb777",
+    "icon": "https://telegram.org/img/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ttyesi-akademik-litseyi-yakkasaroy": {
+    "website": "https://altitli.uz/",
+    "icon": "https://altitli.uz/wp-content/uploads/2024/03/cropped-logotip-altitli-01-74x70.png",
+    "kind": "page logo"
+  },
   "turin-polytechnic-university-in-tashkent": {
     "website": "https://turin.uz",
     "icon": "https://turin.uz/wp-content/uploads/2024/03/cropped-TTPU_logo_white-180x180.png",
     "kind": "apple-touch-icon"
+  },
+  "ucell-hazorasp": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ucell-sovot": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ucell-urganc-sahri": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ucell-urganc-sahri-3": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ucell-urganc-sahri-4": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ucell-urganc-tumani": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ucell-xiva-tumani": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "ucell-xonqa": {
+    "website": "https://ucell.uz",
+    "icon": "https://ucell.uz/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "urganc-abu-ali-ibn-sino-nomidagi-jamoat-salomatligi-texnikumi-urganc-sahri": {
+    "website": "https://urganch-med.uz/",
+    "icon": "https://urganch-med.uz/templates/Default/images/favicon.png",
+    "kind": "png icon"
   },
   "urganch-davlat-pedagogika-instituti": {
     "website": "https://www.urspi.uz/",
@@ -949,14 +1389,39 @@
     "icon": "https://www.utu-ranch.uz/ranch.png",
     "kind": "apple-touch-icon"
   },
+  "uzbek-international-scool-invento-sayxontohur": {
+    "website": "https://invento.uz/",
+    "icon": "https://invento.uz/static/img/apple-touch-icon.ade3a1e835d7.png",
+    "kind": "apple-touch-icon"
+  },
   "uzbekistan-cildren-library-mirzo-ulugbek": {
     "website": "https://kitob.uz/",
     "icon": "https://kitob.uz/assets/svg/logo.svg",
     "kind": "page logo"
   },
+  "uzscinet-yunusobod": {
+    "website": "https://uzscinet.uz/",
+    "icon": "https://uzscinet.uz/assets/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "uztelecom-beeline-ucell-urganc-sahri": {
+    "website": "https://t.me/xushaniki",
+    "icon": "https://telegram.org/img/apple-touch-icon.png",
+    "kind": "apple-touch-icon"
+  },
+  "viloyat-kordiologiya-markazi-urganc-tumani": {
+    "website": "https://cardiokhorezm.uz/",
+    "icon": "https://cardiokhorezm.uz/storage/settings/February2023/pap6cVvlhQUSkbFYNzbX.png",
+    "kind": "png icon"
+  },
   "webster-university-in-tashkent": {
     "website": "https://webster.uz",
     "icon": "https://templates2020.webster.edu/_resources/images/favicons/apple-icon-180x180.png",
+    "kind": "apple-touch-icon"
+  },
+  "westminster-international-scool-of-taskent-mirzo-ulugbek": {
+    "website": "https://wist.uz",
+    "icon": "https://wistedu.com/wp-content/uploads/2026/05/cropped-favicons-180x180.png",
     "kind": "apple-touch-icon"
   },
   "westminster-international-university-in-tashkent": {
@@ -964,9 +1429,84 @@
     "icon": "https://www.wiut.uz/images/logo/wiut_logo_250.png",
     "kind": "page logo"
   },
+  "xalq-banki-bogot": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-hazorasp": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-qoskopir": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-sovot": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-tuproqqala": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-urganc-sahri": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-urganc-sahri-2": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-urganc-sahri-3": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-urganc-tumani": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-xiva-tumani": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-xiva-tumani-2": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-xiva-tumani-3": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-yangiariq": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
+  "xalq-banki-yangibozor": {
+    "website": "https://xb.uz",
+    "icon": "https://xb.uz/_next/static/media/phone-calling.3k0fpecwxdvv5.svg",
+    "kind": "page logo"
+  },
   "yakkasaray-yakkasaroy": {
     "website": "https://masjid.uz/toshkent-v/toshkent-sh/yakkasaroy-tumani/216-yakkasaroy.html",
     "icon": "https://masjid.uz/templates/tx_sportz/images/apple_touch_icon.png",
     "kind": "apple-touch-icon"
+  },
+  "youtube-kanal-ijod-uz-urganc-sahri": {
+    "website": "https://youtu.be/X4I7ibDy7Lo",
+    "icon": "https://www.youtube.com/s/desktop/70df5e9a/img/favicon_144x144.png",
+    "kind": "png icon"
   }
 }

@@ -1,0 +1,11 @@
+name: "Kamaz"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56000
+  lng: 60.61018
+description: "Urganç şahridagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6451484389 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

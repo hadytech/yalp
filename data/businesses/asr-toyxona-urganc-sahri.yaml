@@ -1,0 +1,11 @@
+name: "ASR töyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57464
+  lng: 60.60901
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874375090 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

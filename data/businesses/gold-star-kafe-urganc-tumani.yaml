@@ -1,0 +1,11 @@
+name: "Gold Star Kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.60150
+  lng: 60.66996
+description: "Urganç tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043484769 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

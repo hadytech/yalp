@@ -1,0 +1,11 @@
+name: "TECHNO HOUSE"
+city: xorazm
+category: "savdo/texnika"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55879
+  lng: 60.58356
+description: "Urganç tumanidagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11889202107 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

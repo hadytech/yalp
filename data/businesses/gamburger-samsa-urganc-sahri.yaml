@@ -1,0 +1,11 @@
+name: "Gamburger-Samsa"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57159
+  lng: 60.61149
+description: "Urganç şahridagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6598736391 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

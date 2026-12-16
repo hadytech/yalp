@@ -1,0 +1,11 @@
+name: "№1 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30523
+  lng: 69.29140
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/110691125 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

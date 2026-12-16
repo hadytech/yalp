@@ -17,11 +17,14 @@ const { t } = useI18n()
  * the alphabet rule applies to what people read, not to what they type
  * into an address bar.
  */
-const LINKS = [
-  { to: '/', label: 'nav.feed', icon: 'M3 11.5 12 4l9 7.5M5.5 9.8V20h13V9.8' },
-  { to: '/qidiruv', label: 'nav.find', icon: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14ZM20 20l-4.2-4.2' },
-  { to: '/qoshish', label: 'nav.add', icon: 'M12 5v14M5 12h14' },
-]
+const ctx = useState<string>('city-ctx', () => '')
+const home = computed(() => (!ctx.value || ctx.value === 'toshkent' ? '' : `/${ctx.value}`))
+const LINKS = computed(() => [
+  { to: home.value || '/', label: 'nav.map', icon: 'map' },
+  { to: `${home.value}/royxat`, label: 'nav.list', icon: 'list' },
+  { to: '/qidiruv', label: 'nav.find', icon: 'search' },
+  { to: '/qoshish', label: 'nav.add', icon: 'plus' },
+])
 </script>
 
 <template>
@@ -35,11 +38,7 @@ const LINKS = [
              hover:bg-raised"
       active-class="font-bold"
     >
-      <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none"
-           stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-           stroke-linejoin="round" aria-hidden="true">
-        <path :d="l.icon" />
-      </svg>
+      <Icon3d :name="l.icon" :size="28" />
       <span>{{ t(l.label) }}</span>
     </NuxtLink>
 
@@ -49,11 +48,7 @@ const LINKS = [
       class="flex items-center gap-4 rounded-pill px-3.5 py-2.5 text-lg hover:bg-raised"
       active-class="font-bold"
     >
-      <svg viewBox="0 0 24 24" class="h-6 w-6 shrink-0" fill="none"
-           stroke="currentColor" stroke-width="1.8" stroke-linecap="round"
-           stroke-linejoin="round" aria-hidden="true">
-        <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4.5 20a7.5 7.5 0 0 1 15 0" />
-      </svg>
+      <Icon3d name="user" :size="28" />
       <span class="truncate">{{ user ? user.name : t('nav.signIn') }}</span>
     </NuxtLink>
 
@@ -84,11 +79,7 @@ const LINKS = [
       class="flex flex-1 flex-col items-center gap-0.5 py-2 text-[11px] text-muted"
       active-class="text-accent font-semibold"
     >
-      <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor"
-           stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
-           aria-hidden="true">
-        <path :d="l.icon" />
-      </svg>
+      <Icon3d :name="l.icon" :size="30" />
       {{ t(l.label) }}
     </NuxtLink>
   </nav>

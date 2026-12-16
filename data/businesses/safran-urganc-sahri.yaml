@@ -1,0 +1,11 @@
+name: "Şafran"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53851
+  lng: 60.62089
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1281358506 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

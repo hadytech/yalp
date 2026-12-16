@@ -1,0 +1,11 @@
+name: "Viloyat bandlik boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54384
+  lng: 60.61536
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11891104698 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

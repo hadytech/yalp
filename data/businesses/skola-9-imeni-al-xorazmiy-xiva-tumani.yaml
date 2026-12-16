@@ -1,0 +1,11 @@
+name: "Şkola №9 imeni Al-Xorazmiy"
+city: xorazm
+category: "talim/maktab"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.40107
+  lng: 60.34147
+description: "Xiva tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/699646612 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

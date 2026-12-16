@@ -1,0 +1,11 @@
+name: "LG Electronics"
+city: xorazm
+category: "savdo/kompyuter"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56410
+  lng: 60.61634
+description: "Urganç şahridagi kompyuter dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450390991 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

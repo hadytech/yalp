@@ -1,0 +1,12 @@
+name: "Stage Plus Education Centre"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29485
+  lng: 69.21824
+description: "Çilonzordagi maktab."
+phones: ["+998 95 177 62 22"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7278727185 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

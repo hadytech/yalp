@@ -1,0 +1,11 @@
+name: "XONQA SUD"
+city: xorazm
+category: "xizmat/idora"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47419
+  lng: 60.78215
+description: "Xonqadagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13096854189 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

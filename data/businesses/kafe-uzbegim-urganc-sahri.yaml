@@ -1,0 +1,11 @@
+name: "Kafe \"Uzbegim\""
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56114
+  lng: 60.62885
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4625095591 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

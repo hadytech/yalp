@@ -1,0 +1,12 @@
+name: "School №163"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "42, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27850
+  lng: 69.22267
+description: "Çilonzordagi maktab."
+phones: ["+998 71 277 09 73"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/132741887 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

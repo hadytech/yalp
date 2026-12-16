@@ -1,0 +1,11 @@
+name: "Mikrokredit bank Şovot"
+city: xorazm
+category: "moliya/bank"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.68796
+  lng: 60.28276
+description: "Şovotdagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

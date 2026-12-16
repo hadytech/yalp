@@ -1,0 +1,11 @@
+name: "Çakka poçta"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58386
+  lng: 60.61163
+description: "Urganç tumanidagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11882972393 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "2 MTM"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "N.Kubro köçasi 3, Urganç şahri, Xorazm"
+location:
+  lat: 41.54246
+  lng: 60.64249
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1126632296 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

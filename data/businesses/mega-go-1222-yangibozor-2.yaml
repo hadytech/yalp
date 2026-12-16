@@ -1,0 +1,11 @@
+name: "MEGA GO 1222"
+city: xorazm
+category: "xizmat/boshqa"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71730
+  lng: 60.51828
+description: "Yangibozordagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1329826285 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "34- sonli umumtaʼlim maktabi"
+city: xorazm
+category: "talim/maktab"
+district: tuproqqala
+address: "Amir Temur köçasi 45 А, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22337
+  lng: 61.30620
+description: "Tuproqqalʼadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672310895 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

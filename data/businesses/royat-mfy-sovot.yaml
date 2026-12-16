@@ -1,0 +1,11 @@
+name: "Royat MFY"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.67958
+  lng: 60.24293
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035608418 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

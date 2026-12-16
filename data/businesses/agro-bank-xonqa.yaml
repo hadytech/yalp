@@ -1,0 +1,11 @@
+name: "AGRO BANK"
+city: xorazm
+category: "moliya/bank"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47582
+  lng: 60.78154
+description: "Xonqadagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097762862 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

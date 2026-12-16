@@ -1,0 +1,11 @@
+name: "YANGIOBOD mahallasi"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66149
+  lng: 60.29321
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5573290521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

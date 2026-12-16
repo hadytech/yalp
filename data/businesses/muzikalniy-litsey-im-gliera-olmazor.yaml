@@ -1,0 +1,11 @@
+name: "Muzikalniy litsey im. Gliera"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Ziyo köçasi 4A/7, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35479
+  lng: 69.21174
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/149386136 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

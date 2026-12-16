@@ -1,0 +1,11 @@
+name: "Baraka quriliş mollari"
+city: xorazm
+category: "savdo/dokon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66327
+  lng: 60.26867
+description: "Şovotdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300052 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

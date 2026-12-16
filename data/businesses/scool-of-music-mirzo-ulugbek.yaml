@@ -1,0 +1,11 @@
+name: "School of Music"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Сайрам улица 19, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33327
+  lng: 69.32494
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/151988427 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "The Natiol Guard of Republic of Uzbekistan Military Music Liceum"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27840
+  lng: 69.20293
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/190629999 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

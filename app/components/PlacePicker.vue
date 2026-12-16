@@ -16,7 +16,8 @@ const props = defineProps<{
 }>()
 const emit = defineEmits<{ 'update:modelValue': [Picked | null] }>()
 
-const { t } = useI18n()
+const { t, ensureExtras } = useI18n()
+await ensureExtras()
 const { load } = useSearchIndex()
 const q = ref('')
 const hits = ref<(IndexedBusiness & { id: string })[]>([])
@@ -78,7 +79,7 @@ function useMyLocation() {
         :disabled="locating"
         :title="t('yol.useMy')"
         @click="useMyLocation"
-      >{{ locating ? t('yol.locating') : '📍' }}</button>
+      ><template v-if="locating">{{ t('yol.locating') }}</template><Icon3d v-else name="pin" :size="22" /></button>
     </div>
     <p v-if="err" class="mt-1 text-xs text-muted">{{ err }}</p>
 

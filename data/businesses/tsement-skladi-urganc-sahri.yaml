@@ -1,0 +1,11 @@
+name: "Tsement skladi"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53627
+  lng: 60.61581
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6451484186 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

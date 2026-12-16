@@ -1,0 +1,11 @@
+name: "Academic lyceum under Tashkent Institute of Architecture and Civil Engineering"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Şimoliy Olmazor köçasi 7a, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35113
+  lng: 69.25405
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/598274817 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

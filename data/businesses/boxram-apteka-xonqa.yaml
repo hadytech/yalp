@@ -1,0 +1,11 @@
+name: "BOXRAM APTEKA"
+city: xorazm
+category: "sogliq/dorixona"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48239
+  lng: 60.78206
+description: "Xonqadagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13105487271 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

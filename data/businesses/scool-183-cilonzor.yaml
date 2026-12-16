@@ -1,0 +1,11 @@
+name: "School №183"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "33a, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29201
+  lng: 69.20364
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1218041213 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

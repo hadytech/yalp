@@ -1,0 +1,11 @@
+name: "Detskaya şkola muziki i isskustv №10"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Aviasozlar 1 mavzesi 10a, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28368
+  lng: 69.35086
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/84101064 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

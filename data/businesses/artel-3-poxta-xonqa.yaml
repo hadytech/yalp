@@ -1,0 +1,11 @@
+name: "ARTEL 3 POXTA"
+city: xorazm
+category: "savdo/texnika"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48057
+  lng: 60.76519
+description: "Xonqadagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13707831601 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

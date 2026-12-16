@@ -1,0 +1,12 @@
+name: "Riyotbek Salon"
+city: xorazm
+category: "gozallik/salon"
+district: urganch
+address: "Маърифатчилар улица, Urganç tumani, Xorazm"
+location:
+  lat: 41.55281
+  lng: 60.60480
+description: "Urganç tumanidagi gözallik saloni."
+phones: ["+998 93 744 54 29"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4674754090 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

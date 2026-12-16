@@ -1,0 +1,11 @@
+name: "KARAT"
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56218
+  lng: 60.61111
+description: "Urganç şahridagi qahvaxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4894966923 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "356"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28031
+  lng: 69.17410
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/341114519 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

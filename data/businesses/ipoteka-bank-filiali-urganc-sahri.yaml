@@ -1,0 +1,11 @@
+name: "Ipoteka bank filiali"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Xonqa köçasi 36/4A, Urganç şahri, Xorazm"
+location:
+  lat: 41.54344
+  lng: 60.62824
+description: "Urganç şahridagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1124924407 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Nihol supermarket"
+city: xorazm
+category: "savdo/supermarket"
+district: urganch-shahri
+address: "Tinçlik köçasi 53/1, Urganç şahri, Xorazm"
+location:
+  lat: 41.56669
+  lng: 60.62891
+description: "Urganç şahridagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8294859100 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "\"Oazis\" kafe"
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "44, Urganç şahri, Xorazm"
+location:
+  lat: 41.54530
+  lng: 60.60020
+description: "Urganç şahridagi qahvaxona."
+website: "https://youtu.be/X4I7ibDy7Lo"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450182202 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

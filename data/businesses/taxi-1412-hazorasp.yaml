@@ -1,0 +1,12 @@
+name: "Taxi 1412"
+city: xorazm
+category: "xizmat/boshqa"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31176
+  lng: 61.08871
+description: "Hazoraspdagi xizmat."
+phones: ["+998 88 526 66 66"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11832958033 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

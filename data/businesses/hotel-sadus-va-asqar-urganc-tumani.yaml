@@ -1,0 +1,11 @@
+name: "Hotel Saduş va Asqar"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55080
+  lng: 60.59546
+description: "Urganç tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11890743097 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

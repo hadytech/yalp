@@ -1,0 +1,11 @@
+name: "Kolledj Kompyuternix texnologiy im. X.Z. Kalanova"
+city: toshkent
+category: "talim/kollej"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.38112
+  lng: 69.27327
+description: "Yunusoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/150497952 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

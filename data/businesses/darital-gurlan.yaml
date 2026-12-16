@@ -1,0 +1,11 @@
+name: "Darital"
+city: xorazm
+category: "savdo/kiyim"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83975
+  lng: 60.39305
+description: "Gurlandagi kiyim dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270364791 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

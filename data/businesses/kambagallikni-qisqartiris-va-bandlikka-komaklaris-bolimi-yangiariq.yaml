@@ -1,0 +1,11 @@
+name: "Kambağallikni qisqartiriş va bandlikka kömaklariş bölimi"
+city: xorazm
+category: "xizmat/idora"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36449
+  lng: 60.60528
+description: "Yangiariqdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12181384053 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

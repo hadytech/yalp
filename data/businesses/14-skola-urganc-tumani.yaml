@@ -1,0 +1,11 @@
+name: "14 şkola"
+city: xorazm
+category: "talim/maktab"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.52287
+  lng: 60.50945
+description: "Urganç tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/508081680 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

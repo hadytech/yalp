@@ -1,0 +1,11 @@
+name: "Sofra Kafe"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xiva
+address: "Amir Temur köçasi, Xiva tumani, Xorazm"
+location:
+  lat: 41.37813
+  lng: 60.37454
+description: "Xiva tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10002830400 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

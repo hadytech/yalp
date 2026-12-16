@@ -1,0 +1,11 @@
+name: "COBOTEX CLUSTER"
+city: xorazm
+category: "xizmat/boshqa"
+district: bogot
+address: "Özbekiston köçasi, Boğot tumani, Xorazm"
+location:
+  lat: 41.35179
+  lng: 60.82184
+description: "Boğotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9039658318 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

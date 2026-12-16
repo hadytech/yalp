@@ -1,0 +1,11 @@
+name: "Qamiş gamburger"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55034
+  lng: 60.59881
+description: "Urganç tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/826132241 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

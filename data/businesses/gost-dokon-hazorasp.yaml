@@ -1,0 +1,11 @@
+name: "Göşt Dökon"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32183
+  lng: 61.07251
+description: "Hazoraspdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6289197392 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

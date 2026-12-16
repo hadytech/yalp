@@ -1,0 +1,11 @@
+name: "1-son kasb hunar kollej"
+city: xorazm
+category: "talim/kollej"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.79207
+  lng: 60.43602
+description: "Yangibozordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761759345 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

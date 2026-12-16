@@ -1,0 +1,11 @@
+name: "BINOKOR"
+city: xorazm
+category: "talim/bogcha"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56177
+  lng: 60.58977
+description: "Urganç tumanidagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1274226267 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

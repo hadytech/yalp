@@ -20,7 +20,7 @@ const { t } = useI18n()
   >
     <!-- The icon needs room the phone bar does not have; the caption under the
          tabs shows the conditions in words, and the sky behind the page shows them. -->
-    <span class="hidden sm:inline" aria-hidden="true">{{ current.icon }}</span>
+    <Icon3d class="hidden sm:inline" :name="current.icon" :size="20" />
     <span dir="ltr">{{ current.temp }}</span>
   </span>
 </template>

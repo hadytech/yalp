@@ -1,0 +1,11 @@
+name: "15-maktab"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "1, Olmazor tumani, Toşkent"
+location:
+  lat: 41.36823
+  lng: 69.20132
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/335525848 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "A.O SHAROB"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53109
+  lng: 60.62563
+description: "Urganç şahridagi oziq-ovqat dökoni."
+phones: ["+998 97 457 00 37"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7570268389 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

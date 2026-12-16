@@ -1,0 +1,11 @@
+name: "Xorazm oil benzin"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.54062
+  lng: 60.59972
+description: "Urganç tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896453393 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

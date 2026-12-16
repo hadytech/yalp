@@ -1,0 +1,11 @@
+name: "232 maktab"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.25969
+  lng: 69.21163
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/186030881 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

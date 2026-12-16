@@ -1,0 +1,11 @@
+name: "1-maktab"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "улица Пахлавон Махмуд, Urganç şahri, Xorazm"
+location:
+  lat: 41.55768
+  lng: 60.62352
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125542196 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

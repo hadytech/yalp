@@ -1,0 +1,11 @@
+name: "Tomorqa"
+city: xorazm
+category: "turizm/mehmonxona"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.40425
+  lng: 60.56329
+description: "Yangiariqdagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6786089685 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

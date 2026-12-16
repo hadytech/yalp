@@ -1,0 +1,11 @@
+name: "Elegant Farm"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56777
+  lng: 60.63660
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4361590801 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

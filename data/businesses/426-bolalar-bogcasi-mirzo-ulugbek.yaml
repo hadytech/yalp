@@ -1,0 +1,11 @@
+name: "№426 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31267
+  lng: 69.29070
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/458038980 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

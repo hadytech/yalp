@@ -50,7 +50,7 @@ onMounted(load)
         class="mt-0.5 grid h-11 w-11 shrink-0 place-items-center rounded-pill
                bg-accent-soft text-lg"
         aria-hidden="true"
-      >{{ business.icon ?? '📍' }}</span>
+      ><Icon3d :name="business.icon ?? 'pin'" :size="28" /></span>
 
       <div class="min-w-0 flex-1">
         <div class="flex flex-wrap items-baseline gap-x-1.5">

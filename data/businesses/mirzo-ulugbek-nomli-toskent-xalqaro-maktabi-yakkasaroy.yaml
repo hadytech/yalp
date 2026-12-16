@@ -1,0 +1,11 @@
+name: "Mirzo Uluğbek nomli Toşkent xalqaro maktabi"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28779
+  lng: 69.24903
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1591913644 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

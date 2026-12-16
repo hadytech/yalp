@@ -1,0 +1,13 @@
+name: "Avtoşkola \"Avtotest\" (Navoi)"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32152
+  lng: 69.24432
+description: "Şayxontohurdagi maktab."
+phones: ["+998 71 120 60 00"]
+website: "https://avtotest.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4324635890 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

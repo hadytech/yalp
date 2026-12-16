@@ -1,0 +1,11 @@
+name: "\"Kudrat\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48494
+  lng: 60.75924
+description: "Xonqadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5463786526 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

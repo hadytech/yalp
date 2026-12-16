@@ -1,0 +1,11 @@
+name: "Özmilliybank Yangiariq filiali"
+city: xorazm
+category: "moliya/bank"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36258
+  lng: 60.61301
+description: "Yangiariqdagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7353858851 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

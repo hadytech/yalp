@@ -1,0 +1,11 @@
+name: "School №179"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29559
+  lng: 69.20800
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/441554713 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

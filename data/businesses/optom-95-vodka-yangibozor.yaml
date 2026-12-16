@@ -1,0 +1,11 @@
+name: "OPTOM 95 VODKA"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70715
+  lng: 60.52897
+description: "Yangibozordagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12793996975 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

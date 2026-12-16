@@ -1,0 +1,12 @@
+name: "MISS DALIDA BOUTIQUE"
+city: xorazm
+category: "savdo/kiyim"
+district: urganch-shahri
+address: "K.Ataniyazov köçasi 1/6, Urganç şahri, Xorazm"
+location:
+  lat: 41.54471
+  lng: 60.60230
+description: "Urganç şahridagi kiyim dökoni."
+phones: ["+998 99 913 55 00"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10703795906 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

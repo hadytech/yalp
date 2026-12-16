@@ -1,0 +1,11 @@
+name: "Meditsiniskiy kolldej"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30044
+  lng: 69.35776
+description: "Yaşnoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/408557147 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

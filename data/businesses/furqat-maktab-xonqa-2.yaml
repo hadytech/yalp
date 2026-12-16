@@ -1,0 +1,11 @@
+name: "FURQAT MAKTAB"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47639
+  lng: 60.75620
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762047008 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

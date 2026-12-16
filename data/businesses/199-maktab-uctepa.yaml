@@ -1,0 +1,11 @@
+name: "199-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28102
+  lng: 69.17483
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/341114521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

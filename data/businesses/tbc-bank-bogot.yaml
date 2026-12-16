@@ -1,0 +1,14 @@
+name: "TBC Bank"
+city: xorazm
+category: "moliya/bank"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.35523
+  lng: 60.81249
+description: "Boğotdagi bank."
+phones: ["+998 78 777 27 27"]
+website: "https://tbcbank.uz"
+logo: tbc-bank-bogot.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11579014019 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

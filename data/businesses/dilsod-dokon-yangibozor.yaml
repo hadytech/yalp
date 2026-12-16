@@ -1,0 +1,11 @@
+name: "Dilşod dökon"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.72128
+  lng: 60.56355
+description: "Yangibozordagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1327790826 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

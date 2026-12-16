@@ -1,0 +1,11 @@
+name: "Mexmonlar uyi"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57609
+  lng: 60.62968
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11907130981 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

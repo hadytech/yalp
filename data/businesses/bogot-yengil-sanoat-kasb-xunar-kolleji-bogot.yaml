@@ -1,0 +1,11 @@
+name: "Boğot yengil sanoat kasb xunar kolleji"
+city: xorazm
+category: "talim/kollej"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.35196
+  lng: 60.82572
+description: "Boğotdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/676458830 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xorazm viloyat Davlat Soliq boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "улица Мустакиллик 110, Urganç şahri, Xorazm"
+location:
+  lat: 41.55103
+  lng: 60.62689
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6415040015 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

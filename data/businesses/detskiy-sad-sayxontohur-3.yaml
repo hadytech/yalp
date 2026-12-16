@@ -1,0 +1,11 @@
+name: "Detskiy sad №"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Ipakçi 1-ötiş köçasi 118, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32931
+  lng: 69.18610
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/556014356 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

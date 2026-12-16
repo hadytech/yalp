@@ -1,0 +1,11 @@
+name: "№350 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27559
+  lng: 69.19923
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/628775059 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

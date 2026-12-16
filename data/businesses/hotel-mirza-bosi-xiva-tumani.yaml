@@ -1,0 +1,11 @@
+name: "Hotel Mirza Boşi"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37788
+  lng: 60.35892
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5137694806 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

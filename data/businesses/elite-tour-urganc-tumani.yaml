@@ -1,0 +1,11 @@
+name: "Elite Tour"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55087
+  lng: 60.60574
+description: "Urganç tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11878324208 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

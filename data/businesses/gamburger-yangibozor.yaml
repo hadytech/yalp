@@ -1,0 +1,11 @@
+name: "Gamburger"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70185
+  lng: 60.52869
+description: "Yangibozordagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989927534 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

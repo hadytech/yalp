@@ -1,0 +1,11 @@
+name: "OLIM BOJMON BOĞCHA"
+city: xorazm
+category: "talim/bogcha"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70431
+  lng: 60.55127
+description: "Yangibozordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1324299185 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

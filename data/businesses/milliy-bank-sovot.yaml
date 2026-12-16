@@ -1,0 +1,11 @@
+name: "Milliy bank"
+city: xorazm
+category: "moliya/bank"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66314
+  lng: 60.26761
+description: "Şovotdagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300061 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

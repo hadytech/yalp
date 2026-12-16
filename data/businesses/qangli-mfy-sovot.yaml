@@ -1,0 +1,11 @@
+name: "Qangli MFY"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.79295
+  lng: 60.08848
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739810 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

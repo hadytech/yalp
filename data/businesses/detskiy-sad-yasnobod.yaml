@@ -1,0 +1,11 @@
+name: "Detskiy sad"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Parkent 1-tor köçasi 19, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29894
+  lng: 69.34530
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/108331882 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Odilbek milliy taomlari"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56285
+  lng: 60.58918
+description: "Urganç tumanidagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11885816512 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

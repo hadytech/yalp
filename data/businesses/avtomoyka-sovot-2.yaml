@@ -1,0 +1,11 @@
+name: "Avtomoyka"
+city: xorazm
+category: "avto/avtoservis"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.68946
+  lng: 60.18463
+description: "Şovotdagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035864360 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "kinoteatr IQBOL"
+city: xorazm
+category: "diqqatga-sazovor/teatr"
+district: urganch
+address: "Mustaqillik köçasi 2, Urganç tumani, Xorazm"
+location:
+  lat: 41.55738
+  lng: 60.58107
+description: "Urganç tumanidagi madaniyat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/472847254 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

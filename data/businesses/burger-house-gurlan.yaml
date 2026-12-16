@@ -1,0 +1,11 @@
+name: "Burger House"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84357
+  lng: 60.39218
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866601895 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

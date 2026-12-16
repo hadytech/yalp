@@ -1,0 +1,11 @@
+name: "Baxolaş \"Gold grand istemation\" MCHJ"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55626
+  lng: 60.63573
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896722127 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Detskaya bolnitsa"
+city: xorazm
+category: "sogliq/klinika"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65558
+  lng: 60.28470
+description: "Şovotdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/583255013 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

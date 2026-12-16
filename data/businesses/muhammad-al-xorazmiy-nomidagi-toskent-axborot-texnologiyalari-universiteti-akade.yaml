@@ -1,0 +1,14 @@
+name: "Muhammad al-Xorazmiy nomidagi Toşkent Axborot Texnologiyalari Universiteti akademik litseyi"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Bogişamol köçasi 112, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.33977
+  lng: 69.29677
+description: "Yunusoboddagi maktab."
+phones: ["+998 71 235 03 69"]
+website: "https://tatual.uz/"
+logo: muhammad-al-xorazmiy-nomidagi-toskent-axborot-texnologiyalari-universiteti-akade.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/437981067 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

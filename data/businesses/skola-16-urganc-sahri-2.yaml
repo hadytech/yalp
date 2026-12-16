@@ -1,0 +1,11 @@
+name: "Şkola № 16"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "N.Kubro köçasi 68, Urganç şahri, Xorazm"
+location:
+  lat: 41.54125
+  lng: 60.65277
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/438388280 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

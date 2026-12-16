@@ -1,0 +1,11 @@
+name: "Voenniy litsey"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32287
+  lng: 69.22790
+description: "Şayxontohurdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/191554585 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

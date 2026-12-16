@@ -1,0 +1,11 @@
+name: "Aka Ukalar oilaviy restaran"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Fidokorlar köçasi 3, Urganç şahri, Xorazm"
+location:
+  lat: 41.56785
+  lng: 60.59247
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125375168 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

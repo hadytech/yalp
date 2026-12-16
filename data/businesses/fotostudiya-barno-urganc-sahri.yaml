@@ -1,0 +1,11 @@
+name: "FotoStudiya \"Barno\""
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55520
+  lng: 60.62764
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4575961896 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

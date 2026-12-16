@@ -1,0 +1,11 @@
+name: "AYIQ GAME CLUB"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48182
+  lng: 60.78207
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14072158356 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

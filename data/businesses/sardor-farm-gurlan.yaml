@@ -1,0 +1,11 @@
+name: "SARDOR FARM"
+city: xorazm
+category: "sogliq/dorixona"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84282
+  lng: 60.40510
+description: "Gurlandagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6895227285 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Nur event hall"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31069
+  lng: 61.08746
+description: "Hazoraspdagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6690749185 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Knopka"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.92547
+  lng: 60.29251
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4786841221 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

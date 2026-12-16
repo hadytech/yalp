@@ -1,0 +1,11 @@
+name: "Bobur"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54180
+  lng: 60.65026
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11898023090 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

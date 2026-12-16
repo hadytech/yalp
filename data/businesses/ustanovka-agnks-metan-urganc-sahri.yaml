@@ -1,0 +1,12 @@
+name: "Ustanovka AGNKS metan"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Саноатчилар улица, Urganç şahri, Xorazm"
+location:
+  lat: 41.53123
+  lng: 60.61846
+description: "Urganç şahridagi avtoservis."
+phones: ["+998 91 918 36 03"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6451485887 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

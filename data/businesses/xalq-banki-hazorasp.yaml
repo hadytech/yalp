@@ -1,0 +1,13 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32014
+  lng: 61.06772
+description: "Hazoraspdagi bank."
+website: "https://xb.uz"
+logo: xalq-banki-hazorasp.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6289197395 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Avtotex"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85009
+  lng: 60.34339
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11869796774 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

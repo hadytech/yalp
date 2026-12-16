@@ -1,0 +1,11 @@
+name: "Tuman şifoxona, bolnitsa"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Eşimjiron köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.84439
+  lng: 60.40720
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761797999 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

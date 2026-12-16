@@ -1,0 +1,11 @@
+name: "SABOY XODDOQ"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47217
+  lng: 60.78692
+description: "Xonqadagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097821562 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

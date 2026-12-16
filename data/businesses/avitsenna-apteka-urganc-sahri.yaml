@@ -1,0 +1,11 @@
+name: "\"Avitsenna\" Apteka"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Tarakkiyot köçasi 1 yulak, Urganç şahri, Xorazm"
+location:
+  lat: 41.56044
+  lng: 60.63292
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4496708690 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

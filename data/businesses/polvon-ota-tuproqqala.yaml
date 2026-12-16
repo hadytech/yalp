@@ -1,0 +1,12 @@
+name: "Polvon Ota"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: tuproqqala
+address: "1, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21475
+  lng: 61.31523
+description: "Tuproqqalʼadagi oziq-ovqat dökoni."
+phones: ["+998 62 305 44 22"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6574398225 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

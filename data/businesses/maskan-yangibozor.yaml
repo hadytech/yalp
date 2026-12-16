@@ -1,0 +1,11 @@
+name: "Maskan"
+city: xorazm
+category: "avto/avtoservis"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.79473
+  lng: 60.36633
+description: "Yangibozordagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6642748905 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

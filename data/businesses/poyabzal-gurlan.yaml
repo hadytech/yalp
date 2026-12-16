@@ -1,0 +1,11 @@
+name: "Poyabzal"
+city: xorazm
+category: "savdo/dokon"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83888
+  lng: 60.39193
+description: "Gurlandagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924792169 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

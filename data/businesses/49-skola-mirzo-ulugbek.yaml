@@ -1,0 +1,12 @@
+name: "49 şkola"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Узумзор улица, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34805
+  lng: 69.35214
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 99 069 90 01"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8363278817 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

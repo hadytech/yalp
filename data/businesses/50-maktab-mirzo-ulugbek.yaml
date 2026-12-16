@@ -1,0 +1,11 @@
+name: "50-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Istiqlol köçasi 8, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31361
+  lng: 69.28263
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1323491688 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

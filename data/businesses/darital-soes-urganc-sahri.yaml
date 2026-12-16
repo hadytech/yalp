@@ -1,0 +1,13 @@
+name: "Darital Shoes"
+city: xorazm
+category: "savdo/kiyim"
+district: urganch-shahri
+address: "3, Urganç şahri, Xorazm"
+location:
+  lat: 41.55973
+  lng: 60.60787
+description: "Urganç şahridagi kiyim dökoni."
+phones: ["+998 62 223 61 28"]
+website: "http://darital-shoes.com"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4359599391 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

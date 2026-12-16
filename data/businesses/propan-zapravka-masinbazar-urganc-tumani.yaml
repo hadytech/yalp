@@ -1,0 +1,11 @@
+name: "Propan zapravka Maşin Bazar"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.57437
+  lng: 60.60354
+description: "Urganç tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7874328885 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "jalli gamburg"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56460
+  lng: 60.61665
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7714355818 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

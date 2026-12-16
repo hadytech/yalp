@@ -1,0 +1,11 @@
+name: "Artel Technical School"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Qatortol köçasi 28, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28130
+  lng: 69.20243
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5948000685 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

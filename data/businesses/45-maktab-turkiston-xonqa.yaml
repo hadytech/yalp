@@ -1,0 +1,11 @@
+name: "45 MAKTAB TURKISTON"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46079
+  lng: 60.82487
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762161830 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

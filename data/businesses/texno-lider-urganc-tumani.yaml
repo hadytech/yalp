@@ -1,0 +1,11 @@
+name: "TEXNO LIDER"
+city: xorazm
+category: "savdo/texnika"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55925
+  lng: 60.58280
+description: "Urganç tumanidagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4418473290 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

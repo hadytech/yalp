@@ -1,0 +1,12 @@
+name: "Urganç neft va gaz sanoati kasb-hunar kolleji"
+city: xorazm
+category: "talim/kollej"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54849
+  lng: 60.63561
+description: "Urganç şahridagi kollej."
+website: "http://www.urgntfgazkoll.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/7316182 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

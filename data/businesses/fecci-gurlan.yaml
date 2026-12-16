@@ -1,0 +1,11 @@
+name: "Feççi"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83944
+  lng: 60.39264
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924756067 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

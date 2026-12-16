@@ -1,0 +1,11 @@
+name: "329-bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28721
+  lng: 69.34456
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/439647795 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

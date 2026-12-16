@@ -1,0 +1,11 @@
+name: "School №144"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28238
+  lng: 69.23681
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/8421659 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

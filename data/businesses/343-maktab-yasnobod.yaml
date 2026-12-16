@@ -1,0 +1,11 @@
+name: "343-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.33302
+  lng: 69.40657
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1085844410 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Oş markazi"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.54040
+  lng: 60.59866
+description: "Urganç tumanidagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896453395 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

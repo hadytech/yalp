@@ -1,0 +1,11 @@
+name: "Marhabo"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38830
+  lng: 60.36340
+description: "Xiva tumanidagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5472794127 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

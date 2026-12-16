@@ -1,0 +1,11 @@
+name: "135-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28886
+  lng: 69.24730
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1553443498 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

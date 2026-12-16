@@ -1,0 +1,11 @@
+name: "Real med kompleks"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "P.Mahmud köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.83705
+  lng: 60.40393
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198262248 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

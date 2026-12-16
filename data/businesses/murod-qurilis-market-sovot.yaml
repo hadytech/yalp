@@ -1,0 +1,11 @@
+name: "Murod quriliş market"
+city: xorazm
+category: "savdo/dokon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66278
+  lng: 60.27926
+description: "Şovotdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300062 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

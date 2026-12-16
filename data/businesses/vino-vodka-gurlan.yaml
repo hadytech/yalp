@@ -1,0 +1,11 @@
+name: "Vino Vodka"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84320
+  lng: 60.39262
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866601896 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

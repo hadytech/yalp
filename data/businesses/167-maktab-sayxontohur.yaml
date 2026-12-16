@@ -1,0 +1,11 @@
+name: "167-maktab"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30902
+  lng: 69.19886
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/353755974 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

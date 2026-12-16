@@ -1,0 +1,11 @@
+name: "school №115"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32666
+  lng: 69.26100
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/798103074 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

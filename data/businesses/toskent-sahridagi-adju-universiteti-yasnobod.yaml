@@ -1,0 +1,12 @@
+name: "Toşkent şahridagi Adju universiteti"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Asalobod köçasi 113a, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.27766
+  lng: 69.33848
+description: "Yaşnoboddagi kollej."
+website: "https://ajou.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/114994531 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Cosmos market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65377
+  lng: 60.40685
+description: "Şovotdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12033428830 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Taraqqiyot MFY"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65748
+  lng: 60.26719
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300048 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

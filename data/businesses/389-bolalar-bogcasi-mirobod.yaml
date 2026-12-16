@@ -1,0 +1,11 @@
+name: "№389 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Çimkent köçasi 389, Mirobod tumani, Toşkent"
+location:
+  lat: 41.30467
+  lng: 69.27167
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/698150963 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

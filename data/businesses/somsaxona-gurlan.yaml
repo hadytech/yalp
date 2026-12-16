@@ -1,0 +1,11 @@
+name: "Sömsaxona"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84997
+  lng: 60.29707
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11869747428 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

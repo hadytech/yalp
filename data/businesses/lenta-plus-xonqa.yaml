@@ -1,0 +1,11 @@
+name: "LENTA PLUS"
+city: xorazm
+category: "savdo/supermarket"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48291
+  lng: 60.76201
+description: "Xonqadagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123021991 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

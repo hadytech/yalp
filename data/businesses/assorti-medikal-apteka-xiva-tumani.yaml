@@ -1,0 +1,11 @@
+name: "\"Assorti Medikal\" Apteka"
+city: xorazm
+category: "sogliq/dorixona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38826
+  lng: 60.36390
+description: "Xiva tumanidagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5056239227 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

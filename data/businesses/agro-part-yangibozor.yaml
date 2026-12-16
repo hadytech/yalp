@@ -1,0 +1,12 @@
+name: "AGRO PART"
+city: xorazm
+category: "sogliq/dorixona"
+district: yangibozor
+address: "Istiroxat köçasi 4, Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70988
+  lng: 60.52926
+description: "Yangibozordagi dorixona."
+phones: ["+998 62 419 40 04"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7900230285 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

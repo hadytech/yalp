@@ -1,0 +1,11 @@
+name: "Mega moy almaştiriş"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84566
+  lng: 60.37535
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1276792856 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

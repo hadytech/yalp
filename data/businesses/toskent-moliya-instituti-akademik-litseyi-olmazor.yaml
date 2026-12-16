@@ -1,0 +1,11 @@
+name: "Toşkent moliya instituti akademik litseyi"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Xusunkor ​köçasi 5, Olmazor tumani, Toşkent"
+location:
+  lat: 41.37435
+  lng: 69.21673
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/186601788 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

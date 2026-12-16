@@ -1,0 +1,11 @@
+name: "Sadulla ota töyxonasi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66501
+  lng: 60.26577
+description: "Şovotdagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1298145397 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

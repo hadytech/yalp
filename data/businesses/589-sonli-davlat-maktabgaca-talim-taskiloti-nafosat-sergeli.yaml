@@ -1,0 +1,11 @@
+name: "589-sonli Davlat maktabgaça taʼlim taşkiloti, Nafosat"
+city: toshkent
+category: "talim/bogcha"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.22002
+  lng: 69.21912
+description: "Sergelidagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1473355916 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

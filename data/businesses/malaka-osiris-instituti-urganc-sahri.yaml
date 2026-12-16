@@ -1,0 +1,11 @@
+name: "Malaka oşiriş instituti"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Uluğbek köçasi 89, Urganç şahri, Xorazm"
+location:
+  lat: 41.54866
+  lng: 60.60114
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7570267990 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

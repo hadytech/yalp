@@ -1,0 +1,11 @@
+name: "331-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.21109
+  lng: 69.19867
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/997330827 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

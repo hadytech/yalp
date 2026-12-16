@@ -1,0 +1,11 @@
+name: "BOQQI OPTIK"
+city: xorazm
+category: "sogliq/klinika"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48472
+  lng: 60.77663
+description: "Xonqadagi sogliqni saqlaş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123102584 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

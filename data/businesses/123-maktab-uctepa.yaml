@@ -1,0 +1,11 @@
+name: "123-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "627, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.30418
+  lng: 69.15743
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/395495453 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

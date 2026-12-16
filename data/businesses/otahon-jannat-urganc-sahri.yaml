@@ -1,0 +1,11 @@
+name: "Otahon Jannat"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52477
+  lng: 60.63600
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5365494521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

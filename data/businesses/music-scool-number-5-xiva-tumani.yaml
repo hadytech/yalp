@@ -1,0 +1,11 @@
+name: "Music School Number 5"
+city: xorazm
+category: "talim/maktab"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38765
+  lng: 60.36523
+description: "Xiva tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/499777109 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

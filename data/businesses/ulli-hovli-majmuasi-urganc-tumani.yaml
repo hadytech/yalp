@@ -1,0 +1,11 @@
+name: "Ulli hovli majmuasi"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.49471
+  lng: 60.57226
+description: "Urganç tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11091757837 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Somsa 7 Semya (1) dom"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Xalk sözi köçasi 6 yulak +998914206166, Urganç şahri, Xorazm"
+location:
+  lat: 41.53553
+  lng: 60.66982
+description: "Urganç şahridagi kafe."
+phones: ["+998 91 420 61 66"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7236446785 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

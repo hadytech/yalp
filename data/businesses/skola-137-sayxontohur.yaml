@@ -1,0 +1,11 @@
+name: "şkola №137"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Zulfiyakhonim köçasi 122, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33064
+  lng: 69.26441
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32780975 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

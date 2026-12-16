@@ -1,0 +1,11 @@
+name: "Khorezm Palace"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55093
+  lng: 60.63435
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2312677 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

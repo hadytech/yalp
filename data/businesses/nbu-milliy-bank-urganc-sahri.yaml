@@ -1,0 +1,11 @@
+name: "NBU Milliy bank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55461
+  lng: 60.63084
+description: "Urganç şahridagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11882982060 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

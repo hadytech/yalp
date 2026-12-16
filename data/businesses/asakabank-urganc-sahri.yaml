@@ -1,0 +1,13 @@
+name: "Asakabank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 184, Urganç şahri, Xorazm"
+location:
+  lat: 41.56160
+  lng: 60.62654
+description: "Urganç şahridagi bank."
+phones: ["+998 78 147 65 80"]
+website: "https://www.asakabank.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450165109 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

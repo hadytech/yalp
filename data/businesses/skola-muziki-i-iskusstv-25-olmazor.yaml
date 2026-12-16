@@ -1,0 +1,11 @@
+name: "Şkola muziki i iskusstv №25"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35853
+  lng: 69.23877
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4883606322 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

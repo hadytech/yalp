@@ -1,0 +1,12 @@
+name: "Xiva Karim Sulton"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37951
+  lng: 60.36067
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 99 575 52 47"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11945330726 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

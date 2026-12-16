@@ -1,0 +1,11 @@
+name: "№12 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28645
+  lng: 69.24208
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/6352391 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

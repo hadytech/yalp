@@ -1,0 +1,11 @@
+name: "VATANPARVAR TAŞKILOT"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Uzbekiston ovozi köçasi 16, Urganç şahri, Xorazm"
+location:
+  lat: 41.54926
+  lng: 60.63908
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1121171049 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

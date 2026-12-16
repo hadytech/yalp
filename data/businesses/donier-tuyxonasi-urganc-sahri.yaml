@@ -1,0 +1,11 @@
+name: "Donier tuyxonasi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Navbahor köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.58601
+  lng: 60.58959
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015826627 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

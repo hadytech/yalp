@@ -1,0 +1,13 @@
+name: "\"NAVRUZ\" Gostinitsa"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Шерозий улица 13, Urganç şahri, Xorazm"
+location:
+  lat: 41.55486
+  lng: 60.62727
+description: "Urganç şahridagi mehmonxona."
+phones: ["+998 62 228 49 11"]
+website: "http://www.eltur.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/472863826 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "AKB Kapitalbank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "улица Ал-Хорезмий, Urganç şahri, Xorazm"
+location:
+  lat: 41.56817
+  lng: 60.63129
+description: "Urganç şahridagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6308128486 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

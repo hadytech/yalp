@@ -1,0 +1,11 @@
+name: "Madad ota çoyxona"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: shovot
+address: "123, Şovot tumani, Xorazm"
+location:
+  lat: 41.69043
+  lng: 60.39198
+description: "Şovotdagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1346550751 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

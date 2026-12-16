@@ -1,0 +1,11 @@
+name: "Mirzo Ulugbekskiy Transportniy professionalniy kolledj"
+city: toshkent
+category: "talim/kollej"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33040
+  lng: 69.30781
+description: "Mirzo Uluğbekdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/417808560 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

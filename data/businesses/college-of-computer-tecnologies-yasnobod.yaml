@@ -1,0 +1,11 @@
+name: "College of Computer Technologies"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.26693
+  lng: 69.32668
+description: "Yaşnoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/528375303 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Oziq-ovqat dökoni"
+city: xorazm
+category: "savdo/supermarket"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.89828
+  lng: 60.32149
+description: "Gurlandagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11870842230 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

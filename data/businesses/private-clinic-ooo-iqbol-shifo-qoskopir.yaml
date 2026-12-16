@@ -1,0 +1,14 @@
+name: "private clinic OOO “IQBOL-SHIFO”"
+city: xorazm
+category: "sogliq/klinika"
+district: qoshkopir
+address: "beruniy 32, Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.52892
+  lng: 60.36370
+description: "Qöşköpirdagi şifoxona."
+phones: ["+998 97 525 00 03"]
+website: "https://instagram.com/iqbol_shifo_clinice"
+logo: private-clinic-ooo-iqbol-shifo-qoskopir.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/734733366 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

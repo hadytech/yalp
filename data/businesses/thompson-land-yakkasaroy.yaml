@@ -1,0 +1,11 @@
+name: "Thompson land"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28889
+  lng: 69.23989
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13120627667 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

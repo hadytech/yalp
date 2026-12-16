@@ -1,0 +1,14 @@
+name: "Annex Hotel Khiva"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Taşpulatov street 121, Xiva tumani, Xorazm"
+location:
+  lat: 41.37968
+  lng: 60.36195
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 427 09 99"]
+website: "https://annexhotel.uz/"
+logo: annex-hotel-khiva-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13731460001 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

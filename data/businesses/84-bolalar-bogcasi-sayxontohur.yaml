@@ -1,0 +1,11 @@
+name: "№84 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32453
+  lng: 69.24796
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/629982574 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

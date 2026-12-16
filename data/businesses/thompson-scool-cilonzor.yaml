@@ -1,0 +1,14 @@
+name: "Thompson school"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Furkat köçasi 15, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30748
+  lng: 69.24518
+description: "Çilonzordagi maktab."
+phones: ["+998 78 122 10 10"]
+website: "https://thompson.uz/"
+logo: thompson-scool-cilonzor.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6341459385 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

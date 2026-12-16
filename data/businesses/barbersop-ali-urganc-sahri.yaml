@@ -1,0 +1,11 @@
+name: "Barberşop Ali"
+city: xorazm
+category: "gozallik/sartaroshxona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56972
+  lng: 60.61338
+description: "Urganç şahridagi sartaroşxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874823167 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

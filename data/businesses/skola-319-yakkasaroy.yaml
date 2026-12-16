@@ -1,0 +1,11 @@
+name: "Şkola №319"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "24а, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.26675
+  lng: 69.23750
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/1452353 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

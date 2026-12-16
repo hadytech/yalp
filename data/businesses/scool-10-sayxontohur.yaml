@@ -1,0 +1,11 @@
+name: "school №10"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33265
+  lng: 69.26287
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/427981056 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

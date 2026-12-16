@@ -1,0 +1,14 @@
+name: "GRAND CASTLE"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi 48/1, Urganç şahri, Xorazm"
+location:
+  lat: 41.56086
+  lng: 60.61599
+description: "Urganç şahridagi mehmonxona."
+phones: ["+998 78 113 77 57"]
+website: "https://grandcastle.uz/"
+logo: grand-castle-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4575983495 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

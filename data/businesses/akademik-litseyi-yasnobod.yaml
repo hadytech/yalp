@@ -1,0 +1,11 @@
+name: "Akademik litseyi"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.24191
+  lng: 69.33328
+description: "Yaşnoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/149524766 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

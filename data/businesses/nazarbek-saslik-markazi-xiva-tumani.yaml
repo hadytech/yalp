@@ -1,0 +1,11 @@
+name: "Nazarbek Şaşlik Markazi"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38315
+  lng: 60.36488
+description: "Xiva tumanidagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11945330715 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

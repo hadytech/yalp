@@ -1,0 +1,11 @@
+name: "Anor dökon"
+city: xorazm
+category: "savdo/supermarket"
+district: gurlan
+address: "P.Mahmud köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.83513
+  lng: 60.40905
+description: "Gurlandagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198433942 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

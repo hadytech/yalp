@@ -1,0 +1,11 @@
+name: "Nasb Xunor"
+city: toshkent
+category: "talim/kollej"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27854
+  lng: 69.18923
+description: "Uçtepadagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/286359715 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

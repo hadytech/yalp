@@ -1,0 +1,11 @@
+name: "Detskiy sad №526"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "46a, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26786
+  lng: 69.17724
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/118437800 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

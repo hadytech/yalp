@@ -1,0 +1,11 @@
+name: "Yangibozor 2-son kasb hunar maktabi"
+city: xorazm
+category: "talim/kollej"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.66106
+  lng: 60.56382
+description: "Yangibozordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/563627969 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

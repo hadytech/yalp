@@ -1,0 +1,12 @@
+name: "Aral Balikçona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.33479
+  lng: 60.39374
+description: "Xiva tumanidagi restoran."
+phones: ["+998 91 433 60 37"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/640329253 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

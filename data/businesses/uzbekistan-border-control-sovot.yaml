@@ -1,0 +1,12 @@
+name: "Uzbekistan Border Control"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Monok vilage, Şovot tumani, Xorazm"
+location:
+  lat: 41.76742
+  lng: 60.07446
+description: "Şovotdagi idora."
+website: "https://customs.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672506189 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

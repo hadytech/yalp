@@ -1,0 +1,11 @@
+name: "Detskiy sad №547 \"Solnişko\""
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Kari Niyoziy köçasi 2, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31966
+  lng: 69.29486
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32899147 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

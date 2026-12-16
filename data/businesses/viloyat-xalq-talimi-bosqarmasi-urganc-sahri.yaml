@@ -1,0 +1,11 @@
+name: "Viloyat Xalq taʼlimi boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Tarakkiyot köçasi 29, Urganç şahri, Xorazm"
+location:
+  lat: 41.55753
+  lng: 60.62826
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/826881777 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

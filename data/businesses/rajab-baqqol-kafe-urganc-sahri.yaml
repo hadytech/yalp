@@ -1,0 +1,11 @@
+name: "RAJAB-BAQQOL KAFE"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56161
+  lng: 60.60457
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876702383 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

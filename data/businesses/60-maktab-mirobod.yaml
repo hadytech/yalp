@@ -1,0 +1,11 @@
+name: "60-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29618
+  lng: 69.27847
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/87907876 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "Deutsçsmart Internationale Sçule"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29462
+  lng: 69.32619
+description: "Yaşnoboddagi maktab."
+website: "https://www.deutschsmart.uz/en"
+logo: deutscsmart-internationale-scule-yasnobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14038621483 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "1-son bolalar sport maktabi"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Nukus köçasi 9, Urganç şahri, Xorazm"
+location:
+  lat: 41.55796
+  lng: 60.62432
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125542197 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

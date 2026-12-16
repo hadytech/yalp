@@ -1,0 +1,11 @@
+name: "Kartinnaya galereya"
+city: xorazm
+category: "diqqatga-sazovor/muzey"
+district: urganch-shahri
+address: "Özbekiston köçasi 21, Urganç şahri, Xorazm"
+location:
+  lat: 41.55555
+  lng: 60.62398
+description: "Urganç şahridagi muzey."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/456490807 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

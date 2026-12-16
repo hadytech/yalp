@@ -1,0 +1,11 @@
+name: "Ibodulla töyxonasi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 47A, Urganç şahri, Xorazm"
+location:
+  lat: 41.55898
+  lng: 60.64085
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/703837978 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

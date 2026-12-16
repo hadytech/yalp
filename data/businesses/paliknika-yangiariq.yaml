@@ -1,0 +1,11 @@
+name: "paliknika"
+city: xorazm
+category: "sogliq/klinika"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.33449
+  lng: 60.62997
+description: "Yangiariqdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1337670267 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

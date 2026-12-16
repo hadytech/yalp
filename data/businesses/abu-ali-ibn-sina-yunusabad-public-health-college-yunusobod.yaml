@@ -1,0 +1,11 @@
+name: "Abu Ali ibn Sina Yunusabad Public Health College"
+city: toshkent
+category: "talim/kollej"
+district: yunusobod
+address: "37, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37456
+  lng: 69.31737
+description: "Yunusoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/335521002 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

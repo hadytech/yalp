@@ -1,0 +1,11 @@
+name: "Sparklar olami"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.58563
+  lng: 60.60259
+description: "Urganç şahridagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874232064 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

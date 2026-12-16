@@ -1,0 +1,11 @@
+name: "Göştli patir"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84458
+  lng: 60.39155
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11925394550 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

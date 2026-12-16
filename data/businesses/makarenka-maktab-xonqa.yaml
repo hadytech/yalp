@@ -1,0 +1,11 @@
+name: "MAKARENKA MAKTAB"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46906
+  lng: 60.77326
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13098646585 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

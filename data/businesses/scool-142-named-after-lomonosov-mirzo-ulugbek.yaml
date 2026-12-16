@@ -1,0 +1,11 @@
+name: "School №142 named after Lomonosov"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Oqqörğon köçasi 19, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32561
+  lng: 69.30280
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32924133 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

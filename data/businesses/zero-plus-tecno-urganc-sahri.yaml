@@ -1,0 +1,11 @@
+name: "Zero Plus Teçno"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55401
+  lng: 60.61890
+description: "Urganç şahridagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11883586607 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

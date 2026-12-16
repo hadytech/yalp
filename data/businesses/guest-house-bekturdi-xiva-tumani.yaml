@@ -1,0 +1,12 @@
+name: "Guest House Bekturdi"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37630
+  lng: 60.35517
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 97 790 33 32"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14168703799 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

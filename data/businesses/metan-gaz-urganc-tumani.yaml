@@ -1,0 +1,11 @@
+name: "Metan gaz"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch
+address: "Şavot köça, Urganç tumani, Xorazm"
+location:
+  lat: 41.61045
+  lng: 60.52037
+description: "Urganç tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6178148285 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

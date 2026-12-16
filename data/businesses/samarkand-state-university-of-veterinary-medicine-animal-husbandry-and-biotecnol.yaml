@@ -1,0 +1,11 @@
+name: "Samarkand State University of Veterinary Medicine, Animal Husbandry and Biotechnology, Tashkent Branch"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "35а, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26305
+  lng: 69.18644
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/171505201 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

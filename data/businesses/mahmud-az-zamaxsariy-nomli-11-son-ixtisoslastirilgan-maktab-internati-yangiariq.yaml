@@ -1,0 +1,11 @@
+name: "Mahmud az-Zamaxşariy nomli 11-son ixtisoslaştirilgan maktab-internati"
+city: xorazm
+category: "talim/maktab"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36538
+  lng: 60.59897
+description: "Yangiariqdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1307483742 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

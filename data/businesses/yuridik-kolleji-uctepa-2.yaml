@@ -1,0 +1,11 @@
+name: "Yuridik kolleji"
+city: toshkent
+category: "talim/kollej"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28057
+  lng: 69.18537
+description: "Uçtepadagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/3557460 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

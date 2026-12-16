@@ -1,0 +1,12 @@
+name: "xorezm avtotexxizmat"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Саноатчилар улица 24, Urganç şahri, Xorazm"
+location:
+  lat: 41.52858
+  lng: 60.63435
+description: "Urganç şahridagi avtoservis."
+website: "http://www.xorazmatx.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5280165121 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

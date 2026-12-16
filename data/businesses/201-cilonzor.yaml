@@ -1,0 +1,11 @@
+name: "201"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.25178
+  lng: 69.20195
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2283793 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

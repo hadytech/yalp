@@ -1,0 +1,12 @@
+name: "TANZILAND bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32270
+  lng: 69.31195
+description: "Mirzo Uluğbekdagi boğça."
+phones: ["+998 99 470 15 51"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/823757922 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

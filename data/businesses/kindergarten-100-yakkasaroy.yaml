@@ -1,0 +1,11 @@
+name: "kindergarten #100"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28331
+  lng: 69.25770
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1104739917 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

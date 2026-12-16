@@ -1,0 +1,11 @@
+name: "161-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30121
+  lng: 69.30949
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/103024579 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

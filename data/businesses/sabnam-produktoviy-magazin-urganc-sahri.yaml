@@ -1,0 +1,11 @@
+name: "\"Şabnam\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "22, Urganç şahri, Xorazm"
+location:
+  lat: 41.55040
+  lng: 60.66588
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5484161525 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "16-son intisoslaştiriligin maktabgaça taʼlim taşkilot"
+city: xorazm
+category: "talim/bogcha"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.34291
+  lng: 60.86820
+description: "Boğotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11961043982 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

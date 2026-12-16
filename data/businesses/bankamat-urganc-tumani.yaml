@@ -1,0 +1,11 @@
+name: "Bankamat"
+city: xorazm
+category: "moliya/bank"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58355
+  lng: 60.60339
+description: "Urganç tumanidagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874253078 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

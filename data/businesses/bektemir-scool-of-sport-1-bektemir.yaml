@@ -1,0 +1,11 @@
+name: "Bektemir School of Sport №1"
+city: toshkent
+category: "talim/maktab"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.25765
+  lng: 69.37605
+description: "Bektemirdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/188564891 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

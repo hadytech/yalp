@@ -1,0 +1,11 @@
+name: "159 A-sonli örta umumiy taʼlim maktabi"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.34082
+  lng: 69.25012
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10548551156 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

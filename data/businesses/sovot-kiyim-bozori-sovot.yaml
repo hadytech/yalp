@@ -1,0 +1,11 @@
+name: "Şovot kiyim bozori"
+city: xorazm
+category: "savdo/bozor"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65799
+  lng: 60.28679
+description: "Şovotdagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026349669 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

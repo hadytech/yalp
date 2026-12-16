@@ -1,0 +1,12 @@
+name: "Rustam"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.57480
+  lng: 60.60328
+description: "Urganç tumanidagi avtoservis."
+phones: ["+998 97 221 86 46"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4413528891 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

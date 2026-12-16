@@ -1,0 +1,11 @@
+name: "Sartoroş xona"
+city: xorazm
+category: "gozallik/sartaroshxona"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84888
+  lng: 60.33707
+description: "Gurlandagi sartaroşxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198646266 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

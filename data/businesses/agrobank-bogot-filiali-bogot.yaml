@@ -1,0 +1,11 @@
+name: "Agrobank Boğot filiali"
+city: xorazm
+category: "moliya/bank"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.36210
+  lng: 60.81698
+description: "Boğotdagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7353858852 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

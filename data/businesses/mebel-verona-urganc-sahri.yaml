@@ -1,0 +1,11 @@
+name: "Mebel Verona"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "улица Ал-Хорезмий, Urganç şahri, Xorazm"
+location:
+  lat: 41.56265
+  lng: 60.63131
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4457990589 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

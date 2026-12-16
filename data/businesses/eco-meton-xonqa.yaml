@@ -1,0 +1,11 @@
+name: "ECO METON"
+city: xorazm
+category: "avto/yoqilgi"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46641
+  lng: 60.75457
+description: "Xonqadagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1483708260 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

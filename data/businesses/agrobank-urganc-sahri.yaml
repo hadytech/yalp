@@ -1,0 +1,11 @@
+name: "Agrobank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Avesto köçasi 25A, Urganç şahri, Xorazm"
+location:
+  lat: 41.54800
+  lng: 60.63035
+description: "Urganç şahridagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/187011767 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

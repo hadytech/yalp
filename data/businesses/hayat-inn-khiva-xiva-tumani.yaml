@@ -1,0 +1,12 @@
+name: "Hayat Inn Khiva"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Qodir Yoqubov köçasi 71, Xiva tumani, Xorazm"
+location:
+  lat: 41.37521
+  lng: 60.35444
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 915 08 09"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10002917315 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

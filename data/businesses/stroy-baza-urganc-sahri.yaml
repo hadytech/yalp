@@ -1,0 +1,11 @@
+name: "Stroy baza"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52841
+  lng: 60.68283
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893549786 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

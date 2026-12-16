@@ -1,0 +1,11 @@
+name: "TECHNO BOZOR"
+city: xorazm
+category: "savdo/supermarket"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55971
+  lng: 60.60959
+description: "Urganç şahridagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876739495 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

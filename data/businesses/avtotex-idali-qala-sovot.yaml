@@ -1,0 +1,11 @@
+name: "Avtotex Idali qalʼa"
+city: xorazm
+category: "avto/avtoservis"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.73208
+  lng: 60.31887
+description: "Şovotdagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739817 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "şkola №197"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "2, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29855
+  lng: 69.15902
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/395495455 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "294-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.28196
+  lng: 69.28908
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/91737390 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

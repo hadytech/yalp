@@ -1,0 +1,11 @@
+name: "36 MAKTAB CHIQALOV"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47319
+  lng: 60.78109
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1424870681 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

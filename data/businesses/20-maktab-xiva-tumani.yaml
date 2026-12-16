@@ -1,0 +1,11 @@
+name: "20-maktab"
+city: xorazm
+category: "talim/maktab"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38194
+  lng: 60.36186
+description: "Xiva tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11941993492 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

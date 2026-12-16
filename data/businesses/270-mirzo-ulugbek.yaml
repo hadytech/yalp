@@ -1,0 +1,11 @@
+name: "270"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33049
+  lng: 69.36117
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/456771687 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

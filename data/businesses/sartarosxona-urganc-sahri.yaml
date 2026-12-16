@@ -1,0 +1,12 @@
+name: "Sartaroşxona"
+city: xorazm
+category: "gozallik/sartaroshxona"
+district: urganch-shahri
+address: "улица Гурленская, Urganç şahri, Xorazm"
+location:
+  lat: 41.56616
+  lng: 60.60887
+description: "Urganç şahridagi sartaroşxona."
+phones: ["+998 97 221 96 96"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6241544585 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

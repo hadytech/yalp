@@ -1,0 +1,11 @@
+name: "Xiva agrokimyohimoya"
+city: xorazm
+category: "xizmat/boshqa"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.41230
+  lng: 60.40218
+description: "Xiva tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6336235400 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

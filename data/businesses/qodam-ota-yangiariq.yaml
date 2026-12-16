@@ -1,0 +1,11 @@
+name: "Qodam Ota"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.31105
+  lng: 60.50783
+description: "Yangiariqdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11947716912 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

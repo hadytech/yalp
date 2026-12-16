@@ -1,0 +1,11 @@
+name: "school №337"
+city: toshkent
+category: "talim/maktab"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.21582
+  lng: 69.30477
+description: "Bektemirdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/825345705 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

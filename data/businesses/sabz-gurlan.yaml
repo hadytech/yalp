@@ -1,0 +1,11 @@
+name: "Sabz"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83801
+  lng: 60.38389
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11865439784 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

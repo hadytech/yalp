@@ -1,0 +1,11 @@
+name: "TMA qoşidagi akademik litsey"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35673
+  lng: 69.17401
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/490653327 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Baby Boom"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28066
+  lng: 69.24631
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8412374617 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

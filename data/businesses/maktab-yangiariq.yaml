@@ -1,0 +1,11 @@
+name: "maktab"
+city: xorazm
+category: "talim/maktab"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.42506
+  lng: 60.56499
+description: "Yangiariqdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/628478495 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

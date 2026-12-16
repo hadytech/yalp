@@ -1,0 +1,11 @@
+name: "OVIR Xorezmskoy oblasti"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53411
+  lng: 60.66928
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450181492 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

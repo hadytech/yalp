@@ -1,0 +1,11 @@
+name: "Mukhammad Makhram Madrasah"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: xiva
+address: "A. Xalfa köçasi 23, Xiva tumani, Xorazm"
+location:
+  lat: 41.37839
+  lng: 60.35369
+description: "Xiva tumanidagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/496808090 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -17,6 +17,8 @@ onMounted(refresh)
  * the weather, and puts the season and day/night on <html>.
  */
 const { t } = useI18n()
+/** Pages that want the whole width (the map) say so in definePageMeta. */
+const wide = computed(() => Boolean(useRoute().meta.wide))
 const scene = useScene()
 const clock = useNetworkClock()
 const hydrated = useHydrated()
@@ -64,7 +66,7 @@ if (!indexable) {
       with a gap: a timeline reads as one continuous surface, and the
       separators between items do the work that card edges would.
     -->
-    <div class="mx-auto flex w-full max-w-6xl justify-center gap-0">
+    <div class="mx-auto flex w-full justify-center gap-0" :class="wide ? 'max-w-none' : 'max-w-6xl'">
       <!-- Left rail. -->
       <div class="veil-rail hidden lg:block w-[248px] shrink-0 px-2">
         <div class="sticky top-0 flex h-dvh flex-col py-3">
@@ -89,7 +91,8 @@ if (!indexable) {
       <!-- The timeline. -->
       <main
         id="asosiy"
-        class="veil-main w-full min-w-0 lg:max-w-[600px] lg:border-x border-line pb-20 lg:pb-0"
+        class="veil-main w-full min-w-0 border-line lg:pb-0"
+        :class="wide ? 'pb-[4.25rem] lg:flex-1' : 'pb-20 lg:max-w-[600px] lg:border-x'"
       >
         <!-- Phones get a slim bar; the rail already names the site on desktop. -->
         <header
@@ -116,10 +119,7 @@ if (!indexable) {
               :aria-label="user ? user.name : t('nav.signIn')"
               active-class="text-accent"
             >
-              <svg viewBox="0 0 24 24" class="size-[18px]" fill="none" stroke="currentColor"
-                   stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4.5 20a7.5 7.5 0 0 1 15 0" />
-              </svg>
+              <Icon3d name="user" :size="24" />
             </NuxtLink>
             <ThemeToggle />
           </div>
@@ -129,7 +129,7 @@ if (!indexable) {
       </main>
 
       <!-- Right rail: the things a timeline pushes out of the way. -->
-      <aside class="veil-rail hidden xl:block w-[320px] shrink-0 px-5 py-3">
+      <aside v-if="!wide" class="veil-rail hidden xl:block w-[320px] shrink-0 px-5 py-3">
         <div class="sticky top-3 space-y-4">
           <SideSearch />
           <div class="rounded-soft border border-line p-4 text-sm">

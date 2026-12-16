@@ -1,0 +1,11 @@
+name: "Akfa diller Xorazm 3"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54008
+  lng: 60.65029
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11898023094 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

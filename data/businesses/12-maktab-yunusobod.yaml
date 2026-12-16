@@ -1,0 +1,11 @@
+name: "12-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36960
+  lng: 69.29957
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/334989139 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

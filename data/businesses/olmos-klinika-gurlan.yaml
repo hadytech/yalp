@@ -1,0 +1,12 @@
+name: "Olmos Klinika"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83420
+  lng: 60.38534
+description: "Gurlandagi şifoxona."
+phones: ["+998 93 759 96 97"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9193066317 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

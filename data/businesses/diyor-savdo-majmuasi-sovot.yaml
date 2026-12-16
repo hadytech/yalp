@@ -1,0 +1,11 @@
+name: "Diyor savdo majmuasi"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.69966
+  lng: 60.28235
+description: "Şovotdagi savdo markazi."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12017165094 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

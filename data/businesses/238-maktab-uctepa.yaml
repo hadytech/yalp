@@ -1,0 +1,12 @@
+name: "238-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29214
+  lng: 69.17235
+description: "Uçtepadagi maktab."
+phones: ["+998 71 274 14 59"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/446106964 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

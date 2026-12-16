@@ -1,0 +1,11 @@
+name: "Horazm (Şovot) Border Crossing"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.76758
+  lng: 60.07444
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/279822507 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

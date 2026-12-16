@@ -1,0 +1,11 @@
+name: "BUTIK"
+city: xorazm
+category: "savdo/kiyim"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53842
+  lng: 60.63605
+description: "Urganç şahridagi kiyim dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11892974097 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

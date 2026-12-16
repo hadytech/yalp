@@ -24,7 +24,9 @@ const REPO = 'https://github.com/hadytech/yalp'
     <h1 class="text-2xl font-bold">Maxfiylik</h1>
     <p class="mt-2 text-muted">
       Qisqasi: baho va şarh yoziş uçun hisob kerak emas, IP manzilingiz
-      saqlanmaydi, sayt uçinçi tomonga heç narsa yubormaydi.
+      saqlanmaydi, sayt uçinçi tomonga heç narsa yubormaydi — faqat xaritani
+      açsangiz, xarita suratlari uçun Esri va OpenStreetMap serverlariga
+      murojaat qilinadi.
     </p>
 
     <section class="mt-8">
@@ -109,9 +111,12 @@ const REPO = 'https://github.com/hadytech/yalp'
       <ul class="mt-3 space-y-2 text-sm leading-relaxed text-muted list-disc ps-5">
         <li>Reklama tarmoqlari yöq, kuzatuv pikselleri yöq.</li>
         <li>
-          Sahifa yuklanganda boşqa saytdan heç narsa çaqirilmaydi: skript ham,
-          xarita ham özimizda, şrift esa umuman yuklanmaydi — qurilmangizdagi
-          şrift işlatiladi. Ilgari şrift Google Fonts'dan kelardi, yaʼni har
+          Sahifa yuklanganda boşqa saytdan heç narsa çaqirilmaydi: skript ham
+          özimizda, şrift esa umuman yuklanmaydi — qurilmangizdagi şrift
+          işlatiladi. Istisno — xarita: uni açganingizda brauzeringiz xarita
+          suratlarini Esri (sunʼiy yöldoş) va OpenStreetMap (oddiy xarita)
+          serverlaridan oladi; ular IP manzilingizni va körayotgan hududni
+          körişi mumkin. Joylaşuvingiz heç qaerga yuborilmaydi. Ilgari şrift Google Fonts'dan kelardi, yaʼni har
           sahifa açilganda brauzeringiz Google'ga xabar berardi; şu olib
           taşlandi.
         </li>

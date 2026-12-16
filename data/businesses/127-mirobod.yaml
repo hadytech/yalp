@@ -1,0 +1,11 @@
+name: "127"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.28703
+  lng: 69.28526
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/16395180 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

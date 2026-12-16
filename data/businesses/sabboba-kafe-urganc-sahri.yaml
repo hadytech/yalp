@@ -1,0 +1,11 @@
+name: "Şabboba kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52734
+  lng: 60.68712
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893549784 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "2 - sonli umumtaʼlim maktabi"
+city: xorazm
+category: "talim/maktab"
+district: tuproqqala
+address: "Komiljon Otaniyazov köçasi 1, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22124
+  lng: 61.31618
+description: "Tuproqqalʼadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672311068 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

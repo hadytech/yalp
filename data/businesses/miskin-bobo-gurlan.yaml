@@ -1,0 +1,11 @@
+name: "miskin Bobo"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.92326
+  lng: 60.38038
+description: "Gurlandagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6819185685 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

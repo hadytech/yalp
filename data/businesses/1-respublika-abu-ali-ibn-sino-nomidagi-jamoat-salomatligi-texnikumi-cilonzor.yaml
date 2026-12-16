@@ -1,0 +1,12 @@
+name: "1-Respublika Abu Ali ibn Sino nomidagi Jamoat salomatligi texnikumi"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28917
+  lng: 69.22321
+description: "Çilonzordagi kollej."
+phones: ["+998 71 277 85 94"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/589224999 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

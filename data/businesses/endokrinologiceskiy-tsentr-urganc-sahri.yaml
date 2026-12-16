@@ -1,0 +1,11 @@
+name: "Endokrinologiçeskiy Tsentr"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "J.Manguberdi koçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54741
+  lng: 60.64687
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/491713859 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

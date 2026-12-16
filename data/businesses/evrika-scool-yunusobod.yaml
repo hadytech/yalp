@@ -1,0 +1,11 @@
+name: "Evrika School"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.33904
+  lng: 69.28629
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4365345989 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

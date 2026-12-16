@@ -1,0 +1,11 @@
+name: "Ruslan çiz"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Nukus köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56575
+  lng: 60.61803
+description: "Urganç şahridagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4792326121 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

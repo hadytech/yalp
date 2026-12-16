@@ -1,0 +1,11 @@
+name: "1001 MEBEL"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48350
+  lng: 60.76200
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123000994 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

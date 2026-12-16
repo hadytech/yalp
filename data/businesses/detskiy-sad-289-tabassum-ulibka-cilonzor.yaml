@@ -1,0 +1,12 @@
+name: "Detskiy sad №289 \"Tabassum\" (Ulibka)"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "20/1, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28697
+  lng: 69.20073
+description: "Çilonzordagi boğça."
+phones: ["+998 71 276 82 06"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/104487601 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

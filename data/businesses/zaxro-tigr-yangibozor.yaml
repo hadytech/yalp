@@ -1,0 +1,11 @@
+name: "Zaxro tigr"
+city: xorazm
+category: "savdo/dokon"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71130
+  lng: 60.51793
+description: "Yangibozordagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989927526 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

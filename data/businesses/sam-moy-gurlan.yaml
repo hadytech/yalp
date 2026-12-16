@@ -1,0 +1,11 @@
+name: "Sam moy"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85412
+  lng: 60.38271
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866526552 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

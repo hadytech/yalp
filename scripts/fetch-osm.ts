@@ -20,6 +20,17 @@ const EXTRA: Record<string, string> = {
   air: 'nwr["aeroway"~"aerodrome|terminal"]["name"]',
   food: 'nwr["amenity"~"fast_food|restaurant|cafe"]["name"~"Evos|EVOS|Oqtepa|KFC|Les Ailes|Max ?Way|Bellissimo|Chopar|Safia|Bon!|Black Star|Burger|Papa John|Dodo|Додо|Эвос|Макс ?Вэй|Чопар|Беллиссимо|Оқтепа|Coffee|Cafe 1|Bon Cafe|Starbucks|Gloria Jean|Costa|Segafredo",i]',
 }
+// Added later: education for both cities, and everything named in Khorezm.
+const MORE: Record<string, { sel: string; only?: keyof typeof CITIES }> = {
+  school: { sel: 'nwr["amenity"="school"]["name"]' },
+  kg: { sel: 'nwr["amenity"="kindergarten"]["name"]' },
+  college: { sel: 'nwr["amenity"="college"]["name"]' },
+  allx: { only: 'xorazm', sel: 'nwr[~"^(amenity|shop|tourism|leisure|office|craft|healthcare|historic)$"~"."]["name"]["amenity"!~"school|kindergarten|college|university|place_of_worship|library|bench|waste_basket|parking|parking_space|parking_entrance|toilets|shelter|bicycle_parking|fountain|drinking_water|post_box|recycling|waste_disposal|vending_machine|clock|bus_station"]' },
+  places: { only: 'xorazm', sel: 'nwr["place"~"city|town|village|hamlet|suburb|neighbourhood|quarter|locality"]["name"]' },
+  mfy: { only: 'xorazm', sel: 'rel["boundary"="administrative"]["admin_level"~"^(8|9|10|11)$"]["name"]' },
+  resid: { only: 'xorazm', sel: 'nwr["landuse"="residential"]["name"]' },
+  stops: { only: 'xorazm', sel: 'nwr["amenity"~"marketplace|bus_station"]["name"]' },
+}
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))
 
 async function run(q: string): Promise<any[]> {
@@ -36,9 +47,12 @@ async function run(q: string): Promise<any[]> {
 }
 
 const out = process.argv[2]!
-const all: Record<string, string> = { ...KINDS, ...EXTRA }
-for (const [kind, sel] of Object.entries(all)) {
+const only = process.argv[3]?.split(',')
+const all: Record<string, { sel: string; only?: string }> = { ...Object.fromEntries(Object.entries({ ...KINDS, ...EXTRA }).map(([k, v]) => [k, { sel: v }])), ...MORE }
+for (const [kind, { sel, only: cityOnly }] of Object.entries(all)) {
+  if (only && !only.includes(kind)) continue
   for (const [city, bbox] of Object.entries(CITIES)) {
+    if (cityOnly && cityOnly !== city) continue
     const file = join(out, `${kind}-${city}.json`)
     if (existsSync(file)) continue
     const els = await run(`[out:json][timeout:60];(${sel}(${bbox}););out center tags;`)

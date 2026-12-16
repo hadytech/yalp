@@ -1,0 +1,11 @@
+name: "Köp tarmoqli servis markaz (service point)"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66685
+  lng: 60.26974
+description: "Şovotdagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1281432874 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

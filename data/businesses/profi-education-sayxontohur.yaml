@@ -1,0 +1,11 @@
+name: "Profi Education"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32099
+  lng: 69.25186
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4871579441 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "\"Marjona Farm\""
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55979
+  lng: 60.60858
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4496677097 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

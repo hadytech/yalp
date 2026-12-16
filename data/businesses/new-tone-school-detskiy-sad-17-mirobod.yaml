@@ -1,0 +1,11 @@
+name: "New Tone School (detskiy sad №17)"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Fidoyilar köçasi 28A, Mirobod tumani, Toşkent"
+location:
+  lat: 41.26574
+  lng: 69.29595
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/98696285 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

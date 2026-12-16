@@ -1,0 +1,11 @@
+name: "149"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "34, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.31346
+  lng: 69.32557
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/101933724 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

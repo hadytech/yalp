@@ -1,0 +1,11 @@
+name: "Olmazor politexnika kasb-hunar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35600
+  lng: 69.19713
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/8343588 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

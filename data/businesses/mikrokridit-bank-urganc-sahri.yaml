@@ -1,0 +1,11 @@
+name: "Mikrokridit bank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "A.Kodiriy koçasi 2, Urganç şahri, Xorazm"
+location:
+  lat: 41.54931
+  lng: 60.63387
+description: "Urganç şahridagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/491713857 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

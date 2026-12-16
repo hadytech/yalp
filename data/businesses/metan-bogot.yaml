@@ -1,0 +1,11 @@
+name: "Metan"
+city: xorazm
+category: "avto/yoqilgi"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.33861
+  lng: 60.88944
+description: "Boğotdagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6326898785 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

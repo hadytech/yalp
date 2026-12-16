@@ -1,0 +1,12 @@
+name: "AVO"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55956
+  lng: 60.60650
+description: "Urganç şahridagi bank."
+website: "https://avo.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12450661651 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

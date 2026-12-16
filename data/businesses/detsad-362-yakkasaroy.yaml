@@ -1,0 +1,11 @@
+name: "Detsad №362"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Bobur köçasi 81, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27175
+  lng: 69.26244
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/152238088 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

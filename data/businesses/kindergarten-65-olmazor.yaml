@@ -1,0 +1,11 @@
+name: "kindergarten №65"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36925
+  lng: 69.19807
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1150864578 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

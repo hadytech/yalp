@@ -1,0 +1,13 @@
+name: "Ariya"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Xonqa köçasi 19/3, Urganç şahri, Xorazm"
+location:
+  lat: 41.54466
+  lng: 60.62889
+description: "Urganç şahridagi mehmonxona."
+phones: ["+998 93 757 77 70"]
+website: "http://www.ariya.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4219543496 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

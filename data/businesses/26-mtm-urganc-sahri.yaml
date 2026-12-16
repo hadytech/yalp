@@ -1,0 +1,11 @@
+name: "26 MTM"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Dustlik köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56176
+  lng: 60.61915
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827253963 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

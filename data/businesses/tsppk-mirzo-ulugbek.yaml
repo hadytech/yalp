@@ -1,0 +1,11 @@
+name: "TSPPK"
+city: toshkent
+category: "talim/kollej"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35055
+  lng: 69.33796
+description: "Mirzo Uluğbekdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5605208822 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

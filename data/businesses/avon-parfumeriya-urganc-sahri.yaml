@@ -1,0 +1,11 @@
+name: "AVON parfumeriya"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55206
+  lng: 60.62797
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11891546855 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

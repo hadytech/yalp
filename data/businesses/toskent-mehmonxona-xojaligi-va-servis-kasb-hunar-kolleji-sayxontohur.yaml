@@ -1,0 +1,11 @@
+name: "Toşkent mehmonxona xöjaligi va servis kasb-hunar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30505
+  lng: 69.21465
+description: "Şayxontohurdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/444998604 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

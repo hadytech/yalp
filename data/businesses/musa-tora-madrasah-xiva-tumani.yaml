@@ -1,0 +1,11 @@
+name: "Musa Tora Madrasah"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37934
+  lng: 60.36022
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2469470 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

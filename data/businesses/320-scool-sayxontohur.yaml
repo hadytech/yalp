@@ -1,0 +1,11 @@
+name: "320 school"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Jarariq köçasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33954
+  lng: 69.18112
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8656415418 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

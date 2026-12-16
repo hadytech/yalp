@@ -1,0 +1,12 @@
+name: "Xoz tovari-Sçetçiki"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Uzbekiston ovozi köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55600
+  lng: 60.63885
+description: "Urganç şahridagi dökon."
+phones: ["+998 97 792 99 00"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6244070585 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

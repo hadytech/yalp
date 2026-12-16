@@ -1,0 +1,11 @@
+name: "Boks markazi"
+city: xorazm
+category: "talim/kollej"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57163
+  lng: 60.63154
+description: "Urganç şahridagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10316291496 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Eliç maktab, 3-maktab, Gurlan"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Eşimjiron köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.84172
+  lng: 60.40515
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761797996 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

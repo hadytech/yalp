@@ -1,0 +1,11 @@
+name: "XORAZM-NEYRON"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Yoşllik köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53834
+  lng: 60.63426
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1130837349 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

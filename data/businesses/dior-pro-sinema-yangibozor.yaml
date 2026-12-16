@@ -1,0 +1,11 @@
+name: "Dior pro sinema"
+city: xorazm
+category: "xizmat/boshqa"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71028
+  lng: 60.52851
+description: "Yangibozordagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989879690 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

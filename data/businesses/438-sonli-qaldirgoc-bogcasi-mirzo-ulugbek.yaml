@@ -1,0 +1,11 @@
+name: "438-sonli \"Qaldirğoç\" boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34376
+  lng: 69.35091
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/16390797 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

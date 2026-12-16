@@ -1,0 +1,13 @@
+name: "Mobiuz"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56925
+  lng: 60.63006
+description: "Urganç şahridagi xizmat."
+phones: ["+998 97 130 09 09"]
+website: "https://www.mobi.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12850473101 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Coca cola optom"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53446
+  lng: 60.61691
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893702616 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

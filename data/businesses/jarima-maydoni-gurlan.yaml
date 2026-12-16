@@ -1,0 +1,11 @@
+name: "Jarima maydoni"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82670
+  lng: 60.37450
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1278188068 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

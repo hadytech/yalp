@@ -1,0 +1,11 @@
+name: "Sam moy"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58247
+  lng: 60.62110
+description: "Urganç tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11907130980 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

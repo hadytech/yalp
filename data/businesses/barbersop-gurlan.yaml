@@ -1,0 +1,11 @@
+name: "barberşop"
+city: xorazm
+category: "gozallik/sartaroshxona"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84114
+  lng: 60.39487
+description: "Gurlandagi sartaroşxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799164408 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

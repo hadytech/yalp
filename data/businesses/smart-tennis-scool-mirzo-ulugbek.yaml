@@ -1,0 +1,14 @@
+name: "SMArt TENNIS school"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33265
+  lng: 69.33001
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 90 983 31 11"]
+website: "http://www.facebook.com/smarttennisschool"
+logo: smart-tennis-scool-mirzo-ulugbek.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4725497189 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

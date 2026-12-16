@@ -1,0 +1,14 @@
+name: "InfinBank"
+city: xorazm
+category: "moliya/bank"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65830
+  lng: 60.28225
+description: "Şovotdagi bank."
+phones: ["+998 71 202 50 60"]
+website: "https://www.infinbank.com"
+logo: infinbank-sovot.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12012366360 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

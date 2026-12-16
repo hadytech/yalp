@@ -1,0 +1,11 @@
+name: "48-IDUM"
+city: xorazm
+category: "talim/maktab"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.68673
+  lng: 60.35249
+description: "Şovotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/777283141 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

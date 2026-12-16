@@ -1,0 +1,73 @@
+SHAY-209	Xanqobod (Xonqa tumani)	7 places with this name, far apart
+SHAY-230	Soxu	no place with this name
+SHAY-234	O. Jumaniyazov	no place with this name
+SHAY-242	Beşariq oyoq qismi	no place with this name
+SHAY-248	Guliston f/u	7 places with this name, far apart
+SHAY-257	Soyot	10 places with this name, far apart
+SHAY-266	Qulonqoraboğ	no place with this name
+SHAY-270	Öğizravot QFY	no place with this name
+SHAY-274	Obod	13 places with this name, far apart
+SHAY-275	Ittifoq	no place with this name
+SHAY-282	Muxomon	no place with this name
+SHAY-283	Ovşar	no place with this name
+SHAY-284	Tuproqqalʼa — Şexlar MFY	implausible: ends 91 km apart
+SHAY-291	I. Xolmetov	no place with this name
+SHAY-292	Zorliq	no place with this name
+SHAY-298	22-sonli maktab (Alokali ko'l MFY)	66 places with this name, far apart
+SHAY-321	Xistiyon (Xiva tumani)	no place with this name
+SHAY-325	Şomoxulum	no place with this name
+SHIY-1	Baqaylar MFY	12 places with this name, far apart
+SHIY-3	Temir yöl vokzali	no place with this name
+SHIY-11	Şolikor MFY	no place with this name
+SHIY-12	Urganç dehqon bozori — Al-Xorazmiy massivi	implausible: ends 37 km apart
+SHIY-16	Beruniy MFY	11 places with this name, far apart
+SHIY-17	Oq oltin mahallasi — Urganç tuman şifoxonasi	implausible: ends 68 km apart
+SHIY-21	Sapça MFY markazi	no place with this name
+SHIY-23	Çolish şaharçasi	5 places with this name, far apart
+SHIY-24	Arvik MFY	no place with this name
+SHYT-201	Çolish	5 places with this name, far apart
+SHYT-209	Qatogʼon qişloği	no place with this name
+SHYT-219	Begovot	no place with this name
+SHYT-232	Begovot 26-son maktab (Yangi Şovot yöli orqali)	66 places with this name, far apart
+SHYT-238	O. Jumaniyazov	no place with this name
+SHYT-239	Yusuf Xamadoniy ziyoratgohi	no place with this name
+SHYT-257	Soyot	10 places with this name, far apart
+SHYT-258	Gurlan avtostansiyasi — Amudaryo	implausible: ends 105 km apart
+SHYT-260	Uzun köl mahallasi	no place with this name
+SHYT-261	O. Xidirov mahallasi	no place with this name
+SHYT-269	Yangi Baqaylar MFY (Urganç tumani)	no place with this name
+SHYT-275	Eski Qiyot	5 places with this name, far apart
+SHYT-279	Agrobiznes kolleji	no place with this name
+SHYT-281	Çanaşiq MFY	no place with this name
+SHYT-286	Böston MFY	10 places with this name, far apart
+SHYT-287	Jayxun F/U	6 places with this name, far apart
+SHYT-297	Uzumzor mahallasi	no place with this name
+SHYT-301	Arçazor MFY	no place with this name
+SHYT-307	Dashyoq mahallasi	empty name
+SHYT-314	Şomoxulum	no place with this name
+SHYT-316	Döstlik mahallasi	18 places with this name, far apart
+SHYT-318	K. Otaniyazov	no place with this name
+SHYT-320	I. Xolmetov MFY	no place with this name
+SHYT-321	Xistiyon	no place with this name
+SHYT-324	Paxtakor f/u (Urganç tumani)	6 places with this name, far apart
+SHYT-325	Yangitumuş MFY 13-son maktab	62 places with this name, far apart
+SHYT-327	Navoiy	6 places with this name, far apart
+SHYT-337	Uygʼur qişloği	8 places with this name, far apart
+SHYT-339	J. Manguberdi MFY	no place with this name
+SHYT-340	Oq Oltin MFY 5-son maktab	65 places with this name, far apart
+SHYT-341	Yuqori Dörmon	no place with this name
+SHYT-347	Yangiobod	8 places with this name, far apart
+SHYT-356	Mutböri MFY	no place with this name
+SHYT-359	Parişa MFY	no place with this name
+SHYT-371	Uygʼur mahallasi	8 places with this name, far apart
+SHYT-372	Nezaxos mahallasi	no place with this name
+SHYT-378	Ayazdönak mahallasi	no place with this name
+SHYT-401	Istiqlol MFY	4 places with this name, far apart
+VH-507	Bojxona (Şovot tumani)	no place with this name
+VHYT-503	Sayopir 10-maktab	63 places with this name, far apart
+1-E	Temir yöl vokzali	no place with this name
+1-E	Gandimiyon MFY	no place with this name
+1-E	Sangar MFY	no place with this name
+1-E	Lolazor MFY	no place with this name
+1-E	Mittivoy	no place with this name
+1-E	Qadr töyxonasi	no place with this name

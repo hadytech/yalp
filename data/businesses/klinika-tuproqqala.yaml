@@ -1,0 +1,11 @@
+name: "Klinika"
+city: xorazm
+category: "sogliq/klinika"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.19989
+  lng: 61.30172
+description: "Tuproqqalʼadagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1273190970 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

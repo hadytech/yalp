@@ -1,0 +1,11 @@
+name: "Karaman College"
+city: xorazm
+category: "talim/kollej"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.50428
+  lng: 60.53480
+description: "Urganç tumanidagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/508081686 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

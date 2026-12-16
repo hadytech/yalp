@@ -1,0 +1,11 @@
+name: "18 MTM"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Al-Beruniy köçasi 21A, Urganç şahri, Xorazm"
+location:
+  lat: 41.55388
+  lng: 60.63804
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1127820827 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

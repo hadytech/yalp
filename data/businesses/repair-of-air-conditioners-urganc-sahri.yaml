@@ -1,0 +1,13 @@
+name: "Repair of Air Conditioners"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "J.Manguberdi koçasi 1 yulak 71, Urganç şahri, Xorazm"
+location:
+  lat: 41.54928
+  lng: 60.64682
+description: "Urganç şahridagi avtoservis."
+phones: ["+998 94 315 10 32"]
+website: "http://www.avto-clima.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4514710093 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

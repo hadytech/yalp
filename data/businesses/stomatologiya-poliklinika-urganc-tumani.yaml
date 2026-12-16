@@ -1,0 +1,11 @@
+name: "Stomatologiya(poliklinika)"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56339
+  lng: 60.58665
+description: "Urganç tumanidagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4398420290 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

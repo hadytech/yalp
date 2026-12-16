@@ -1,0 +1,11 @@
+name: "Sergeli tuman 1-son texnikumi"
+city: toshkent
+category: "talim/kollej"
+district: sergeli
+address: "Yangi Qöyliq köçasi 50, Sergeli tumani, Toşkent"
+location:
+  lat: 41.25184
+  lng: 69.29810
+description: "Sergelidagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/437556991 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

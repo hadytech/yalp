@@ -1,0 +1,11 @@
+name: "Jalyuzi"
+city: xorazm
+category: "savdo/dokon"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84205
+  lng: 60.40386
+description: "Gurlandagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1285548951 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

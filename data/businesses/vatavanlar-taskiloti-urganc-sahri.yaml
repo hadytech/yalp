@@ -1,0 +1,11 @@
+name: "\"Vatavanlar\" taşkiloti"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "71, Urganç şahri, Xorazm"
+location:
+  lat: 41.56798
+  lng: 60.60352
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1127420694 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

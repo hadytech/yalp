@@ -1,0 +1,11 @@
+name: "maktab"
+city: xorazm
+category: "talim/maktab"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.53864
+  lng: 60.34087
+description: "Qöşköpirdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762672774 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Gamburger"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84436
+  lng: 60.39096
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270315058 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

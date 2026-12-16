@@ -1,0 +1,11 @@
+name: "Glavpoçtamp"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Islom Karimov köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55210
+  lng: 60.63231
+description: "Urganç şahridagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3295964112 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Armada mators"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52794
+  lng: 60.68498
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893549785 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

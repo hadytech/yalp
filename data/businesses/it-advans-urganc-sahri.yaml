@@ -1,0 +1,11 @@
+name: "IT Advans"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57009
+  lng: 60.60735
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11880997017 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

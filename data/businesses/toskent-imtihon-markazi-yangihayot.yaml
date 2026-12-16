@@ -1,0 +1,11 @@
+name: "Toşkent imtihon markazi"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.20668
+  lng: 69.24362
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/996855006 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

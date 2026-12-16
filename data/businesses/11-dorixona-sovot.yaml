@@ -1,0 +1,11 @@
+name: "11-Dorixona"
+city: xorazm
+category: "sogliq/dorixona"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.78566
+  lng: 60.10409
+description: "Şovotdagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739809 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

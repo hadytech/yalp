@@ -1,0 +1,11 @@
+name: "Stroitelno-Kommunalniy Professionalniy Kolledj"
+city: toshkent
+category: "talim/kollej"
+district: uchtepa
+address: "Kukça Darvoza köçasi 485, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31226
+  lng: 69.18244
+description: "Uçtepadagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/122527705 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

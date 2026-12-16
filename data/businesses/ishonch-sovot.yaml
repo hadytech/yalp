@@ -1,0 +1,11 @@
+name: "ISHONCH"
+city: xorazm
+category: "savdo/supermarket"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65878
+  lng: 60.28034
+description: "Şovotdagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025784266 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

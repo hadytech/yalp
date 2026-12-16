@@ -1,0 +1,11 @@
+name: "MEGA MED KLINIKASI"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52931
+  lng: 60.61989
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893615895 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

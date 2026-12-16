@@ -1,0 +1,11 @@
+name: "ZAMIN"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47563
+  lng: 60.77149
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13098423509 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

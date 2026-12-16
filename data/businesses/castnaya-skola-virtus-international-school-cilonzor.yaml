@@ -1,0 +1,14 @@
+name: "Chastnaya shkola: Virtus international school"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Arnasoy köçasi 1а/2, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27270
+  lng: 69.22243
+description: "Çilonzordagi maktab."
+phones: ["+998 55 588 65 55"]
+website: "http://virtusschool.uz"
+logo: castnaya-skola-virtus-international-school-cilonzor.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14338265802 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

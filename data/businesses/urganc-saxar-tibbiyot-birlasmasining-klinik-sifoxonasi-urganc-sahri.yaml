@@ -1,0 +1,11 @@
+name: "\"Urganç şaxar tibbiyot birlaşmasining klinik şifoxonasi \""
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Navoiy köçasi 67, Urganç şahri, Xorazm"
+location:
+  lat: 41.54592
+  lng: 60.60562
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125770139 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

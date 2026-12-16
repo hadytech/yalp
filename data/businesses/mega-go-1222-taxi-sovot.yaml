@@ -1,0 +1,11 @@
+name: "MEGA GO 1222 TAXI"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65646
+  lng: 60.28477
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1338588744 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

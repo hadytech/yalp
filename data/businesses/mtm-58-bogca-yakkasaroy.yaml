@@ -1,0 +1,11 @@
+name: "MTM-58 boğça"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Safdoş köçasi 4, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27577
+  lng: 69.23953
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/175831976 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

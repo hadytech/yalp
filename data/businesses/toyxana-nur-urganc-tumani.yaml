@@ -1,0 +1,11 @@
+name: "Toyxana Nur"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.51705
+  lng: 60.52760
+description: "Urganç tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4970242323 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

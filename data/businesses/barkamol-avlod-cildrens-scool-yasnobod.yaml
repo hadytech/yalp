@@ -1,0 +1,11 @@
+name: "Barkamol Avlod Childrenʼs School"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29397
+  lng: 69.33719
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13515690726 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

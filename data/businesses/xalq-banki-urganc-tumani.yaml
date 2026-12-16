@@ -1,0 +1,14 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55750
+  lng: 60.57968
+description: "Urganç tumanidagi bank."
+phones: ["+998 71 210 20 02"]
+website: "https://xb.uz"
+logo: xalq-banki-urganc-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5207631452 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Turon Bank, Urganç filiali"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Xonka köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53154
+  lng: 60.67156
+description: "Urganç şahridagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/686642829 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

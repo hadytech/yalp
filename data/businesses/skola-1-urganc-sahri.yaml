@@ -1,0 +1,11 @@
+name: "Şkola №1"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "улица Пахлавон Махмуд 34, Urganç şahri, Xorazm"
+location:
+  lat: 41.55762
+  lng: 60.62342
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4470464189 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

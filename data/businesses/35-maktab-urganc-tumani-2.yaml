@@ -1,0 +1,11 @@
+name: "35-MAKTAB"
+city: xorazm
+category: "talim/maktab"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.62379
+  lng: 60.47603
+description: "Urganç tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1328765529 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

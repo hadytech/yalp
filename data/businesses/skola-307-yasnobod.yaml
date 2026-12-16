@@ -1,0 +1,11 @@
+name: "Şkola №307"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Sultonali Maşhadiy köçasi 123, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.31056
+  lng: 69.32376
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/103256244 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Komiljon Baliqxona"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.73672
+  lng: 60.32266
+description: "Şovotdagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739816 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

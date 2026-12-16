@@ -1,0 +1,11 @@
+name: "DILSHOD KAFE"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48075
+  lng: 60.76482
+description: "Xonqadagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13088910650 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

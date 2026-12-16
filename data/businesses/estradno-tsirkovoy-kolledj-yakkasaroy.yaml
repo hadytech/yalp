@@ -1,0 +1,11 @@
+name: "Estradno-tsirkovoy kolledj"
+city: toshkent
+category: "talim/kollej"
+district: yakkasaroy
+address: "Şota Rustaveli köçasi 68, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27886
+  lng: 69.24551
+description: "Yakkasaroydagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/138205208 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

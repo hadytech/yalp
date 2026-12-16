@@ -1,0 +1,11 @@
+name: "OKEAN"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54335
+  lng: 60.60853
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5807071254 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

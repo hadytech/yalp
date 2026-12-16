@@ -1,0 +1,11 @@
+name: "ANDALIB GOLIB GAI"
+city: xorazm
+category: "xizmat/idora"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48026
+  lng: 60.77880
+description: "Xonqadagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123028020 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

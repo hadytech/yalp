@@ -1,0 +1,11 @@
+name: "MAGNIT TOYXONA"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48536
+  lng: 60.75848
+description: "Xonqadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123030207 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

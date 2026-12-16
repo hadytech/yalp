@@ -1,0 +1,11 @@
+name: "TEXNO UY"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56200
+  lng: 60.61178
+description: "Urganç şahridagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875970711 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

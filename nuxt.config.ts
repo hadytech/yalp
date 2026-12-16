@@ -192,10 +192,12 @@ export default defineNuxtConfig({
         ...cityRoutes,
         // Every city's districts overview: the default city's is /tumanlar.
         '/tumanlar',
+        '/royxat',
         '/metro',
         '/yol',
         '/yonalishlar',
         ...cityRoutes.map((r) => `${r}/tumanlar`),
+        ...cityRoutes.map((r) => `${r}/royxat`),
         ...landingRoutes,
         ...districtRoutes,
         ...categoryRoutes,
@@ -250,16 +252,16 @@ export default defineNuxtConfig({
            * produce an error message, it produces a blank map, which is
            * the kind of regression a CSP is famous for.
            */
-          "img-src 'self' data: blob:",
+          "img-src 'self' data: blob: https://server.arcgisonline.com https://tile.openstreetmap.org",
           "script-src 'self' 'unsafe-inline'",
           // MapLibre runs its tile decoding in a worker it creates from a
           // blob. Same story: omit this and the map silently dies.
           "worker-src 'self' blob:",
           "style-src 'self' 'unsafe-inline'",
           "font-src 'self'",
-          // No third party is contacted, so nothing needs to be allowed
-          // beyond this origin. See /maxfiylik.
-          "connect-src 'self'",
+          // Only a visitor who opens a map contacts anyone else: the two
+          // tile servers below (Esri imagery, OpenStreetMap). See /maxfiylik.
+          "connect-src 'self' https://server.arcgisonline.com https://tile.openstreetmap.org",
         ].join('; '),
         // No MIME sniffing: a stored file must be treated as the type it
         // was served with, never as one a browser guessed.
@@ -269,7 +271,7 @@ export default defineNuxtConfig({
         'referrer-policy': 'strict-origin-when-cross-origin',
         // Nothing here needs any of these, and a page that cannot ask
         // cannot be tricked into asking.
-        'permissions-policy': 'geolocation=(), camera=(), microphone=(), payment=()',
+        'permissions-policy': 'geolocation=(self), camera=(), microphone=(), payment=()',
       },
     },
     /**

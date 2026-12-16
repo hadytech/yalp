@@ -1,0 +1,11 @@
+name: "Şkola №84"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Beşyoğoç dahasi 2a, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30831
+  lng: 69.23610
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/89040456 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

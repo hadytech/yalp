@@ -1,0 +1,13 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Tinçlik köçasi 2, Urganç şahri, Xorazm"
+location:
+  lat: 41.55773
+  lng: 60.62154
+description: "Urganç şahridagi bank."
+website: "https://xb.uz"
+logo: xalq-banki-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450165304 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

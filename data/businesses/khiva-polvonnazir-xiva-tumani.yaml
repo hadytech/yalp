@@ -1,0 +1,11 @@
+name: "Khiva Polvonnazir"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Pahlavon Mahmud 15, Xiva tumani, Xorazm"
+location:
+  lat: 41.37696
+  lng: 60.35879
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9673968828 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

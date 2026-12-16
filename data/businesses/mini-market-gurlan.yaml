@@ -1,0 +1,11 @@
+name: "Mini market"
+city: xorazm
+category: "savdo/supermarket"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.91947
+  lng: 60.19722
+description: "Gurlandagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11869747380 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

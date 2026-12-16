@@ -1,0 +1,11 @@
+name: "416"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.26726
+  lng: 69.32224
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/164851485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "314 maktab"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.34598
+  lng: 69.17562
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/568768017 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

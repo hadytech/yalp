@@ -1,0 +1,13 @@
+name: "Xorazm Viloyat hokimligi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "улица Ал-Хорезмий 23, Urganç şahri, Xorazm"
+location:
+  lat: 41.54934
+  lng: 60.63011
+description: "Urganç şahridagi idora."
+phones: ["+998 96 222 00 98"]
+website: "https://www.xorazm.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/276495379 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

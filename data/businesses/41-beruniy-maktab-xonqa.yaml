@@ -1,0 +1,11 @@
+name: "41 BERUNIY MAKTAB"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47601
+  lng: 60.76523
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13105255161 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

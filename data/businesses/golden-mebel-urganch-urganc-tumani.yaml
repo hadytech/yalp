@@ -1,0 +1,11 @@
+name: "Golden mebel URGANCH"
+city: xorazm
+category: "savdo/dokon"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55202
+  lng: 60.59754
+description: "Urganç tumanidagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11890743094 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

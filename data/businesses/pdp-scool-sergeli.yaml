@@ -1,0 +1,11 @@
+name: "PDP School"
+city: toshkent
+category: "talim/maktab"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.23479
+  lng: 69.21566
+description: "Sergelidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13800146152 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

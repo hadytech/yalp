@@ -1,0 +1,12 @@
+name: "Agro bank Pitnak filiali"
+city: xorazm
+category: "moliya/bank"
+district: tuproqqala
+address: "S. Davidov köçasi 2, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22292
+  lng: 61.30813
+description: "Tuproqqalʼadagi bank."
+phones: ["+998 62 305 40 05"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8208482328 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

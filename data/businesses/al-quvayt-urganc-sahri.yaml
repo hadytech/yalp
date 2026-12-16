@@ -1,0 +1,11 @@
+name: "Al Quvayt"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Xamid Olimjon köçasi 76, Urganç şahri, Xorazm"
+location:
+  lat: 41.55163
+  lng: 60.60607
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1119577593 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Guşt 43.000Sum"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56871
+  lng: 60.63741
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6598736989 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

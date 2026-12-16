@@ -1,0 +1,11 @@
+name: "Ruslan Cafe Hookah Bar"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: xiva
+address: "Amir Temur Street, Xiva tumani, Xorazm"
+location:
+  lat: 41.38496
+  lng: 60.36340
+description: "Xiva tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6916595585 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

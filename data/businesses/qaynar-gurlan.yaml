@@ -1,0 +1,11 @@
+name: "Qaynar"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84268
+  lng: 60.40600
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1285548955 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

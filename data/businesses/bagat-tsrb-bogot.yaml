@@ -1,0 +1,11 @@
+name: "Bagat TsRB"
+city: xorazm
+category: "sogliq/klinika"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.35580
+  lng: 60.80585
+description: "Boğotdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/518483590 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

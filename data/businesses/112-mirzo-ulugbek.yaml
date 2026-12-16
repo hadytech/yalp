@@ -1,0 +1,11 @@
+name: "112"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32052
+  lng: 69.34713
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/232650339 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

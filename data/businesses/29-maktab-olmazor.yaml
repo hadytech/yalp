@@ -1,0 +1,11 @@
+name: "29-maktab"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35811
+  lng: 69.18423
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/8339405 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

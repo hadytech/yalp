@@ -1,0 +1,12 @@
+name: "Öyilma MFY"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan, Gurlan tumani, Xorazm"
+location:
+  lat: 41.85463
+  lng: 60.17858
+description: "Gurlandagi idora."
+phones: ["+998 88 912 74 00"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14045835701 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "DIMA DOKON"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48650
+  lng: 60.78207
+description: "Xonqadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123043611 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

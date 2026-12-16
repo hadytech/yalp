@@ -1,0 +1,11 @@
+name: "Şer somsa № 1"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53897
+  lng: 60.64272
+description: "Urganç şahridagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11891363196 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

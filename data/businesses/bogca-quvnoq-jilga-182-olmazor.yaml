@@ -1,0 +1,11 @@
+name: "Boğça \"Quvnoq Jilğa\" №182"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "9а, Olmazor tumani, Toşkent"
+location:
+  lat: 41.36870
+  lng: 69.22105
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/734430750 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

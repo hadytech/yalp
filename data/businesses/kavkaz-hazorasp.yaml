@@ -1,0 +1,11 @@
+name: "Kavkaz"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31298
+  lng: 61.08912
+description: "Hazoraspdagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11950027221 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

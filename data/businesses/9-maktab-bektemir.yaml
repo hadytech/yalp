@@ -1,0 +1,11 @@
+name: "9-maktab"
+city: toshkent
+category: "talim/maktab"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.21620
+  lng: 69.32388
+description: "Bektemirdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1090739246 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

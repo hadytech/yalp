@@ -1,0 +1,11 @@
+name: "Tungi klub"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70836
+  lng: 60.52260
+description: "Yangibozordagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989927518 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

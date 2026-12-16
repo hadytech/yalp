@@ -1,0 +1,11 @@
+name: "Şkola №207"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Buyuk Ipak Yöli köçasi 338, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34634
+  lng: 69.36606
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/151681144 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Şkola №189"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Çilonzor 12 mavzesi 66, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28068
+  lng: 69.18765
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1221934340 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Cardrtailing avtoservis"
+city: xorazm
+category: "avto/avtoservis"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.69898
+  lng: 60.28123
+description: "Şovotdagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236523 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

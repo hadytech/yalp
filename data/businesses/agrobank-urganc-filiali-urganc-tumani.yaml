@@ -1,0 +1,11 @@
+name: "Agrobank Urganç filiali"
+city: xorazm
+category: "moliya/bank"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56025
+  lng: 60.58535
+description: "Urganç tumanidagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4732131021 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

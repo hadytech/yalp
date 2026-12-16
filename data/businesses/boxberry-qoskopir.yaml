@@ -1,0 +1,12 @@
+name: "Boxberry"
+city: xorazm
+category: "savdo/dokon"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.53088
+  lng: 60.35082
+description: "Qöşköpirdagi dökon."
+phones: ["+998 93 381 14 18"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12253130678 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

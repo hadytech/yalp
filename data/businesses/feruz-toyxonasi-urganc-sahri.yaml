@@ -1,0 +1,12 @@
+name: "FERUZ TÖYXONASI"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "1/6, Urganç şahri, Xorazm"
+location:
+  lat: 41.54427
+  lng: 60.60228
+description: "Urganç şahridagi restoran."
+phones: ["+998 97 790 50 00"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10703771705 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

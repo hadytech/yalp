@@ -1,0 +1,11 @@
+name: "Bunyodbek XozMag"
+city: xorazm
+category: "savdo/dokon"
+district: urganch
+address: "улица Гурлан, Urganç tumani, Xorazm"
+location:
+  lat: 41.57167
+  lng: 60.61218
+description: "Urganç tumanidagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5056250124 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "SNB / DXX"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Mustaqillik köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.83399
+  lng: 60.38290
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198432647 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

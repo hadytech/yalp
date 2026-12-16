@@ -1,0 +1,11 @@
+name: "kids dream"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Katta Mirobod 1-ötiş köçasi, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28935
+  lng: 69.26665
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9027401617 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

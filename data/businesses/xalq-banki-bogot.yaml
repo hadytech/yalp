@@ -1,0 +1,14 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.35577
+  lng: 60.81287
+description: "Boğotdagi bank."
+phones: ["+998 71 210 20 02"]
+website: "https://xb.uz"
+logo: xalq-banki-bogot.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7353858853 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

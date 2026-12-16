@@ -1,0 +1,12 @@
+name: "Palov Oş Markaz"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Маърифатчилар улица, Urganç tumani, Xorazm"
+location:
+  lat: 41.55263
+  lng: 60.60493
+description: "Urganç tumanidagi kafe."
+website: "https://youtu.be/X4I7ibDy7Lo"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4674768792 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

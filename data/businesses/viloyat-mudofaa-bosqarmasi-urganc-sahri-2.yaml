@@ -1,0 +1,11 @@
+name: "Viloyat mudofaa boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53489
+  lng: 60.65967
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11906953713 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

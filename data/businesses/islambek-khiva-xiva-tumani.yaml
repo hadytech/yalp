@@ -1,0 +1,12 @@
+name: "Islambek Khiva"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Zargarlik 135 (former Toşpulatov) 135, Xiva tumani, Xorazm"
+location:
+  lat: 41.37907
+  lng: 60.36159
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 999 33 22"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5439110521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

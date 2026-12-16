@@ -1,0 +1,12 @@
+name: "Bahor"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54511
+  lng: 60.62496
+description: "Urganç şahridagi mehmonxona."
+website: "https://www.hotelbahor.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/628048123 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

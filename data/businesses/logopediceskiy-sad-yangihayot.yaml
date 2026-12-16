@@ -1,0 +1,11 @@
+name: "logopediçeskiy sad"
+city: toshkent
+category: "talim/bogcha"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.20378
+  lng: 69.22687
+description: "Yangihayotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/445686131 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

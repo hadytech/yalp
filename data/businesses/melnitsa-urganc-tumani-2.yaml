@@ -1,0 +1,11 @@
+name: "Melnitsa"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58319
+  lng: 60.56709
+description: "Urganç tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6494327685 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

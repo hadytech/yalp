@@ -1,0 +1,11 @@
+name: "37-Boğça"
+city: xorazm
+category: "talim/bogcha"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.81820
+  lng: 60.34483
+description: "Gurlandagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11868739479 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

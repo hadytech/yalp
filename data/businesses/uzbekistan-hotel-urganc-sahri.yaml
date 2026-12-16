@@ -1,0 +1,11 @@
+name: "Uzbekistan Hotel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56675
+  lng: 60.63133
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6241523085 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

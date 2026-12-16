@@ -1,0 +1,11 @@
+name: "Şovot don mahsulotlari AJ"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.70393
+  lng: 60.27817
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739786 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "ERA Petrol"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53193
+  lng: 60.60567
+description: "Urganç şahridagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896388341 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

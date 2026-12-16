@@ -1,0 +1,11 @@
+name: "SUPERKASSA XIZMATI"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65867
+  lng: 60.28060
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025784267 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

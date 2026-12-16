@@ -1,0 +1,11 @@
+name: "Dilorom aptekasi"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Navbahor köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.58622
+  lng: 60.59029
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015826926 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

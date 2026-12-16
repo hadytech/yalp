@@ -1,0 +1,11 @@
+name: "48-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27396
+  lng: 69.26341
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/149700609 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

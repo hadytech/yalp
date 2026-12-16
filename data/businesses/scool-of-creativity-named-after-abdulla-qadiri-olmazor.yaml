@@ -1,0 +1,11 @@
+name: "School of creativity named after Abdulla Qadiri"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Zarqaynar köçasi 6/2, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33000
+  lng: 69.24229
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1054674522 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

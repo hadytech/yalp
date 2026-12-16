@@ -1,0 +1,11 @@
+name: "Baxt quşi töyxonxa"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Islom Karimov köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55311
+  lng: 60.66768
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4401234194 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

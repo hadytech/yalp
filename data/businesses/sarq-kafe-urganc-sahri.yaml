@@ -1,0 +1,11 @@
+name: "Şarq kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Xonqa köçasi 39, Urganç şahri, Xorazm"
+location:
+  lat: 41.54147
+  lng: 60.63599
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1124920669 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

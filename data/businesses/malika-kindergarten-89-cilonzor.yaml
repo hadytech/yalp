@@ -1,0 +1,11 @@
+name: "\"Malika\" kindergarten №89"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Bunyodkor şoh köçasi, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29740
+  lng: 69.22801
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10755401824 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

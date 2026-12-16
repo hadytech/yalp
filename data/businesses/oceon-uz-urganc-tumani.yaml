@@ -1,0 +1,11 @@
+name: "OCEON.UZ"
+city: xorazm
+category: "savdo/dokon"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55097
+  lng: 60.60566
+description: "Urganç tumanidagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11878324209 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

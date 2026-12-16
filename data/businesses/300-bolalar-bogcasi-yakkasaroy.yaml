@@ -1,0 +1,11 @@
+name: "№300 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28065
+  lng: 69.25932
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/153657360 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

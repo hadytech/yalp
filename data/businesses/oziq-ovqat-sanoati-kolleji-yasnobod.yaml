@@ -1,0 +1,11 @@
+name: "Oziq-ovqat sanoati kolleji"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30282
+  lng: 69.30820
+description: "Yaşnoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/428379561 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

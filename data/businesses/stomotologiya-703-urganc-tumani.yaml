@@ -1,0 +1,11 @@
+name: "Stomotologiya 703"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55012
+  lng: 60.60610
+description: "Urganç tumanidagi stomatologiya."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11878436357 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

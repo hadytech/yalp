@@ -1,0 +1,11 @@
+name: "Sputntik maxalla fukora yigini"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Navruz köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.58761
+  lng: 60.58464
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015826623 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

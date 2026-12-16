@@ -1,0 +1,11 @@
+name: "ZAFARBEK dorixonasi"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56331
+  lng: 60.58952
+description: "Urganç tumanidagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11831341523 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

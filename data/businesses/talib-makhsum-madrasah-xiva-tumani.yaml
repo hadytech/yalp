@@ -1,0 +1,11 @@
+name: "Talib Makhsum Madrasah"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37683
+  lng: 60.36064
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/185051423 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

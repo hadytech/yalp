@@ -1,0 +1,11 @@
+name: "Navröz MFY"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.91995
+  lng: 60.19685
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11869747381 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

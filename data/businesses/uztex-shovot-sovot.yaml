@@ -1,0 +1,11 @@
+name: "UZTEX SHOVOT"
+city: xorazm
+category: "savdo/kiyim"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.67097
+  lng: 60.27190
+description: "Şovotdagi kiyim dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236550 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xiva Şahar \"Inson\" Ijtimoiy Xizmatlar Markazi"
+city: xorazm
+category: "xizmat/idora"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38665
+  lng: 60.36061
+description: "Xiva tumanidagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/712334947 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

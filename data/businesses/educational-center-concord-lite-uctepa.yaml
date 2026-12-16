@@ -1,0 +1,11 @@
+name: "Educational center Concord lite"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29540
+  lng: 69.17737
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4958547522 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

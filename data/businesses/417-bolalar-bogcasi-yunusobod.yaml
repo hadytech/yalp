@@ -1,0 +1,11 @@
+name: "№417 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32479
+  lng: 69.28045
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/435143657 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

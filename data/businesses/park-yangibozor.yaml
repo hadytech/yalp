@@ -1,0 +1,11 @@
+name: "PARK"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70826
+  lng: 60.52889
+description: "Yangibozordagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/884628632 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

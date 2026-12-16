@@ -1,0 +1,11 @@
+name: "PRIZIDENT MAKTABI"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48582
+  lng: 60.75691
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762046992 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

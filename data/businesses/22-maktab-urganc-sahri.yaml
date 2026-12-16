@@ -1,0 +1,11 @@
+name: "22 maktab"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Navruz köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.58857
+  lng: 60.58221
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/438416638 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

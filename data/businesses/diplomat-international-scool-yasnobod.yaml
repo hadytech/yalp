@@ -1,0 +1,14 @@
+name: "Diplomat International School"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Mahtumquli köçasi 1/4, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30306
+  lng: 69.31817
+description: "Yaşnoboddagi kollej."
+phones: ["+998 97 160 88 88"]
+website: "https://diplomat.school/"
+logo: diplomat-international-scool-yasnobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/375044821 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

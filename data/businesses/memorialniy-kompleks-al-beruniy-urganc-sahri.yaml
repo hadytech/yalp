@@ -1,0 +1,11 @@
+name: "Memorialniy kompleks Al Beruniy"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.58064
+  lng: 60.62884
+description: "Urganç şahridagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/456282711 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

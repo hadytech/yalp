@@ -1,0 +1,11 @@
+name: "4 maktab-internat"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "14, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.25923
+  lng: 69.20082
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/171504792 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

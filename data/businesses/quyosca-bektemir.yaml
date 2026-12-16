@@ -1,0 +1,11 @@
+name: "Quyoşça"
+city: toshkent
+category: "talim/bogcha"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.23502
+  lng: 69.35173
+description: "Bektemirdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/703382094 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

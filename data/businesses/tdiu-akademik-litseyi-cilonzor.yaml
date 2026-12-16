@@ -1,0 +1,13 @@
+name: "TDIU Akademik litseyi"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30720
+  lng: 69.24763
+description: "Çilonzordagi maktab."
+website: "https://www.tdiual.uz/"
+logo: tdiu-akademik-litseyi-cilonzor.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1154762660 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

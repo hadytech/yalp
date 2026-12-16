@@ -1,0 +1,11 @@
+name: "№290 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27228
+  lng: 69.30488
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/740716525 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

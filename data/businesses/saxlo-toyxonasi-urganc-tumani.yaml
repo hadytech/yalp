@@ -1,0 +1,11 @@
+name: "Şaxlo töyxonasi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.59272
+  lng: 60.61685
+description: "Urganç tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11881021237 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

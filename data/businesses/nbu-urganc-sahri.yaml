@@ -1,0 +1,14 @@
+name: "NBU"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55458
+  lng: 60.63106
+description: "Urganç şahridagi bank."
+phones: ["+998 78 147 15 62"]
+website: "https://nbu.uz"
+logo: nbu-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2007195333 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

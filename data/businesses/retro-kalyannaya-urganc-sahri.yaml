@@ -1,0 +1,11 @@
+name: "Retro Kalyannaya"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Uzbekiston ovozi köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55609
+  lng: 60.63876
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6598736786 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Toşkent davlat şarqşunoslik instituti akademik litseyi"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37134
+  lng: 69.27039
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/461921665 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

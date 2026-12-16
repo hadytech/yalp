@@ -1,0 +1,11 @@
+name: "Kolledj turizma i gostiniçnogo xozyaystva"
+city: toshkent
+category: "talim/kollej"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35929
+  lng: 69.28182
+description: "Yunusoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/190298840 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

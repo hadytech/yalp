@@ -1,0 +1,11 @@
+name: "Istiqlol MFY"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.72343
+  lng: 60.43159
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043429437 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

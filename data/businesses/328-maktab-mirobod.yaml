@@ -1,0 +1,11 @@
+name: "328-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29346
+  lng: 69.27365
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2415038 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

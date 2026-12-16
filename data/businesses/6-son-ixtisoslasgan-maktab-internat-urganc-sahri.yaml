@@ -1,0 +1,11 @@
+name: "6-son ixtisoslaşgan maktab internat"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi 27/5, Urganç şahri, Xorazm"
+location:
+  lat: 41.55515
+  lng: 60.63803
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1127820828 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

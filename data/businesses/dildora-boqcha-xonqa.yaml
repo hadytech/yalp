@@ -1,0 +1,11 @@
+name: "DILDORA BOQCHA"
+city: xorazm
+category: "talim/bogcha"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46468
+  lng: 60.80558
+description: "Xonqadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762066147 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Gulobod MFY"
+city: xorazm
+category: "xizmat/idora"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.62347
+  lng: 60.47195
+description: "Urganç tumanidagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035134646 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Şaherezada"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Islom Xöja köçasi 35, Xiva tumani, Xorazm"
+location:
+  lat: 41.37544
+  lng: 60.36021
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13343526285 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

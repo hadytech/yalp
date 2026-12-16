@@ -1,0 +1,14 @@
+name: "GBO 4 - Servis Diognostika CNG LPG"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53338
+  lng: 60.66070
+description: "Urganç şahridagi avtoservis."
+phones: ["+998 90 649 89 69"]
+website: "https://youtu.be/YUQBgaEUq9U"
+logo: gbo-4-servis-diognostika-cng-lpg-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6068964591 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

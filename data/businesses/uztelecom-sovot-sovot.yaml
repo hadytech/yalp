@@ -1,0 +1,11 @@
+name: "Uztelecom Şovot"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65499
+  lng: 60.29127
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/583699639 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

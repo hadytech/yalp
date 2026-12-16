@@ -1,0 +1,11 @@
+name: "Spartak"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36510
+  lng: 60.60357
+description: "Yangiariqdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11947716935 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Mausoleum of Uç Avliyo"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37847
+  lng: 60.36098
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/185257932 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

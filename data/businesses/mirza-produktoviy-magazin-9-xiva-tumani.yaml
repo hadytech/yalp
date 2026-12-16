@@ -1,0 +1,11 @@
+name: "\"Mirza\" produktoviy magazin (9)"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.41375
+  lng: 60.40699
+description: "Xiva tumanidagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5406836623 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

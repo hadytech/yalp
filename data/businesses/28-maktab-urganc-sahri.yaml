@@ -1,0 +1,11 @@
+name: "28 maktab"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Xonqa köçasi 46, Urganç şahri, Xorazm"
+location:
+  lat: 41.54053
+  lng: 60.63428
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/327672211 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

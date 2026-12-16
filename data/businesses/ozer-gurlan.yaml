@@ -1,0 +1,11 @@
+name: "Özer"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84253
+  lng: 60.36963
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11868469863 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

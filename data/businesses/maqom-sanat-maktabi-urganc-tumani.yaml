@@ -1,0 +1,11 @@
+name: "Maqom sanʼat maktabi"
+city: xorazm
+category: "talim/kollej"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.54911
+  lng: 60.59697
+description: "Urganç tumanidagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/809996784 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

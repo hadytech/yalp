@@ -1,0 +1,11 @@
+name: "School №73"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29434
+  lng: 69.24924
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1558923454 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

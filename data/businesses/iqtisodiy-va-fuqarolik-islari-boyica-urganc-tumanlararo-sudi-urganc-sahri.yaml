@@ -1,0 +1,11 @@
+name: "Iqtisodiy va Fuqarolik işlari böyiça Urganç tumanlararo sudi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57055
+  lng: 60.63004
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11881239502 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

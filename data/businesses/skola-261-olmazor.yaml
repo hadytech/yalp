@@ -1,0 +1,11 @@
+name: "Şkola №261"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "4, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35268
+  lng: 69.18519
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/409967180 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

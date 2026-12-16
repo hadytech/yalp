@@ -1,0 +1,11 @@
+name: "226-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28604
+  lng: 69.34223
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/108435300 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

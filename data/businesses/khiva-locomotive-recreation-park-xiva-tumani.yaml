@@ -1,0 +1,11 @@
+name: "«Khiva Locomotive» Recreation Park"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37928
+  lng: 60.37181
+description: "Xiva tumanidagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9570516384 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

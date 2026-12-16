@@ -1,0 +1,11 @@
+name: "Radio engineering college"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26321
+  lng: 69.18483
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/602971722 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

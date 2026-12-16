@@ -1,0 +1,12 @@
+name: "muhabbat pitnak"
+city: xorazm
+category: "turizm/mehmonxona"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21600
+  lng: 61.31016
+description: "Tuproqqalʼadagi mehmonxona."
+phones: ["+998 99 953 89 19"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6661442185 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

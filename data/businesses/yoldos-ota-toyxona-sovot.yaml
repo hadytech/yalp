@@ -1,0 +1,11 @@
+name: "Yöldoş ota töyxona"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.75031
+  lng: 60.19111
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739792 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

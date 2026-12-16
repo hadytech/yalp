@@ -1,0 +1,11 @@
+name: "Şkola №19"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "улица Зарбулок, Urganç şahri, Xorazm"
+location:
+  lat: 41.56968
+  lng: 60.60798
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/450352470 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

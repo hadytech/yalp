@@ -1,0 +1,11 @@
+name: "90 böy baliq xona"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83510
+  lng: 60.41090
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198442076 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

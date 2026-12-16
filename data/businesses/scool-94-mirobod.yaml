@@ -1,0 +1,12 @@
+name: "school №94"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29597
+  lng: 69.28345
+description: "Miroboddagi maktab."
+phones: ["+998 71 233 58 07"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/5522570 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

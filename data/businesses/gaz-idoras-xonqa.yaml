@@ -1,0 +1,11 @@
+name: "GAZ IDORAS"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47311
+  lng: 60.78358
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123012942 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

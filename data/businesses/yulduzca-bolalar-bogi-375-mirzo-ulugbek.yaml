@@ -1,0 +1,11 @@
+name: "Yulduzça bolalar boği 375"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35604
+  lng: 69.38477
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11113799005 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

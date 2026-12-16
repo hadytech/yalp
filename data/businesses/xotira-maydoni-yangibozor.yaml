@@ -1,0 +1,11 @@
+name: "Xotira maydoni"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.69591
+  lng: 60.53045
+description: "Yangibozordagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11982678378 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Presidential School in Tashkent"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33811
+  lng: 69.34226
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/915518595 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

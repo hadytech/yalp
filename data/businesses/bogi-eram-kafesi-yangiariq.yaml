@@ -1,0 +1,11 @@
+name: "Boği Eram kafesi"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36976
+  lng: 60.58433
+description: "Yangiariqdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1312670741 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

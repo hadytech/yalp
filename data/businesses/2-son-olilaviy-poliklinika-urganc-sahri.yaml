@@ -1,0 +1,11 @@
+name: "2-son Olilaviy poliklinika"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53971
+  lng: 60.63908
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4449416695 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

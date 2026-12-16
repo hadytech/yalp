@@ -1,0 +1,11 @@
+name: "Dexqonobod MFY"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.93402
+  lng: 60.40983
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11870861806 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

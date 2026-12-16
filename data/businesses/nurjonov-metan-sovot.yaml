@@ -1,0 +1,11 @@
+name: "Nurjonov Metan"
+city: xorazm
+category: "avto/yoqilgi"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.67104
+  lng: 60.24670
+description: "Şovotdagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035608395 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

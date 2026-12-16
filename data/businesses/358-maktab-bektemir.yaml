@@ -1,0 +1,11 @@
+name: "358-maktab"
+city: toshkent
+category: "talim/maktab"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.24079
+  lng: 69.36633
+description: "Bektemirdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1448157745 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

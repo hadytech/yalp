@@ -56,6 +56,10 @@
       name: Maktablar
     - slug: kutubxona
       name: Kutubxonalar
+    - slug: bogcha
+      name: Boğçalar
+    - slug: kollej
+      name: Kollejlar
 
 - slug: savdo
   name: Savdo
@@ -73,6 +77,12 @@
       name: Kitob dökonlari
     - slug: supermarket
       name: Supermarketlar
+    - slug: oziq-ovqat
+      name: Oziq-ovqat dökonlari
+    - slug: kiyim
+      name: Kiyim va poyabzal
+    - slug: dokon
+      name: Boşqa dökonlar
 
 # Toşkentning maşhur joylari. Bu kategoriya boşqalaridan farq qiladi:
 # bu yerdagilar biznes emas, şahar belgilaridir — ularning manzili va
@@ -107,3 +117,42 @@
       name: Temir yöl vokzallari
     - slug: aeroport
       name: Aeroportlar
+
+# Xorazmdagi barça nomli joylar uçun (OpenStreetMap) — yuqoridagi türlarga
+# sığmaganlari şu yerda.
+- slug: moliya
+  name: Moliya
+  icon: "🏦"
+  children:
+    - slug: bank
+      name: Bank va bankomatlar
+- slug: avto
+  name: Avtomobil
+  icon: "🚗"
+  children:
+    - slug: yoqilgi
+      name: Yoqilği quyiş
+    - slug: avtoservis
+      name: Avtoservis
+- slug: turizm
+  name: Turizm
+  icon: "🏨"
+  children:
+    - slug: mehmonxona
+      name: Mehmonxonalar
+- slug: xizmat
+  name: Xizmatlar
+  icon: "🏢"
+  children:
+    - slug: idora
+      name: Idoralar
+    - slug: pochta
+      name: Poçta
+    - slug: boshqa
+      name: Boşqa xizmatlar
+- slug: sport
+  name: Sport
+  icon: "⚽"
+  children:
+    - slug: sport-zal
+      name: Sport zallari

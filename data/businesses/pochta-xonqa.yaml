@@ -1,0 +1,11 @@
+name: "POCHTA"
+city: xorazm
+category: "xizmat/pochta"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47116
+  lng: 60.77576
+description: "Xonqadagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13098683867 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

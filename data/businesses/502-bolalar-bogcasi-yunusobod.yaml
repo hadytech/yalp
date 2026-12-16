@@ -1,0 +1,11 @@
+name: "502-Bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37236
+  lng: 69.27031
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/459759632 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

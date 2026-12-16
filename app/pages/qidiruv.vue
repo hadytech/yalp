@@ -4,7 +4,8 @@ import { distanceMetres, formatDistance, inTashkent, type Point } from '../../li
 import { ALL_CITIES, byName, filterBrowsable, initialCity } from '../../lib/browse'
 
 const route = useRoute()
-const { t } = useI18n()
+const { t, ensureExtras } = useI18n()
+await ensureExtras()
 const router = useRouter()
 const { load } = useSearchIndex()
 

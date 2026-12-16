@@ -1,0 +1,11 @@
+name: "Stomatologiya"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38966
+  lng: 60.35425
+description: "Xiva tumanidagi stomatologiya."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4907041421 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Iqbal Tort"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.28451
+  lng: 61.21553
+description: "Hazoraspdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11951435182 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

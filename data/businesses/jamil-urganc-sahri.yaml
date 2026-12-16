@@ -1,0 +1,12 @@
+name: "Jamil"
+city: xorazm
+category: "gozallik/salon"
+district: urganch-shahri
+address: "Аль-Хорезми, Urganç şahri, Xorazm"
+location:
+  lat: 41.56301
+  lng: 60.63048
+description: "Urganç şahridagi gözallik saloni."
+phones: ["+998 91 436 20 30"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9156878072 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

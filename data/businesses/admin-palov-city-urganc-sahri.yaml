@@ -1,0 +1,11 @@
+name: "Admin palov city"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55049
+  lng: 60.61254
+description: "Urganç şahridagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896453405 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

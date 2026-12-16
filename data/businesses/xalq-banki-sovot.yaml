@@ -1,0 +1,14 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: shovot
+address: "J.Manguberdi köçasi 9, Şovot tumani, Xorazm"
+location:
+  lat: 41.65392
+  lng: 60.29089
+description: "Şovotdagi bank."
+phones: ["+998 71 210 20 02"]
+website: "https://xb.uz"
+logo: xalq-banki-sovot.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5573351530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "500-Bolalar Boğçasi Dyuymovoçka"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37108
+  lng: 69.30104
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/437531808 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

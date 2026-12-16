@@ -1,0 +1,11 @@
+name: "ZIC"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83865
+  lng: 60.41315
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11117406519 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

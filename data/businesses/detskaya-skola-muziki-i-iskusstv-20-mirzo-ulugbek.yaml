@@ -1,0 +1,11 @@
+name: "Detskaya şkola muziki i iskusstv №20"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Ahmad Yugnaki mavzesi 20a, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34807
+  lng: 69.38603
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/124180874 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

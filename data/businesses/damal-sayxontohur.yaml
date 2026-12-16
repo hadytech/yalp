@@ -1,0 +1,11 @@
+name: "Damal"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31307
+  lng: 69.24066
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5400913721 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

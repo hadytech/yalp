@@ -1,0 +1,11 @@
+name: "Samsung dehqon bozor"
+city: xorazm
+category: "savdo/texnika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83715
+  lng: 60.38887
+description: "Gurlandagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924756048 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

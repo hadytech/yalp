@@ -1,0 +1,11 @@
+name: "maktab"
+city: xorazm
+category: "talim/maktab"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.34780
+  lng: 60.77684
+description: "Boğotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762653464 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

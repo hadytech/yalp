@@ -1,0 +1,14 @@
+name: "Ucell"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58511
+  lng: 60.63322
+description: "Urganç tumanidagi xizmat."
+phones: ["+998 50 800 81 23"]
+website: "https://ucell.uz"
+logo: ucell-urganc-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11414709677 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

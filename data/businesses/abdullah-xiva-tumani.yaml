@@ -1,0 +1,12 @@
+name: "Abdullah"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Islam Hoja 51a, Xiva tumani, Xorazm"
+location:
+  lat: 41.37609
+  lng: 60.36002
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 912 59 81"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6578013762 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

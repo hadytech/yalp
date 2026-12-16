@@ -1,0 +1,12 @@
+name: "\"GSM Master\" ServisTsentr"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 205. кв. 1, Urganç şahri, Xorazm"
+location:
+  lat: 41.56369
+  lng: 60.62026
+description: "Urganç şahridagi texnika dökoni."
+phones: ["+998 62 228 61 91"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4361574211 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

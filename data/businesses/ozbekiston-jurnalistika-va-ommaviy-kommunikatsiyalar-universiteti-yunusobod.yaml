@@ -1,0 +1,11 @@
+name: "Özbekiston jurnalistika va ommaviy kommunikatsiyalar universiteti"
+city: toshkent
+category: "talim/kollej"
+district: yunusobod
+address: "Markaz-5 88, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32459
+  lng: 69.27777
+description: "Yunusoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/606783229 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

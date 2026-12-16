@@ -1,0 +1,11 @@
+name: "Özbekiston Respublikasi Sanitariya-epidemiologik osoyiştalik va jamoat salomatligi qömitasi Yangiariq tuman bölimi"
+city: xorazm
+category: "sogliq/klinika"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36668
+  lng: 60.60154
+description: "Yangiariqdagi sogliqni saqlaş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1307454542 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

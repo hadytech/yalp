@@ -1,0 +1,11 @@
+name: "Muzikalnaya şkola"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Xuroson köçasi, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.40812
+  lng: 69.46292
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5500410122 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

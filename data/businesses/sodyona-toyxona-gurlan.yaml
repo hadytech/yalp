@@ -1,0 +1,11 @@
+name: "Şodyona töyxona"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84213
+  lng: 60.39370
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1285475450 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

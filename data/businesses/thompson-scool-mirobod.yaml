@@ -1,0 +1,13 @@
+name: "Thompson School"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Oybek köçasi 15, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29644
+  lng: 69.27376
+description: "Miroboddagi maktab."
+phones: ["+998 71 252 50 30"]
+website: "http://www.thompson.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7014223986 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

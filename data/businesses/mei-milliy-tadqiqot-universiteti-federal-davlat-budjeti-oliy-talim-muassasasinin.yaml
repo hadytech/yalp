@@ -1,0 +1,11 @@
+name: "MEI milliy tadqiqot universiteti Federal davlat budjeti oliy taʼlim muassasasining Toşkent filiali"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Yogdu köçasi 1, Olmazor tumani, Toşkent"
+location:
+  lat: 41.37271
+  lng: 69.20959
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/142867963 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

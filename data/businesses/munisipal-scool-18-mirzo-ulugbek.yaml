@@ -1,0 +1,11 @@
+name: "Munisipal School 18"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31742
+  lng: 69.29814
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/179596231 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "KINOTEATR"
+city: xorazm
+category: "diqqatga-sazovor/teatr"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65472
+  lng: 60.29440
+description: "Şovotdagi madaniyat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5573284602 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

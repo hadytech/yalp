@@ -1,0 +1,11 @@
+name: "Toshkent cafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83899
+  lng: 60.37571
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198638658 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

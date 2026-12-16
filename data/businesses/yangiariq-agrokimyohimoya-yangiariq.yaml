@@ -1,0 +1,11 @@
+name: "Yangiariq agrokimyohimoya"
+city: xorazm
+category: "xizmat/boshqa"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.35619
+  lng: 60.62511
+description: "Yangiariqdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6341828154 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

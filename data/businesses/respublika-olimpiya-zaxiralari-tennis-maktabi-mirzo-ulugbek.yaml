@@ -1,0 +1,11 @@
+name: "Respublika olimpiya zaxiralari tennis maktabi"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35051
+  lng: 69.34335
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/87658671 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

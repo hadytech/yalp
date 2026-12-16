@@ -1,0 +1,12 @@
+name: "Xorazmpaxtasanoat"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 180/2, Urganç şahri, Xorazm"
+location:
+  lat: 41.56125
+  lng: 60.62923
+description: "Urganç şahridagi xizmat."
+website: "http://xorpaxta.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/453662662 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

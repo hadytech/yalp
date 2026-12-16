@@ -1,0 +1,11 @@
+name: "VITA MED klinika"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56993
+  lng: 60.59635
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6478907605 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

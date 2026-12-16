@@ -1,0 +1,11 @@
+name: "5-son MTT"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Islom Karimov köçasi 126, Urganç şahri, Xorazm"
+location:
+  lat: 41.55336
+  lng: 60.66876
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827237123 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

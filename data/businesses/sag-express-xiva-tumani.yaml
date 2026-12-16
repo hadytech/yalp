@@ -1,0 +1,13 @@
+name: "SAG Express"
+city: xorazm
+category: "savdo/dokon"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37315
+  lng: 60.37255
+description: "Xiva tumanidagi dökon."
+phones: ["+998 55 701 04 04"]
+website: "https://sag.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5056239228 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

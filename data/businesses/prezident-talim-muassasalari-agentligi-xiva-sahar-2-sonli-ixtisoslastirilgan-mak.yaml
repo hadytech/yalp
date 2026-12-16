@@ -1,0 +1,11 @@
+name: "Prezident taʼlim muassasalari agentligi Xiva şahar 2-sonli ixtisoslaştirilgan maktab"
+city: xorazm
+category: "talim/kollej"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37644
+  lng: 60.37949
+description: "Xiva tumanidagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/690564802 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

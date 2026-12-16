@@ -1,0 +1,11 @@
+name: "\"Anvar\" mini market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.46823
+  lng: 60.47413
+description: "Xiva tumanidagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5406836624 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "Elektromobil Servis Xorazm"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53346
+  lng: 60.59433
+description: "Urganç şahridagi avtoservis."
+phones: ["+998 91 930 90 90"]
+website: "http://carservis.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14431073601 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

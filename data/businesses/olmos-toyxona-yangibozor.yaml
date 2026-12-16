@@ -1,0 +1,11 @@
+name: "Olmos töyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71295
+  lng: 60.52130
+description: "Yangibozordagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989840503 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

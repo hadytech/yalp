@@ -1,0 +1,11 @@
+name: "QURULISH BANK"
+city: xorazm
+category: "moliya/bank"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47535
+  lng: 60.76253
+description: "Xonqadagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13103426193 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "Euro-Asia Khiva Hotel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Palvon Mahmud köçasi 35, Xiva tumani, Xorazm"
+location:
+  lat: 41.37661
+  lng: 60.35754
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 99 500 46 61"]
+website: "https://hoteleuroasiakhiva.uz/en-gb/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13112418301 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

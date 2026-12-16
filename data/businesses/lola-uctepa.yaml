@@ -1,0 +1,11 @@
+name: "LOLA"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28653
+  lng: 69.18939
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/548563564 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

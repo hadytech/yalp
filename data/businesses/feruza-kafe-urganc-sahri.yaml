@@ -1,0 +1,11 @@
+name: "Feruza kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "N.Kubro köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54209
+  lng: 60.65878
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5365672722 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

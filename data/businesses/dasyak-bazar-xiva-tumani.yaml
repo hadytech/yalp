@@ -1,0 +1,11 @@
+name: "Daşyak Bazar"
+city: xorazm
+category: "savdo/bozor"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.39003
+  lng: 60.34510
+description: "Xiva tumanidagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/699646591 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

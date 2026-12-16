@@ -1,0 +1,11 @@
+name: "52-maktab"
+city: toshkent
+category: "talim/maktab"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.21373
+  lng: 69.33995
+description: "Bektemirdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/656421682 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

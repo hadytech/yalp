@@ -16,6 +16,7 @@ const { t, ensureExtras } = useI18n()
 await ensureExtras()
 const route = useRoute()
 const { load } = useTransit()
+const cityId = ref<'toshkent' | 'xorazm'>('toshkent')
 const { load: loadIndex } = useSearchIndex()
 const geo = useDistrictGeo()
 
@@ -44,7 +45,9 @@ watch([from, to], async () => {
   if (!from.value || !to.value) { state.value = 'idle'; return }
   busy.value = true
   // The route engine is only needed once both ends are chosen.
-  const [loaded, { direct, withChange }] = await Promise.all([load(), import('../../lib/transit')])
+  cityId.value = cityOfPoint(from.value)
+  const crossing = cityOfPoint(from.value) !== cityOfPoint(to.value)
+  const [loaded, { direct, withChange }] = await Promise.all([crossing ? Promise.resolve(null) : load(cityId.value), import('../../lib/transit')])
   busy.value = false
   if (!loaded) { state.value = 'nodata'; return }
   net.value = loaded.net
@@ -71,7 +74,7 @@ const map = computed(() => {
   const P = (p: { lat: number; lng: number }) => proj.xy(p.lng, p.lat).join(',')
   return {
     proj,
-    outlines: geo.value.filter((f) => f.properties.city === 'toshkent').map((f) => ({ slug: f.properties.slug, d: pathOf(f, proj) })),
+    outlines: geo.value.filter((f) => f.properties.city === cityId.value).map((f) => ({ slug: f.properties.slug, d: pathOf(f, proj) })),
     legs: o.legs.map((l) => ({
       colour: l.route.colour ?? (l.route.mode === 'subway' ? '#1F6FD0' : '#B45309'),
       points: l.route.stops.slice(l.from, l.to + 1).map((i) => P(net.value!.stops[i]!)).join(' '),
@@ -83,7 +86,9 @@ const map = computed(() => {
   }
 })
 
-const outsideTashkent = computed(() => [from.value, to.value].some((p) => p && p.city && p.city !== 'toshkent'))
+/** The two ends are in different cities: no route connects them in the data. */
+const outsideTashkent = computed(() => Boolean(from.value && to.value && cityOfPoint(from.value) !== cityOfPoint(to.value)))
+const approx = computed(() => Boolean(net.value?.walk))
 
 useHead({
   title: () => `${t('yol.title')} | yalp.uz`,
@@ -129,19 +134,19 @@ useHead({
                 <template v-for="(l, k) in o.legs" :key="k">
                   <span v-if="k" class="text-muted" aria-hidden="true">›</span>
                   <span class="inline-flex items-center gap-1 rounded-pill px-2.5 py-0.5 text-sm font-semibold text-white" :style="{ background: l.route.colour ?? (l.route.mode === 'subway' ? '#1F6FD0' : '#8A4A06') }">
-                    <span aria-hidden="true">{{ l.route.mode === 'subway' ? '🚇' : '🚌' }}</span>{{ l.route.ref }}
+                    <Icon3d :name="l.route.mode" :size="18" />{{ l.route.ref }}
                   </span>
                 </template>
                 <span class="ms-auto text-xs text-muted">{{ o.legs.length > 1 ? t('yol.transfer') : t('yol.direct') }}</span>
               </div>
 
               <ul v-if="i === chosen" class="mt-3 space-y-1.5 text-sm">
-                <li>🚶 {{ t('yol.walkIn', { m: m(o.walkIn), stop: o.legs[0]!.board.name }) }}</li>
+                <li><Icon3d name="walk" :size="18" /> {{ t('yol.walkIn', { m: m(o.walkIn), stop: o.legs[0]!.board.name }) }}</li>
                 <template v-for="(l, k) in o.legs" :key="k">
-                  <li>{{ l.route.mode === 'subway' ? '🚇' : '🚌' }} {{ t('yol.ride', { ref: l.route.ref, n: l.rides, stop: l.alight.name }) }}</li>
-                  <li v-if="k < o.legs.length - 1" class="text-muted">🔁 {{ t('yol.transferWalk', { m: hop(o) }) }}</li>
+                  <li><Icon3d :name="l.route.mode" :size="18" /> {{ t('yol.ride', { ref: l.route.ref, n: l.rides, stop: l.alight.name }) }}</li>
+                  <li v-if="k < o.legs.length - 1" class="text-muted"><Icon3d name="swap" :size="18" /> {{ t('yol.transferWalk', { m: hop(o) }) }}</li>
                 </template>
-                <li>🚶 {{ t('yol.walkOut', { m: m(o.walkOut) }) }}</li>
+                <li><Icon3d name="walk" :size="18" /> {{ t('yol.walkOut', { m: m(o.walkOut) }) }}</li>
               </ul>
             </button>
           </li>
@@ -164,6 +169,7 @@ useHead({
       </template>
     </template>
 
+    <p v-if="approx" class="mt-5 rounded-soft border border-line p-3 text-sm text-muted">{{ t('yol.approx') }}</p>
     <p class="mt-6 text-xs leading-relaxed text-muted">{{ t('yol.note') }}</p>
     <p class="mt-3 text-sm"><NuxtLink to="/yonalishlar" class="text-accent hover:underline">{{ t('routes.title') }} ›</NuxtLink></p>
     <p class="mt-3 text-sm"><NuxtLink to="/metro" class="text-accent hover:underline">{{ t('metro.all') }} ›</NuxtLink></p>

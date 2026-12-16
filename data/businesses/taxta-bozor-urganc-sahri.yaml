@@ -1,0 +1,11 @@
+name: "Taxta bozor"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52631
+  lng: 60.63347
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/684657998 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

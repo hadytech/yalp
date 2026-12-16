@@ -1,0 +1,11 @@
+name: "Suzma palov"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84413
+  lng: 60.39134
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924825047 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,14 @@
+name: "Ipoteka bank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Tarakkiyot köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55989
+  lng: 60.62480
+description: "Urganç şahridagi bank."
+phones: ["+998 78 150 11 22"]
+website: "https://www.ipotekabank.uz"
+logo: ipoteka-bank-urganc-sahri-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/457701897 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

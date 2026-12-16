@@ -1,0 +1,11 @@
+name: "281-maktab"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26740
+  lng: 69.16545
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/444854003 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

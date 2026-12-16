@@ -1,0 +1,11 @@
+name: "Nurli yöl MFY"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84748
+  lng: 60.28910
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11869747432 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

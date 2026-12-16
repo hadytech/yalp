@@ -1,0 +1,11 @@
+name: "ELEGANT TUNING"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Xonqa köçasi 67Г, Urganç şahri, Xorazm"
+location:
+  lat: 41.53303
+  lng: 60.66787
+description: "Urganç şahridagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1123894627 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

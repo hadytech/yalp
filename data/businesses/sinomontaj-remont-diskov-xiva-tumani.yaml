@@ -1,0 +1,11 @@
+name: "Şinomontaj, remont diskov"
+city: xorazm
+category: "avto/avtoservis"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37614
+  lng: 60.34901
+description: "Xiva tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11804994969 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

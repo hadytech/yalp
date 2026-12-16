@@ -1,0 +1,11 @@
+name: "Şkola №292"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "1, Yangihayot tumani, Toşkent"
+location:
+  lat: 41.17747
+  lng: 69.24733
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/87695698 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

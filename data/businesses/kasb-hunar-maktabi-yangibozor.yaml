@@ -1,0 +1,11 @@
+name: "Kasb hunar maktabi"
+city: xorazm
+category: "talim/maktab"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.69825
+  lng: 60.53170
+description: "Yangibozordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1388453874 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

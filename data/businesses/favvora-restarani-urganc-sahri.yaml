@@ -1,0 +1,11 @@
+name: "\"Favvora\" restarani"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55845
+  lng: 60.61335
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5259141326 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

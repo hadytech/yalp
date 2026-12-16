@@ -1,0 +1,12 @@
+name: "51-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32954
+  lng: 69.28769
+description: "Yunusoboddagi maktab."
+phones: ["+998 71 235 52 06"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/418253278 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

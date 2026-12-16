@@ -1,0 +1,14 @@
+name: "Özsanoatqurilişbank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55166
+  lng: 60.61872
+description: "Urganç şahridagi bank."
+phones: ["+998 71 200 43 43"]
+website: "https://sqb.uz"
+logo: ozsanoatqurilisbank-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11233551832 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

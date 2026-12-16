@@ -1,0 +1,11 @@
+name: "202 Boyçeçak"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37061
+  lng: 69.29207
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/495198959 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

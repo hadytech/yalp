@@ -17,14 +17,17 @@ const root = ref<HTMLElement | null>(null)
 const result = ref<ReturnType<typeof Around> | null>(null)
 const order = ref<(a: string, b: string) => number>(() => 0)
 const checked = ref(false)
+/** The planner link carries this place only in the browser: a build that crawls links would otherwise visit /yol once per place. */
+const hydrated = useHydrated()
+const approx = ref(false)
 
 onMounted(() => {
-  if (props.city !== 'toshkent') { checked.value = true; return }
+  if (props.city !== 'toshkent' && props.city !== 'xorazm') { checked.value = true; return }
   const io = new IntersectionObserver(async (entries) => {
     if (!entries.some((e) => e.isIntersecting)) return
     io.disconnect()
-    const [loaded, engine] = await Promise.all([load(), import('../../lib/transit')])
-    if (loaded) { order.value = engine.byRef; result.value = engine.around(loaded.net, { lat: props.lat, lng: props.lng }) }
+    const [loaded, engine] = await Promise.all([load(props.city), import('../../lib/transit')])
+    if (loaded) { approx.value = Boolean(loaded.net.walk); order.value = engine.byRef; result.value = engine.around(loaded.net, { lat: props.lat, lng: props.lng }) }
     checked.value = true
   }, { rootMargin: '200px' })
   if (root.value) io.observe(root.value)
@@ -40,20 +43,21 @@ const buses = computed(() => (result.value?.buses ?? []).slice().sort((a, b) => 
 
     <template v-if="result">
       <p v-if="result.metro" class="text-sm">
-        🚇 {{ t('yol.nearMetro', { name: result.metro.stop.name, m: Math.round(result.metro.dist / 10) * 10 }) }}
+        <Icon3d name="subway" :size="20" /> {{ t('yol.nearMetro', { name: result.metro.stop.name, m: Math.round(result.metro.dist / 10) * 10 }) }}
       </p>
       <div v-if="buses.length" class="mt-2">
         <p class="text-sm text-muted">{{ t('yol.nearBuses') }}</p>
         <p class="mt-1 flex flex-wrap gap-1.5">
-          <span v-for="b in buses.slice(0, 24)" :key="b.ref" class="rounded-pill border border-line px-2.5 py-0.5 text-sm tabular-nums" :title="b.stop.name">🚌 {{ b.ref }}</span>
+          <span v-for="b in buses.slice(0, 24)" :key="b.ref" class="rounded-pill border border-line px-2.5 py-0.5 text-sm tabular-nums" :title="b.stop.name"><Icon3d :name="b.mode" :size="16" /> {{ b.ref }}</span>
         </p>
       </div>
       <p v-if="!result.metro && !buses.length" class="text-sm text-muted">{{ t('yol.nearNone') }}</p>
     </template>
+    <p v-if="result && approx" class="mt-2 text-xs text-muted">{{ t('yol.approx') }}</p>
     <p v-else-if="checked" class="text-sm text-muted">{{ t('yol.noData') }}</p>
 
     <p class="mt-3 text-sm">
-      <NuxtLink :to="{ path: '/yol', query: { to: slug } }" class="text-accent hover:underline">{{ t('yol.planFrom') }} ›</NuxtLink>
+      <NuxtLink :to="hydrated ? { path: '/yol', query: { to: slug } } : '/yol'" class="text-accent hover:underline">{{ t('yol.planFrom') }} ›</NuxtLink>
     </p>
   </section>
 </template>

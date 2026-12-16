@@ -1,0 +1,11 @@
+name: "722 DOKON"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46202
+  lng: 60.80183
+description: "Xonqadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13098474172 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

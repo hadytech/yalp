@@ -1,0 +1,11 @@
+name: "Uspenskiy nomidagi musiqa maktabi"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.30810
+  lng: 69.29337
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2712886 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

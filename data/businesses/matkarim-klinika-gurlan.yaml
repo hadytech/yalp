@@ -1,0 +1,11 @@
+name: "Matkarim klinika"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85264
+  lng: 60.38618
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1278198446 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."
