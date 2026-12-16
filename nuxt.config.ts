@@ -1,4 +1,5 @@
 import tailwindcss from '@tailwindcss/vite'
+import { BOOT_SCRIPT } from './lib/boot-theme'
 import { defaultCity, loadBusinesses, loadCategories, loadCities, publishedOnly } from './lib/load'
 
 const { businesses } = loadBusinesses()
@@ -112,16 +113,14 @@ export default defineNuxtConfig({
       ],
       script: [{
         /**
-         * Applies a stored theme before the first paint.
+         * Chooses the season and day/night before the first paint (lib/boot-theme.ts).
          *
          * This has to be inline and blocking. Anything deferred — a
          * bundled script, a hydration hook — runs after the browser has
          * already painted the default theme, and the visitor sees a white
          * flash before their dark theme arrives.
          */
-        innerHTML:
-          "try{var t=localStorage.getItem('yalp-theme');"
-          + "if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)}catch(e){}",
+        innerHTML: BOOT_SCRIPT,
         tagPosition: 'head',
       }],
     },
@@ -283,6 +282,7 @@ export default defineNuxtConfig({
     // Writes must never be cached, by anything, ever.
     '/api/auth/**': { cache: false, headers: { 'cache-control': 'no-store' } },
     '/api/reviews/**': { cache: false, headers: { 'cache-control': 'no-store' } },
+    '/api/time': { cache: false, headers: { 'cache-control': 'no-store' } },
   },
 
   runtimeConfig: {

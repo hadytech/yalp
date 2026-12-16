@@ -1,0 +1,25 @@
+import type { uz } from './uz'
+
+export const en: Record<keyof typeof uz, string> = {
+  'weather.clear': 'Clear',
+  'weather.partly': 'Partly cloudy',
+  'weather.cloudy': 'Cloudy',
+  'weather.fog': 'Fog',
+  'weather.drizzle': 'Light rain',
+  'weather.rain': 'Rain',
+  'weather.downpour': 'Heavy rain',
+  'weather.snow': 'Snow',
+  'weather.heavysnow': 'Heavy snow',
+  'weather.thunder': 'Thunderstorm',
+  'weather.windy': 'Windy',
+  'weather.dust': 'Dust',
+  'weather.now': 'Now in {city}',
+  'weather.feels': 'feels like {temp}',
+  'weather.wind': 'wind {speed} km/h',
+  'weather.credit': 'Weather data',
+  'clock.verified': 'Your clock matches network time',
+  'theme.toggle': 'Switch between day and night',
+  'theme.toggleNow': 'Now: {mode}',
+  'theme.day': 'day',
+  'theme.night': 'night',
+}

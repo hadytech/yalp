@@ -80,6 +80,9 @@
   }
 }
 
+@import "./themes.css";
+@import "./scene.css";
+
 html {
   -webkit-text-size-adjust: 100%;
   background: var(--canvas);

@@ -173,6 +173,12 @@ export const citiesSchema = z.array(z.object({
     latMin: z.number(), latMax: z.number(),
     lngMin: z.number(), lngMax: z.number(),
   }),
+  /**
+   * Where the weather and the sun are measured. The centre of the place a
+   * visitor means by the tab: Tashkent city, and Urgench for Xorazm — the
+   * region's capital, and where most of its people are.
+   */
+  center: z.object({ lat: z.number().min(37).max(46), lng: z.number().min(55).max(74) }),
   /** Exactly one city is the default: the one `/` shows. */
   default: z.boolean().optional(),
 })).min(1).superRefine((cities, ctx) => {

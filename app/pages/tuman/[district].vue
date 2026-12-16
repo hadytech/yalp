@@ -16,6 +16,9 @@ const district = route.params.district as string
 // which belongs to exactly one.
 const { data } = await useFetch('/api/list', { query: { district }, key: `tuman-${district}` })
 
+// A district belongs to one city, and the sky should be that city's.
+useSceneCity(() => data.value?.city)
+
 /** The district's own city, for the category links below. */
 const cityOf = computed(() => data.value?.city ?? '')
 

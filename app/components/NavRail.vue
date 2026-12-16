@@ -64,7 +64,9 @@ const LINKS = [
   </nav>
 
   <!--
-    Phones: a bar along the bottom. It sits at 0 and adds the safe-area
+    Phones: a bar along the bottom — three tabs. Account is not one of them:
+    it is a small icon in the header (app.vue), so "add a place" is the one
+    action down here. It sits at 0 and adds the safe-area
     inset to its own padding, so it clears the home indicator instead of
     floating above it.
   -->
@@ -87,19 +89,6 @@ const LINKS = [
         <path :d="l.icon" />
       </svg>
       {{ l.label }}
-    </NuxtLink>
-    <NuxtLink
-      v-if="loaded && enabled"
-      to="/kirish"
-      class="flex flex-1 flex-col items-center gap-0.5 py-2 text-[11px] text-muted"
-      active-class="text-accent font-semibold"
-    >
-      <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor"
-           stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"
-           aria-hidden="true">
-        <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4.5 20a7.5 7.5 0 0 1 15 0" />
-      </svg>
-      Men
     </NuxtLink>
   </nav>
 </template>

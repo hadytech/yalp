@@ -1,5 +1,7 @@
 <script setup lang="ts">
-const { toggle } = useTheme()
+const { toggle, night, overridden } = useTheme()
+const { t } = useI18n()
+const hydrated = useHydrated()
 </script>
 
 <template>
@@ -16,9 +18,11 @@ const { toggle } = useTheme()
     type="button"
     class="theme-toggle grid size-9 place-items-center rounded-pill text-muted
            hover:bg-raised hover:text-ink"
+    :aria-pressed="overridden"
+    :title="hydrated ? t('theme.toggleNow', { mode: night ? t('theme.night') : t('theme.day') }) : undefined"
     @click="toggle"
   >
-    <span class="sr-only">Kunduzgi va tungi köriniş</span>
+    <span class="sr-only">{{ t('theme.toggle') }}</span>
 
     <svg class="icon-moon size-[18px]" viewBox="0 0 24 24" fill="none" aria-hidden="true"
          stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">

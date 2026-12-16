@@ -1,33 +1,12 @@
-export type Theme = 'light' | 'dark'
-
-export const THEME_KEY = 'yalp-theme'
-
 /**
- * Explicit day/night switch, layered over the system preference.
+ * The day/night switch.
  *
- * No stored value means "follow the system", which is the right default —
- * someone who has set their phone to dark at night should not have to
- * tell this site as well. The button records an explicit choice only when
- * they actually disagree with it.
+ * The theme follows the sun by itself (see useScene), so this is not a
+ * preference to be stored forever: a tap holds the opposite until the sun
+ * next changes sides, and a second tap hands control back. There is no
+ * other manual control.
  */
 export function useTheme() {
-  /** What the page is showing right now, system preference included. */
-  function current(): Theme {
-    const attr = document.documentElement.getAttribute('data-theme')
-    if (attr === 'dark' || attr === 'light') return attr
-    return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
-  }
-
-  function set(theme: Theme) {
-    document.documentElement.setAttribute('data-theme', theme)
-    // Browser storage can throw in a private window; a theme choice is
-    // not worth breaking the page over.
-    try { localStorage.setItem(THEME_KEY, theme) } catch { /* ignore */ }
-  }
-
-  function toggle() {
-    set(current() === 'dark' ? 'light' : 'dark')
-  }
-
-  return { current, set, toggle }
+  const { scene, toggleNight, overridden } = useScene()
+  return { night: computed(() => scene.value.night), toggle: toggleNight, overridden }
 }

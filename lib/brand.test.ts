@@ -1,13 +1,13 @@
 import { describe, it, expect } from 'vitest'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { LIGHT, DARK, MINT, contrast } from './brand'
+import { LIGHT, DARK, MINT, THEMES, SKY, TINTS, VEIL, mixHex, themesCss, contrast } from './brand'
 
 /** Text needs 4.5:1; a border only has to be perceptible. */
 const AA_TEXT = 4.5
 const UI = 1.2
 
-for (const [themeName, t] of [['light', LIGHT], ['dark', DARK]] as const) {
+for (const [themeName, t] of Object.entries(THEMES)) {
   describe(`palette — ${themeName}`, () => {
     for (const ground of ['canvas', 'surface'] as const) {
       it(`ink reads on ${ground}`, () => {
@@ -77,5 +77,86 @@ describe('MINT scale', () => {
     for (let i = 1; i < steps.length; i++) {
       expect(contrast(steps[i]!, '#FFFFFF')).toBeGreaterThan(contrast(steps[i - 1]!, '#FFFFFF'))
     }
+  })
+})
+
+describe('the eight themes', () => {
+  it('there are exactly eight, four seasons by day and night', () => {
+    expect(Object.keys(THEMES).sort()).toEqual([
+      'autumn-day', 'autumn-night', 'spring-day', 'spring-night',
+      'summer-day', 'summer-night', 'winter-day', 'winter-night',
+    ])
+  })
+
+  it('spring is the original mint identity, unchanged', () => {
+    expect(THEMES['spring-day']).toBe(LIGHT)
+    expect(THEMES['spring-night']).toBe(DARK)
+  })
+
+  it('every theme is its own: no two share an accent or a canvas', () => {
+    const accents = Object.values(THEMES).map((t) => t.accent.toUpperCase())
+    const canvases = Object.values(THEMES).map((t) => t.canvas.toUpperCase())
+    expect(new Set(accents).size).toBe(8)
+    expect(new Set(canvases).size).toBe(8)
+  })
+
+  it('day themes are light and night themes are dark', () => {
+    const lum = (hex: string) => contrast(hex, '#000000')
+    for (const [id, t] of Object.entries(THEMES)) {
+      if (id.endsWith('-day')) expect(lum(t.canvas), id).toBeGreaterThan(15)
+      else expect(lum(t.canvas), id).toBeLessThan(2)
+    }
+  })
+})
+
+describe('text stays readable over every sky', () => {
+  /**
+   * The page background is the theme's canvas laid over the sky at a given
+   * opacity (the "veil"), and the sky is the theme's gradient with a
+   * weather tint mixed in. This tries every combination — 8 themes ×
+   * clear + 6 weathers × both ends of the gradient — at the MOST
+   * transparent veil the page uses (the side rails), and requires every
+   * text role to keep WCAG AA. Colour changes that break it fail here.
+   */
+  const worstVeil = Math.min(VEIL.main, VEIL.mobile, VEIL.rail)
+
+  for (const [id, t] of Object.entries(THEMES)) {
+    const night = id.endsWith('night')
+    const skies = SKY[id as keyof typeof SKY]
+    const conditions = [['clear', null], ...Object.entries(TINTS).map(([k, v]) => [k, night ? v.night : v.day] as const)] as const
+
+    for (const [cond, tint] of conditions) {
+      it(`${id} / ${cond}`, () => {
+        for (const sky of skies) {
+          const tinted = tint ? mixHex(sky, tint[0], tint[1]) : sky
+          const bg = mixHex(t.canvas, tinted, 1 - worstVeil)
+          expect(contrast(t.ink, bg), 'ink').toBeGreaterThanOrEqual(AA_TEXT)
+          expect(contrast(t.muted, bg), 'muted').toBeGreaterThanOrEqual(AA_TEXT)
+          expect(contrast(t.accent, bg), 'accent').toBeGreaterThanOrEqual(AA_TEXT)
+        }
+      })
+    }
+  }
+
+  it('the sky is never the page: the veil is mostly opaque', () => {
+    expect(VEIL.main).toBeGreaterThanOrEqual(0.85)
+    expect(VEIL.mobile).toBeGreaterThanOrEqual(0.8)
+    expect(VEIL.rail).toBeGreaterThanOrEqual(0.8)
+  })
+})
+
+describe('themes.css', () => {
+  it('is exactly what lib/brand.ts generates', () => {
+    const onDisk = readFileSync(join(process.cwd(), 'app/assets/css/themes.css'), 'utf8')
+    expect(onDisk, 'run `npm run themes`').toBe(themesCss())
+  })
+
+  it('defines every theme and every weather', () => {
+    const css = themesCss()
+    for (const season of ['spring', 'summer', 'autumn', 'winter']) {
+      expect(css).toContain(`:root[data-season="${season}"] {`)
+      expect(css).toContain(`:root[data-season="${season}"][data-theme="dark"] {`)
+    }
+    for (const w of Object.keys(TINTS)) expect(css).toContain(`:root[data-weather="${w}"]`)
   })
 })

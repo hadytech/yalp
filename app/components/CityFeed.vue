@@ -96,6 +96,8 @@ const categoryHref = (slug: string) =>
       :href-for="hrefFor"
     />
 
+    <WeatherCaption v-if="cities.length > 1" />
+
     <!-- The composer, at the top of the timeline where a composer goes.
          This used to be a link to the form, which is a sign pointing at a
          door rather than a door. -->
