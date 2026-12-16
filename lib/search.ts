@@ -12,6 +12,10 @@ export interface IndexedBusiness {
   address: string
   category: string
   district: string
+  /** Slugs, for filtering: display names can be spelled two ways, slugs cannot. */
+  city: string
+  districtSlug: string
+  categoryTop: string
   /** Alternative names for the category — see lib/synonyms.ts. */
   terms: string
   lat: number
@@ -21,7 +25,7 @@ export interface IndexedBusiness {
 
 export const searchOptions: MiniSearchOptions = {
   fields: ['name', 'address', 'category', 'district', 'terms'],
-  storeFields: ['name', 'address', 'category', 'district', 'lat', 'lng', 'price'],
+  storeFields: ['name', 'address', 'category', 'district', 'city', 'districtSlug', 'categoryTop', 'lat', 'lng', 'price'],
   /**
    * The whole cross-alphabet story lives here. Folding inside the
    * tokenizer means "çorsu", "chorsu", "cho'rsu" and "Чорсу" produce

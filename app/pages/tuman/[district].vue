@@ -8,6 +8,8 @@
  */
 const route = useRoute()
 const config = useRuntimeConfig()
+import { inCity, inDistrict } from '../../../lib/browse'
+
 const district = route.params.district as string
 
 // No `city` here on purpose: the endpoint reads it from the district,
@@ -31,7 +33,9 @@ const groups = computed(() =>
 
 const total = computed(() => data.value?.items.length ?? 0)
 const pageUrl = `${config.public.siteUrl}/tuman/${district}`
-const title = computed(() => `${districtName.value} tumanidagi joylar — Toşkent`)
+const cityName = computed(() => data.value?.cityName ?? '')
+const homeHref = computed(() => (data.value?.city === data.value?.defaultCity ? '/' : `/${data.value?.city}`))
+const title = computed(() => `${inDistrict(districtName.value)} joylar — ${cityName.value}`)
 
 const structured = computed(() => [
   {
@@ -60,7 +64,7 @@ useHead({
   title: () => `${title.value} | yalp.uz`,
   meta: [{
     name: 'description',
-    content: () => `${districtName.value}, Toşkentdagi restoran, kafe, gözallik saloni va klinikalar — manzil, telefon va iş vaqti.`,
+    content: () => `${districtName.value}, ${inCity(cityName.value)} joylar — manzil, telefon va iş vaqti, tur böyiça.`,
   }],
   link: [{ rel: 'canonical', href: pageUrl }],
   script: () => structured.value.map((o) => ({
@@ -74,6 +78,8 @@ useHead({
   <div class="px-4 py-4">
     <nav class="text-sm text-muted mb-2">
       <NuxtLink to="/" class="hover:opacity-100">Boş sahifa</NuxtLink>
+      <span class="mx-1">›</span>
+      <NuxtLink :to="homeHref" class="hover:opacity-100">{{ cityName }}</NuxtLink>
       <span class="mx-1">›</span>
       <span>{{ districtName }}</span>
     </nav>
