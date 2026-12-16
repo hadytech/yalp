@@ -667,13 +667,26 @@ A route nobody classified is limited, never free. A refused request gets
 `-Remaining` and `-Reset`. The client is a daily pseudonym of its address
 (`lib/privacy.ts`) — the address is not stored or logged.
 
-The buckets live in memory, so on a serverless host the limit is per running
-instance: a burst from one client is stopped, one spread across many instances
-gets somewhat more than the figure above. That is deliberate. A shared counter
-would put a database or cache write on every request, which costs more than
-the abuse it prevents; the exact limits are the daily caps. A request with no
-address (the build prerendering) and a genuine loopback connection with no
-proxy header (a developer's machine, the CI browser tests) are not counted.
+Two counters back this, because a serverless host runs many instances at once:
+
+- **In memory, per instance**, for every request: free and fast, and it stops a
+  burst that lands on one instance. It does not stop one that is spread across
+  many — a measured 300 parallel requests all passed.
+- **In Postgres, shared and exact**, for the endpoints that can be abused:
+  sending email, the admin token, the link resolver, and every write (the
+  classes marked "shared" in `lib/ratelimit-core.ts`). One upsert per request
+  into the unlogged `rate_hits` table, a fixed one-minute window, rows cleared
+  by the requests themselves. Measured: 40 parallel requests across two server
+  processes to a limit of 10 gave exactly 10 allowed and 30 refused. It fails
+  open — a slow or absent database answers "allowed" after 700 ms rather than
+  turning a limit into an outage.
+
+Plain reads (facets, list, time, reviews) have only the in-memory limit. The
+public ones (`/api/facets`, `/api/list`, `/api/weather`) are the same for
+everyone and are cached at the CDN, so a flood of repeats is answered there and
+never reaches a function. A request with no address (the build prerendering)
+and a genuine loopback connection with no proxy header (a developer's machine,
+the CI browser tests) are not counted.
 
 ## Reviews
 

@@ -5,6 +5,8 @@ import { publishedFromQueue } from '../utils/published'
 
 /** Lightweight list for the home page and the browse pages. */
 export default defineEventHandler(async (event) => {
+  // The same for everyone and rebuilt only with the catalogue: let the CDN answer repeats, so a flood never reaches a function.
+  setHeader(event, 'cache-control', 'public, s-maxage=60, stale-while-revalidate=300')
   const { category, district, limit, city } = getQuery(event) as {
     category?: string; district?: string; limit?: string; city?: string
   }

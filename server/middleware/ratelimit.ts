@@ -1,5 +1,6 @@
 import { Limiter, policyFor } from '../../lib/ratelimit-core'
 import { limiterKey } from '../utils/privacy'
+import { hitShared } from '../utils/ratelimit-shared'
 
 /**
  * A per-minute limit on every request that reaches the server: all of
@@ -16,7 +17,7 @@ const limiter = new Limiter()
 
 const COVERED = /^\/(api\/|sitemap\.xml$|robots\.txt$)/
 
-export default defineEventHandler((event) => {
+export default defineEventHandler(async (event) => {
   const path = event.path.split('?')[0] ?? ''
   if (!COVERED.test(path)) return
   // Preflights and probes are free; they carry nothing worth protecting.
@@ -31,7 +32,15 @@ export default defineEventHandler((event) => {
   setResponseHeader(event, 'x-ratelimit-remaining', String(d.remaining))
   setResponseHeader(event, 'x-ratelimit-reset', String(d.reset))
 
-  if (!d.allowed) {
+  let refused = !d.allowed ? d.retryAfter : 0
+  // The abusable endpoints are also counted across all instances; one that already failed the cheap check is not worth a query.
+  if (!refused && policy.shared) {
+    const s = await hitShared(key, policy.name, policy.perMinute)
+    if (!s.allowed) refused = s.retryAfter
+  }
+
+  if (refused) {
+    d.retryAfter = refused
     setResponseHeader(event, 'retry-after', String(d.retryAfter))
     throw createError({
       statusCode: 429,

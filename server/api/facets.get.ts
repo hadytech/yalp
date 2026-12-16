@@ -5,7 +5,10 @@ import { catalog } from '../utils/catalog'
  * does not inline the whole directory into its payload — that cost grows
  * with every listing added.
  */
-export default defineEventHandler(() => ({
+export default defineEventHandler((event) => {
+  // The same for everyone and rebuilt only with the catalogue: let the CDN answer repeats.
+  setHeader(event, 'cache-control', 'public, s-maxage=60, stale-while-revalidate=300')
+  return {
   // Children are carried too: /qoshish needs the full "asosiy/ichki"
   // vocabulary to build its category picker, and a second endpoint for
   // the same tree would be one more thing to keep in step.
@@ -37,4 +40,5 @@ export default defineEventHandler(() => ({
       .filter((d) => d.city === c.slug)
       .map((d) => ({ slug: d.slug, name: d.name })),
   })),
-}))
+  }
+})

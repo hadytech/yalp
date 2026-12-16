@@ -81,3 +81,14 @@ describe('the limiter across clients', () => {
     expect(l.size).toBeLessThanOrEqual(1000)
   })
 })
+
+describe('which endpoints are also counted across instances', () => {
+  it('the abusable ones are shared; plain reads are not', () => {
+    for (const [m, p] of [['POST', '/api/auth/request'], ['POST', '/api/admin/session'], ['POST', '/api/resolve-link'], ['POST', '/api/reviews'], ['POST', '/api/submissions'], ['POST', '/api/reviews/vote'], ['DELETE', '/api/owner/reply']] as const) {
+      expect(policyFor(m, p).shared, `${m} ${p}`).toBe(true)
+    }
+    for (const [m, p] of [['GET', '/api/facets'], ['GET', '/api/list'], ['GET', '/api/time'], ['GET', '/api/weather'], ['GET', '/api/reviews/x']] as const) {
+      expect(policyFor(m, p).shared ?? false, `${m} ${p}`).toBe(false)
+    }
+  })
+})
