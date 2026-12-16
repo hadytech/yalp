@@ -117,7 +117,7 @@ export const ar: Record<keyof typeof uz, string> = {
   'routes.minibus': "حافلة صغيرة",
   'routes.stops': "المحطات",
   'routes.back': "العودة",
-  'routes.sched': "{first}–{last}، كل {n} دقيقة، الرحلة نحو {trip} دقيقة",
+  'routes.times': "{first}–{last}، كل {n} دقيقة، الرحلة نحو {trip} دقيقة",
   'routes.note': "تتوفر أرقام الخطوط ونقاط النهاية؛ وقائمة المحطات معروفة للخط 1-E فقط، لذا لا يمكن تخطيط الرحلات في خوارزم. مصدر الإعلانات: e-tender.uztrans.uz.",
   'yol.title': "كيف تصل بالمترو والحافلة",
   'yol.intro': "اختر من أين وإلى أين — وسترى أي خطوط المترو والحافلات توصلك.",

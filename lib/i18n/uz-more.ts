@@ -19,7 +19,7 @@ export const uzMore = {
   'routes.minibus': "Damas",
   'routes.stops': "Bekatlar",
   'routes.back': "Qaytış",
-  'routes.sched': "{first}–{last}, har {n} daqiqada, yöl ~{trip} daqiqa",
+  'routes.times': "{first}–{last}, har {n} daqiqada, yöl ~{trip} daqiqa",
   'routes.note': "Bu yerda yönalish raqami va oxirgi nuqtalar bor; bekatlar röyxati faqat 1-E uçun maʼlum, şuning uçun Xorazmda marşrut tuzib bölmaydi. Rasmiy eʼlonlar manbasi: e-tender.uztrans.uz.",
   'yol.title': "Qanday borış",
   'yol.intro': "Qayerdan va qayerga borişni tanlang — metro va avtobuslardan qaysi biri yetkazishini körasiz.",

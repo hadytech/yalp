@@ -44,7 +44,7 @@ useHead({
         </div>
         <p class="mt-1">{{ r.from }} <span class="text-muted" aria-hidden="true">↔</span> {{ r.to }}</p>
         <p v-if="r.timetable" class="mt-1 text-sm text-muted">
-          {{ t('routes.sched', { first: r.timetable.first, last: r.timetable.last, n: r.timetable.everyMin, trip: r.timetable.tripMin }) }}
+          {{ t('routes.times', { first: r.timetable.first, last: r.timetable.last, n: r.timetable.everyMin, trip: r.timetable.tripMin }) }}
         </p>
         <details v-if="r.stops" class="mt-2 text-sm">
           <summary class="cursor-pointer text-accent">{{ t('routes.stops') }}</summary>

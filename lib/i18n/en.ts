@@ -117,7 +117,7 @@ export const en: Record<keyof typeof uz, string> = {
   'routes.minibus': "Minibus",
   'routes.stops': "Stops",
   'routes.back': "Return",
-  'routes.sched': "{first}–{last}, every {n} min, about {trip} min each way",
+  'routes.times': "{first}–{last}, every {n} min, about {trip} min each way",
   'routes.note': "Route numbers and end points are listed; the stop list is known only for 1-E, so trips cannot be planned in Khorezm. Source of the notices: e-tender.uztrans.uz.",
   'yol.title': "Get there by metro and bus",
   'yol.intro': "Choose where from and where to — see which metro and bus routes get you there.",
