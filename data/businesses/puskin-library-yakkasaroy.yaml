@@ -1,0 +1,11 @@
+name: "Puşkin library"
+city: toshkent
+category: "talim/kutubxona"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28740
+  lng: 69.25466
+description: "Yakkasaroydagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3718077226 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

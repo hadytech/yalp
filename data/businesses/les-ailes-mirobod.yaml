@@ -1,0 +1,11 @@
+name: "Les Ailes"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29779
+  lng: 69.27260
+website: "https://lesailes.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4126829195 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

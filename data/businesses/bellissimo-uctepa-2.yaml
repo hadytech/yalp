@@ -1,0 +1,13 @@
+name: "Bellissimo"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27290
+  lng: 69.17037
+phones: ["+998 71 203 66 66"]
+website: "https://bellissimo.uz/"
+logo: bellissimo-uctepa-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10715870724 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

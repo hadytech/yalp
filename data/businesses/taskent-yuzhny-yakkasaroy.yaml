@@ -1,0 +1,11 @@
+name: "Taşkent-Yuzhny"
+city: toshkent
+category: "transport/vokzal"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.25900
+  lng: 69.22630
+description: "Yakkasaroydagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8321581319 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

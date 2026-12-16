@@ -1,0 +1,11 @@
+name: "Usmon Said bobo masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83831
+  lng: 60.38450
+description: "Gurlandagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866601887 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

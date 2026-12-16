@@ -1,0 +1,11 @@
+name: "Hazorasp"
+city: xorazm
+category: "transport/vokzal"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31799
+  lng: 61.06624
+description: "Hazoraspdagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9104363613 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

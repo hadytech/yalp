@@ -1,0 +1,11 @@
+name: "Şeikh Muhammad Sadyk Muhammad Yusuf"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.25928
+  lng: 69.18644
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6466250605 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "islom nuri"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "Kizil Ğunça 4-ötiş köçasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30995
+  lng: 69.19980
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/185633742 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

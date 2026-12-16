@@ -1,0 +1,11 @@
+name: "Bookstore"
+city: toshkent
+category: "savdo/kitob"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28939
+  lng: 69.18074
+description: "Uçtepadagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12670785784 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

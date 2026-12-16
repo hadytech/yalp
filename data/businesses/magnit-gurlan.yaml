@@ -1,0 +1,10 @@
+name: "Magnit"
+city: xorazm
+category: "savdo/supermarket"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84314
+  lng: 60.39327
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799157435 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

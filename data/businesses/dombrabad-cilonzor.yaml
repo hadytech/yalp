@@ -1,0 +1,11 @@
+name: "Dombrabad"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26246
+  lng: 69.20922
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204584 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

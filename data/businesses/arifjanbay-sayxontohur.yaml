@@ -1,0 +1,11 @@
+name: "Arifjanbay"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31723
+  lng: 69.25102
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/790949485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

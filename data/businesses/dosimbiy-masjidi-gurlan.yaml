@@ -1,0 +1,11 @@
+name: "Dösimbiy masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.92609
+  lng: 60.29733
+description: "Gurlandagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11870842262 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

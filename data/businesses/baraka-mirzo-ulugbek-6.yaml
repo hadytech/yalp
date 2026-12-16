@@ -1,0 +1,10 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: mirzo-ulugbek
+address: "36/2, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33639
+  lng: 69.37732
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1065518540 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

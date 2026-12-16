@@ -1,0 +1,11 @@
+name: "Abdurahmon ibn Avf jomeʼ masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30519
+  lng: 69.40324
+description: "Yaşnoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/201091560 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

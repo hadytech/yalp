@@ -1,0 +1,11 @@
+name: "Urgenç"
+city: xorazm
+category: "transport/vokzal"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53650
+  lng: 60.63215
+description: "Urganç şahridagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1585865853 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

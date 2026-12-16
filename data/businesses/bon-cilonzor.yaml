@@ -1,0 +1,12 @@
+name: "Bon!"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28115
+  lng: 69.20105
+phones: ["+998 95 144 00 54"]
+website: "http://www.abnmbgroup.com"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11036911870 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

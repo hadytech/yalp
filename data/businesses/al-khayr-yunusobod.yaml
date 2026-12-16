@@ -1,0 +1,11 @@
+name: "al-Khayr"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yunusobod
+address: "Мирзаобод улица 74, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.38174
+  lng: 69.31599
+description: "Yunusoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/444571224 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Urganç xalqaro aeroporti"
+city: xorazm
+category: "transport/aeroport"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58109
+  lng: 60.64477
+description: "Urganç tumanidagi aeroport."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2233621 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

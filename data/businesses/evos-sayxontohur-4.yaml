@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: shayxontohur
+address: "Samarqand Darvoza köçasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31656
+  lng: 69.23089
+website: "https://evos.uz/"
+logo: evos-sayxontohur-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11830506695 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

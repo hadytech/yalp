@@ -11,6 +11,7 @@ export default defineEventHandler((event) => {
     { loc: '/tumanlar', priority: '0.6' },
     { loc: '/metro', priority: '0.7' },
     { loc: '/yol', priority: '0.6' },
+    { loc: '/yonalishlar', priority: '0.5' },
     ...catalog.cities.filter((c) => !c.default).map((c) => ({ loc: `/${c.slug}/tumanlar`, priority: '0.6' })),
     // Each non-default city's own home page (the default city is '/').
     ...catalog.cities.filter((c) => !c.default).map((c) => ({ loc: `/${c.slug}`, priority: '0.9' })),

@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: olmazor
+address: "Taraqqiyot köçasi 7a, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35386
+  lng: 69.23462
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7146788485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

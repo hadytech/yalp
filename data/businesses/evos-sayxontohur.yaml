@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: shayxontohur
+address: "Kiçik Halqa yöli, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.34272
+  lng: 69.26498
+website: "https://www.instagram.com/evosuzbekistan/"
+logo: evos-sayxontohur.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4519420891 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

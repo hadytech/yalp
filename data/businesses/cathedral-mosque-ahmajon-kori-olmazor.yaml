@@ -1,0 +1,11 @@
+name: "Cathedral Mosque AHMAJON KORI"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36031
+  lng: 69.19442
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204553 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

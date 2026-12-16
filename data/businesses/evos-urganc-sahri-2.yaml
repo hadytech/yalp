@@ -1,0 +1,12 @@
+name: "Evos"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56002
+  lng: 60.60721
+website: "https://evos.uz/"
+logo: evos-urganc-sahri-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876702385 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

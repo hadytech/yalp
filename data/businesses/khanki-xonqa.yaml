@@ -1,0 +1,11 @@
+name: "Khanki"
+city: xorazm
+category: "transport/vokzal"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46631
+  lng: 60.77076
+description: "Xonqadagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9104373406 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

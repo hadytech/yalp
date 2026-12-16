@@ -1,0 +1,11 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: uchtepa
+address: "Sögalli ota köçasi 19-Б, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.26662
+  lng: 69.15869
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6380077386 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

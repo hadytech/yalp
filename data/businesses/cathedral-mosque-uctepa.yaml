@@ -1,0 +1,11 @@
+name: "Cathedral Mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29024
+  lng: 69.18384
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6647731085 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

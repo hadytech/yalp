@@ -1,0 +1,11 @@
+name: "Islamabad"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Sağbon köçasi 244, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34824
+  lng: 69.22875
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/466841435 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

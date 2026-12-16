@@ -1,0 +1,11 @@
+name: "Qöyliq-ota"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirobod
+address: "Qöyliq ota 1-tor köçasi 21/1, Mirobod tumani, Toşkent"
+location:
+  lat: 41.23890
+  lng: 69.32189
+description: "Miroboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/85641234 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

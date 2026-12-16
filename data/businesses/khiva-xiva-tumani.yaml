@@ -1,0 +1,11 @@
+name: "Khiva"
+city: xorazm
+category: "transport/vokzal"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37715
+  lng: 60.37660
+description: "Xiva tumanidagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5793725055 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

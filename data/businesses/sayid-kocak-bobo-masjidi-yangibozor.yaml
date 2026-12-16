@@ -1,0 +1,11 @@
+name: "\"Sayid Köçak Bobo\" masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.77389
+  lng: 60.50794
+description: "Yangibozordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1289722691 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

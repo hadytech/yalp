@@ -1,0 +1,12 @@
+name: "Bon!"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27949
+  lng: 69.24753
+phones: ["+998 71 280 51 16"]
+website: "http://www.abnmbgroup.com"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4141391289 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

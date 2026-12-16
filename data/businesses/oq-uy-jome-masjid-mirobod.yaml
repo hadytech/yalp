@@ -1,0 +1,11 @@
+name: "Oq uy jome masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirobod
+address: "Fayzobod 4-berk köçasi 25/1, Mirobod tumani, Toşkent"
+location:
+  lat: 41.25867
+  lng: 69.31682
+description: "Miroboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/581501764 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

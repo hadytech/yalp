@@ -1,0 +1,11 @@
+name: "Macmillan"
+city: toshkent
+category: "savdo/kitob"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32724
+  lng: 69.29006
+description: "Yunusoboddagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5012465529 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

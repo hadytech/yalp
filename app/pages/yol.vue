@@ -165,6 +165,7 @@ useHead({
     </template>
 
     <p class="mt-6 text-xs leading-relaxed text-muted">{{ t('yol.note') }}</p>
+    <p class="mt-3 text-sm"><NuxtLink to="/yonalishlar" class="text-accent hover:underline">{{ t('routes.title') }} ›</NuxtLink></p>
     <p class="mt-3 text-sm"><NuxtLink to="/metro" class="text-accent hover:underline">{{ t('metro.all') }} ›</NuxtLink></p>
   </div>
 </template>

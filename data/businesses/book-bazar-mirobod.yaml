@@ -1,0 +1,11 @@
+name: "Book Bazar"
+city: toshkent
+category: "savdo/kitob"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.30686
+  lng: 69.26833
+description: "Miroboddagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5566771024 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

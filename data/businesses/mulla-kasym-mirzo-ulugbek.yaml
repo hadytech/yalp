@@ -1,0 +1,11 @@
+name: "Mulla Kasym"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Чуст улица 96/1, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33097
+  lng: 69.33442
+description: "Mirzo Uluğbekdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/446799041 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

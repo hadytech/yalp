@@ -1,0 +1,11 @@
+name: "MOSQUE"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Дурбека улица, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31809
+  lng: 69.17465
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/569829599 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

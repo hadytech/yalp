@@ -1,0 +1,11 @@
+name: "jomʼe masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.53214
+  lng: 60.33722
+description: "Qöşköpirdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/5138907 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

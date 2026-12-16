@@ -1,0 +1,10 @@
+name: "Carrefour"
+city: toshkent
+category: "savdo/supermarket"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28132
+  lng: 69.20122
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5573603421 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

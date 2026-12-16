@@ -1,0 +1,11 @@
+name: "Cathedral Mosque Şokh Abad"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66399
+  lng: 60.27596
+description: "Şovotdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/676875216 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: yunusobod
+address: "Şahriston köçasi 71, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35119
+  lng: 69.27874
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/964937945 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

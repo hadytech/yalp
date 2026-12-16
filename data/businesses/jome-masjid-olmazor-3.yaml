@@ -1,0 +1,11 @@
+name: "jomʼe masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36274
+  lng: 69.22496
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204550 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

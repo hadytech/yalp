@@ -54,6 +54,12 @@ export const SYNONYMS: Record<string, string[]> = {
     'masjid', 'madrasa', 'tarixiy joy', 'eski şahar', 'old city',
   ],
   'transport/metro': ['метро', 'станция метро', 'subway', 'metro', 'underground', 'tube', 'metropoliten', 'bekat', 'station'],
+  'diqqatga-sazovor/masjid': ['мечеть', 'масжид', 'mosque', 'masjid', 'jome', 'jome masjidi'],
+  'talim/kutubxona': ['библиотека', 'kutubxona', 'library'],
+  'savdo/kitob': ['книжный', 'книги', 'kitob', 'bookshop', 'bookstore', 'books'],
+  'savdo/supermarket': ['супермаркет', 'магазин', 'supermarket', 'market', 'grocery', 'oziq-ovqat'],
+  'transport/vokzal': ['вокзал', 'станция', 'temir yol', 'railway station', 'train station', 'vokzal'],
+  'transport/aeroport': ['аэропорт', 'airport', 'aeroport', 'samolyot'],
   'diqqatga-sazovor/muzey': ['музей', 'museum', 'muzey', 'exhibition', 'выставка'],
   'diqqatga-sazovor/teatr': [
     'театр', 'theatre', 'theater', 'opera', 'опера', 'балет', 'balet', 'teatr',

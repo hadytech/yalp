@@ -1,0 +1,12 @@
+name: "Chopar Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Buyuk Ipak Yöli köçasi, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32726
+  lng: 69.33948
+phones: ["+998 71 205 11 11"]
+website: "https://choparpizza.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4853741922 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

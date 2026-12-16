@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Farğona Yöli, Mirobod tumani, Toşkent"
+location:
+  lat: 41.25287
+  lng: 69.32177
+website: "https://evos.uz/"
+logo: evos-mirobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4108310793 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

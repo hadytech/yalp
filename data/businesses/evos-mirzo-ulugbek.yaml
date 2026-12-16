@@ -1,0 +1,13 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Muhammad Yusuf köçasi, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31520
+  lng: 69.32815
+phones: ["+998 98 121 78 44"]
+website: "https://www.evos.uz/"
+logo: evos-mirzo-ulugbek.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1852630323 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

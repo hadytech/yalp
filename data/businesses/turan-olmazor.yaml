@@ -1,0 +1,11 @@
+name: "Turan"
+city: toshkent
+category: "talim/kutubxona"
+district: olmazor
+address: "Zarqaynar köça 6/10, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33003
+  lng: 69.24353
+description: "Olmazordagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1054674521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

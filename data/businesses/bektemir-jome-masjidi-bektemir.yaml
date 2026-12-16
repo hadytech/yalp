@@ -1,0 +1,11 @@
+name: "Bektemir jomeʼ masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.21656
+  lng: 69.33377
+description: "Bektemirdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7138478815 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

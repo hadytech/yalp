@@ -1,0 +1,11 @@
+name: "Tukhtabay"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Çiqişma köça 5, Olmazor tumani, Toşkent"
+location:
+  lat: 41.32956
+  lng: 69.23358
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/20277699 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

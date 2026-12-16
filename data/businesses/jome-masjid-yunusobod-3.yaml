@@ -1,0 +1,11 @@
+name: "jomʼe masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.38047
+  lng: 69.29178
+description: "Yunusoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137247924 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

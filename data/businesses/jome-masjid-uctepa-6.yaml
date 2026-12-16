@@ -1,0 +1,11 @@
+name: "jomʼe masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.30369
+  lng: 69.17052
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204573 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

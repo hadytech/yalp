@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: bektemir
+address: "Саховат улица, Bektemir tumani, Toşkent"
+location:
+  lat: 41.23271
+  lng: 69.33528
+website: "https://evos.uz/"
+logo: evos-bektemir-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11830444213 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,10 @@
+name: "Chopar Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31182
+  lng: 69.29380
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6565481186 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

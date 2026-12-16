@@ -1,0 +1,11 @@
+name: "Hazrat Imam Mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Zarqaynar köça 107/1, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33747
+  lng: 69.24126
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/19934455 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

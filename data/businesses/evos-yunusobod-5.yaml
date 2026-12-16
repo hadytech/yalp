@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yunusobod
+address: "Алайский базар проезд, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32004
+  lng: 69.28255
+website: "https://evos.uz/"
+logo: evos-yunusobod-5.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/628550466 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

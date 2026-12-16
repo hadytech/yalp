@@ -1,0 +1,11 @@
+name: "Masjid"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31584
+  lng: 61.09633
+description: "Hazoraspdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12174634927 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

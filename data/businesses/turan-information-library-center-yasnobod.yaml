@@ -1,0 +1,13 @@
+name: "Turan Information Library Center"
+city: toshkent
+category: "talim/kutubxona"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.25286
+  lng: 69.34499
+description: "Yaşnoboddagi kutubxona."
+phones: ["+998 71 280 13 62"]
+website: "http://turonlib.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4623058289 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

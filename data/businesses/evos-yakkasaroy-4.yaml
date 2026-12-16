@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yakkasaroy
+address: "Muqimiy köçasi 7/1, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27997
+  lng: 69.24164
+website: "https://evos.uz/"
+logo: evos-yakkasaroy-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11394594003 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

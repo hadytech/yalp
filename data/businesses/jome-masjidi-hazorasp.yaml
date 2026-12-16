@@ -1,0 +1,11 @@
+name: "Jome masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.29595
+  lng: 61.14063
+description: "Hazoraspdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/676830054 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

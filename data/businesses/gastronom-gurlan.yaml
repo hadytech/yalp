@@ -1,0 +1,11 @@
+name: "Gastronom"
+city: xorazm
+category: "savdo/kitob"
+district: gurlan
+address: "P.Mahmud köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.84068
+  lng: 60.39562
+description: "Gurlandagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762204915 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

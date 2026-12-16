@@ -1,0 +1,10 @@
+name: "Czech Coffee, Ice Cream & BBQ"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30454
+  lng: 69.24539
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9692769899 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

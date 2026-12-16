@@ -1,0 +1,12 @@
+name: "Taşkent International Airport"
+city: toshkent
+category: "transport/aeroport"
+district: sergeli
+address: "Sodiqjon Tolipov köçasi 13, Sergeli tumani, Toşkent"
+location:
+  lat: 41.26002
+  lng: 69.27980
+description: "Sergelidagi aeroport."
+website: "https://tashkent-airport.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/12345328 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

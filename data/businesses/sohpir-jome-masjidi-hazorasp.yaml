@@ -1,0 +1,11 @@
+name: "Şohpir jome masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31063
+  lng: 61.10086
+description: "Hazoraspdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12176995612 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

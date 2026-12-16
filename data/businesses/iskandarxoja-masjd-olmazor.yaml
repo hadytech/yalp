@@ -1,0 +1,11 @@
+name: "Iskandarxöja masjd"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Ahmad Doniş köçasi, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34550
+  lng: 69.25819
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/151215061 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

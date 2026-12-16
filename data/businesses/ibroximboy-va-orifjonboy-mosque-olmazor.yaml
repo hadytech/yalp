@@ -1,0 +1,11 @@
+name: "Ibroximboy va Orifjonboy mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Hurriyat köça 25, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33891
+  lng: 69.22759
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/968139005 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,10 @@
+name: "Oqtepa Lavash"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24507
+  lng: 69.30971
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13898907831 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

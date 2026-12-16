@@ -1,0 +1,12 @@
+name: "MaxWay"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36348
+  lng: 69.28860
+phones: ["+998 71 200 54 00"]
+website: "https://www.maxway.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4233994089 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

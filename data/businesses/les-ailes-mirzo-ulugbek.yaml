@@ -1,0 +1,12 @@
+name: "Les Ailes"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Buyuk Ipak Yöli köçasi, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32757
+  lng: 69.33763
+phones: ["+998 71 200 42 42"]
+website: "https://lesailes.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5677482321 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Cathedral Mosque Goib ota"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58136
+  lng: 60.62365
+description: "Urganç tumanidagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6335614701 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

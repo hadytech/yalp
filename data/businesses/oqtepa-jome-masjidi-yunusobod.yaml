@@ -1,0 +1,11 @@
+name: "Oqtepa Jome Masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36383
+  lng: 69.31745
+description: "Yunusoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137247922 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

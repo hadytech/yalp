@@ -1,0 +1,12 @@
+name: "Oqtepa Lavash"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.23925
+  lng: 69.32865
+phones: ["+998 78 150 00 30"]
+website: "https://oqtepalavash.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10243989175 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

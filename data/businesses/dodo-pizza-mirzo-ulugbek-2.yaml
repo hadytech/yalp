@@ -1,0 +1,12 @@
+name: "Dodo Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Qori Niyoziy köçasi 61, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32413
+  lng: 69.29813
+phones: ["+998 78 113 65 67"]
+website: "https://dodopizza.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14188684102 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

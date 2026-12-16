@@ -1,0 +1,11 @@
+name: "Cathedral Mosque SAFABAY ATA"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33399
+  lng: 69.22687
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204552 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

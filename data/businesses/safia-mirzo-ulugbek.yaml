@@ -1,0 +1,13 @@
+name: "Safia"
+city: toshkent
+category: "ovqatlanish/kafe"
+district: mirzo-ulugbek
+address: "1, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31642
+  lng: 69.29019
+phones: ["+998 78 113 40 40"]
+website: "https://safiabakery.uz"
+logo: safia-mirzo-ulugbek.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14381906098 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

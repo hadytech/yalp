@@ -1,0 +1,13 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36196
+  lng: 69.19493
+phones: ["+998 71 200 12 47"]
+website: "https://barakamarket.uz"
+logo: baraka-olmazor-6.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11107467979 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

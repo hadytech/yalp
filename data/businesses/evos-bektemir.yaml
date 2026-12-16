@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: bektemir
+address: "Husan Boyqaro köçasi, Bektemir tumani, Toşkent"
+location:
+  lat: 41.25503
+  lng: 69.37455
+website: "https://evos.uz/"
+logo: evos-bektemir.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11830444212 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

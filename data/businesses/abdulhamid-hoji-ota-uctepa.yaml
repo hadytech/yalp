@@ -1,0 +1,11 @@
+name: "Abdulhamid hoji ota"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.32337
+  lng: 69.16325
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5265774652 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

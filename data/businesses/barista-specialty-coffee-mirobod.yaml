@@ -1,0 +1,10 @@
+name: "BARISTA specialty coffee"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "Turkiston köçasi 7, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29089
+  lng: 69.28636
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13897949101 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

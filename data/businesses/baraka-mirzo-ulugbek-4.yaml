@@ -1,0 +1,13 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32026
+  lng: 69.32682
+phones: ["+998 71 200 12 47"]
+website: "https://barakamarket.uz"
+logo: baraka-mirzo-ulugbek-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11107467965 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

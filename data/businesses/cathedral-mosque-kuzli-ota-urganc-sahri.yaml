@@ -1,0 +1,11 @@
+name: "Cathedral Mosque Kuzli ota"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55415
+  lng: 60.60898
+description: "Urganç şahridagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/517808166 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

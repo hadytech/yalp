@@ -1,0 +1,10 @@
+name: "Happiness Coffee"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30360
+  lng: 69.24619
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10694833458 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

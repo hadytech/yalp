@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: yashnobod
+address: "Алишеробод Достлик, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.33512
+  lng: 69.40701
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4449226489 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

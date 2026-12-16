@@ -1,0 +1,11 @@
+name: "Books•a•million"
+city: toshkent
+category: "savdo/kitob"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30364
+  lng: 69.24633
+description: "Çilonzordagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10693337617 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

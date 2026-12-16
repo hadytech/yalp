@@ -194,6 +194,7 @@ export default defineNuxtConfig({
         '/tumanlar',
         '/metro',
         '/yol',
+        '/yonalishlar',
         ...cityRoutes.map((r) => `${r}/tumanlar`),
         ...landingRoutes,
         ...districtRoutes,

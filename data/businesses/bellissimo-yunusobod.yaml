@@ -1,0 +1,13 @@
+name: "Bellissimo"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36699
+  lng: 69.29108
+phones: ["+998 71 203 66 66"]
+website: "https://bellissimo.uz/"
+logo: bellissimo-yunusobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10715870722 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

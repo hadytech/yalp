@@ -1,0 +1,11 @@
+name: "Dodo Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Said Baraka köçasi 16б, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29591
+  lng: 69.28046
+website: "https://dodopizza.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5856493985 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

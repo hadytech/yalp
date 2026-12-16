@@ -1,0 +1,11 @@
+name: "Ismatullo khoji mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33975
+  lng: 69.23589
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10598583041 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

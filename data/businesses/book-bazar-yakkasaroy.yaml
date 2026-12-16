@@ -1,0 +1,11 @@
+name: "Book Bazar"
+city: toshkent
+category: "savdo/kitob"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.30562
+  lng: 69.26765
+description: "Yakkasaroydagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5566771023 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

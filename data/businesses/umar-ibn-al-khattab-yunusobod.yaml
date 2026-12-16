@@ -1,0 +1,11 @@
+name: "Umar ibn al-Khattab"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35011
+  lng: 69.26907
+description: "Yunusoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137247921 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

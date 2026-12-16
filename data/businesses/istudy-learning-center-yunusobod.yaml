@@ -1,0 +1,11 @@
+name: "iStudy Learning Center"
+city: toshkent
+category: "savdo/kitob"
+district: yunusobod
+address: "Amir Temur şoh köçasi 100, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.33835
+  lng: 69.28575
+description: "Yunusoboddagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4118586089 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

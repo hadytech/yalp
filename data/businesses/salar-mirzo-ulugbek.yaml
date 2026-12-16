@@ -1,0 +1,11 @@
+name: "Salar"
+city: toshkent
+category: "transport/vokzal"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32292
+  lng: 69.31372
+description: "Mirzo Uluğbekdagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2205021829 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

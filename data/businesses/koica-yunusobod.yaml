@@ -1,0 +1,11 @@
+name: "Koica"
+city: toshkent
+category: "talim/kutubxona"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.34044
+  lng: 69.29107
+description: "Yunusoboddagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4382698690 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,10 @@
+name: "Dodo Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Buyuk Ipak Yöli köçasi 123, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32761
+  lng: 69.33789
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3670353624 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

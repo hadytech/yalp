@@ -1,0 +1,12 @@
+name: "Oqtepa Lavash"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56736
+  lng: 60.61534
+phones: ["+998 78 150 00 30"]
+website: "https://oqtepalavash.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13070699749 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

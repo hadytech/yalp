@@ -1,0 +1,11 @@
+name: "Közi Ojizlar"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Lutfiy köçasi 50/5, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29106
+  lng: 69.19740
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1159585097 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

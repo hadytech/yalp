@@ -1,0 +1,11 @@
+name: "jomʼe masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.33634
+  lng: 60.92834
+description: "Boğotdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6341816228 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Makro"
+city: toshkent
+category: "savdo/supermarket"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27616
+  lng: 69.25827
+website: "https://makromarket.uz/"
+logo: makro-yakkasaroy-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10954191407 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

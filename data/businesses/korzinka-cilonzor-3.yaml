@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: chilonzor
+address: "Sögalli ota köçasi, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26214
+  lng: 69.16472
+phones: ["+998 78 140 14 14"]
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5643126321 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

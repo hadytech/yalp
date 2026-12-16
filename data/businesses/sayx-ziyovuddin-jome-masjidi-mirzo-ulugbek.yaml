@@ -1,0 +1,11 @@
+name: "Şayx Ziyovuddin jomʼe masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Temur Malik köçasi 15, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34778
+  lng: 69.35947
+description: "Mirzo Uluğbekdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204528 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

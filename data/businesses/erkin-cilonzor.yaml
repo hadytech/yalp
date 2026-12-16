@@ -1,0 +1,11 @@
+name: "Erkin"
+city: toshkent
+category: "transport/vokzal"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.22698
+  lng: 69.17853
+description: "Çilonzordagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2197208283 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

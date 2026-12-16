@@ -1,0 +1,11 @@
+name: "Muyi Mubarak Madrasah"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Qorasaroy köçasi 107/2, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33706
+  lng: 69.24032
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/141617154 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Coffee Moose"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: yashnobod
+address: "Istiqbol köçasi 45a, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30231
+  lng: 69.28876
+phones: ["+998 94 421 82 22"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9759558817 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

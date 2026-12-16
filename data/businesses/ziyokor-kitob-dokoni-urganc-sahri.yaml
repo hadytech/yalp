@@ -1,0 +1,11 @@
+name: "Ziyokor kitob dökoni"
+city: xorazm
+category: "savdo/kitob"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55313
+  lng: 60.62671
+description: "Urganç şahridagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11883465435 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

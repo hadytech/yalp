@@ -1,0 +1,11 @@
+name: "XAMZA MASJID"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.69268
+  lng: 60.50706
+description: "Yangibozordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1328763455 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

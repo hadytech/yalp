@@ -1,0 +1,11 @@
+name: "Kitob Olami"
+city: toshkent
+category: "savdo/kitob"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31482
+  lng: 69.28893
+description: "Mirzo Uluğbekdagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4210189781 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

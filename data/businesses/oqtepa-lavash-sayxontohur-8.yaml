@@ -1,0 +1,12 @@
+name: "Oqtepa Lavash"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32256
+  lng: 69.23855
+phones: ["+998 78 150 00 30"]
+website: "https://oqtepalavash.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13070573306 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

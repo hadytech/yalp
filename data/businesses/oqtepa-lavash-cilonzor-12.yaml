@@ -1,0 +1,10 @@
+name: "Oqtepa Lavash"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30430
+  lng: 69.24520
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12925753649 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: olmazor
+address: "Farobiy köçasi 364/1, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34831
+  lng: 69.19785
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8660626304 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

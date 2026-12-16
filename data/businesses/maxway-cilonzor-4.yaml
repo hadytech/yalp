@@ -1,0 +1,11 @@
+name: "MaxWay"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.31122
+  lng: 69.24354
+website: "https://maxway.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13042472500 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

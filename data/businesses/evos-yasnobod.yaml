@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yashnobod
+address: "Aviasozlar köçasi, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29056
+  lng: 69.34302
+website: "https://evos.uz/"
+logo: evos-yasnobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11830377529 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.22366
+  lng: 69.22105
+phones: ["+998 78 140 14 14"]
+website: "https://instagram.com/korzinkauz;https://korzinka.uz;https://www.youtube.com/channel/UCTlK86ffEvRSangeKlZ8pzQ/featured"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10207315110 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

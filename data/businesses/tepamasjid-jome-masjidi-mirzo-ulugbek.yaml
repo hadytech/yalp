@@ -1,0 +1,12 @@
+name: "Tepamasjid jome masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Tepamasjid köçasi 2a, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34303
+  lng: 69.33584
+description: "Mirzo Uluğbekdagi masjid."
+phones: ["+998 71 262 01 64"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1211186618 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

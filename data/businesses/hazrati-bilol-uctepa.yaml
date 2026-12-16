@@ -1,0 +1,11 @@
+name: "Hazrati Bilol"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28677
+  lng: 69.16284
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13782291195 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

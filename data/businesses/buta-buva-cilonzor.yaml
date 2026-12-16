@@ -1,0 +1,11 @@
+name: "Buta-Buva"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "4/1, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.24046
+  lng: 69.17161
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/174942890 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

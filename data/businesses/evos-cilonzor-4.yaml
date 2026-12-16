@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: chilonzor
+address: "Гулистан улица, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26337
+  lng: 69.16167
+website: "https://evos.uz/"
+logo: evos-cilonzor-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11371652789 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

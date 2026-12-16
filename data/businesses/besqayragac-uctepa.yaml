@@ -1,0 +1,11 @@
+name: "Beşqayragaç"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Quruvçi 7-ötiş köçasi, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.30817
+  lng: 69.16604
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4947764621 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

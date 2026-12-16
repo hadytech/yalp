@@ -1,0 +1,11 @@
+name: "Pitnak"
+city: xorazm
+category: "transport/vokzal"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21571
+  lng: 61.30838
+description: "Tuproqqalʼadagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672310957 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

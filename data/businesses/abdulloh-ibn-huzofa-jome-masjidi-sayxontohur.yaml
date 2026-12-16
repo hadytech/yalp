@@ -1,0 +1,11 @@
+name: "Abdulloh ibn Huzofa jomʼe masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "32, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33168
+  lng: 69.17572
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4683189491 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Costa Coffee"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30750
+  lng: 69.28398
+phones: ["+998 78 129 77 00"]
+website: "https://costacoffee.2gis.biz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11828398803 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

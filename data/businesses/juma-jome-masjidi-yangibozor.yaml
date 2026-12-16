@@ -1,0 +1,11 @@
+name: "Juma jomʼe masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71594
+  lng: 60.52796
+description: "Yangibozordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989840512 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

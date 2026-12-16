@@ -4,5 +4,6 @@ district: olmazor
 address: "Kiçik Halqa Yöli köçasi 17, Toşkent"
 phones: ["+998 71 246 80 51"]
 website: "https://turin.uz"
+logo: turin-polytechnic-university-in-tashkent.webp
 status: draft
 note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."

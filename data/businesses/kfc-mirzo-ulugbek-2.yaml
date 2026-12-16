@@ -1,0 +1,13 @@
+name: "KFC"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31196
+  lng: 69.28998
+phones: ["+998 78 129 70 00"]
+website: "https://kfc.com.uz"
+logo: kfc-mirzo-ulugbek-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10805355027 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

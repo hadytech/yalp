@@ -1,0 +1,11 @@
+name: "Oltinxontora Masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Tokzor 2nd passage 17, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26508
+  lng: 69.19561
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/968696966 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Quranboy ota jomʼe masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.61080
+  lng: 60.65312
+description: "Urganç tumanidagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043429468 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Sergeli"
+city: toshkent
+category: "transport/vokzal"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.20410
+  lng: 69.24678
+description: "Yangihayotdagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2206373339 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

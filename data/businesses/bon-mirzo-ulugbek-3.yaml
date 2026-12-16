@@ -1,0 +1,12 @@
+name: "Bon!"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35370
+  lng: 69.35279
+phones: ["+998 95 144 00 54"]
+website: "http://www.abnmbgroup.com"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11036911868 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

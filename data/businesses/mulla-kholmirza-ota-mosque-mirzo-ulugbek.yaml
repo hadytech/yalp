@@ -1,0 +1,11 @@
+name: "Mulla Kholmirza Ota Mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Gulsara köçasi 15, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33745
+  lng: 69.36605
+description: "Mirzo Uluğbekdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1586839291 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

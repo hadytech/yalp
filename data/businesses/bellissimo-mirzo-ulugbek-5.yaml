@@ -1,0 +1,12 @@
+name: "Bellissimo"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31504
+  lng: 69.32903
+website: "https://bellissimo.uz"
+logo: bellissimo-mirzo-ulugbek-5.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12520120601 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

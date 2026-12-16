@@ -1,0 +1,11 @@
+name: "Cathedral Mosque Akhunbaba"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55586
+  lng: 60.64175
+description: "Urganç şahridagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/11324154 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."
