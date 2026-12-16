@@ -638,6 +638,43 @@ Categories like barber shops are deliberately empty: there is no public
 record to seed them from, and inventing entries would be worse than an
 empty category.
 
+## Rate limits
+
+Two layers, for two different jobs.
+
+**Daily caps on writing** (`server/utils/ratelimit.ts`, counted in Postgres):
+reviews, reports, submissions, ownership requests and magic links, per author
+and per network. Exact, they survive a cold start, and they are what stops
+spam over a day.
+
+**A per-minute limit on every request that reaches the server**
+(`server/middleware/ratelimit.ts`, rules in `lib/ratelimit-core.ts`): all of
+`/api`, plus `/sitemap.xml` and `/robots.txt`. A token bucket per client per
+kind of endpoint:
+
+| class | per minute | endpoints |
+| --- | --- | --- |
+| sensitive | 6 | `/api/auth/request` (sends email), `/api/admin/session` (the admin token) |
+| resolve-link | 10 | `/api/resolve-link` (fetches a URL the caller chose) |
+| weather | 30 | `/api/weather` (reaches a third party when the cache is cold) |
+| write | 20 | every POST/PUT/PATCH/DELETE, `/api/owner/*`, admin writes |
+| db-read | 90 | reviews, business, ratings, `/api/auth/me` |
+| read | 120 | facets, list, time, locale |
+| default | 60 | the sitemap, robots.txt, and any route nobody classified |
+
+A route nobody classified is limited, never free. A refused request gets
+`429` with `Retry-After`; every answer carries `X-RateLimit-Limit`,
+`-Remaining` and `-Reset`. The client is a daily pseudonym of its address
+(`lib/privacy.ts`) — the address is not stored or logged.
+
+The buckets live in memory, so on a serverless host the limit is per running
+instance: a burst from one client is stopped, one spread across many instances
+gets somewhat more than the figure above. That is deliberate. A shared counter
+would put a database or cache write on every request, which costs more than
+the abuse it prevents; the exact limits are the daily caps. A request with no
+address (the build prerendering) and a genuine loopback connection with no
+proxy header (a developer's machine, the CI browser tests) are not counted.
+
 ## Reviews
 
 Five stars, a written review, and up/down votes on each review. Everything

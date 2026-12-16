@@ -41,6 +41,8 @@ async function share() {
 const where = ref<Where>({})
 const near = ref<{ s: string; n: string; d: number }[]>([])
 const outside = computed(() => !inUzbekistan(props.point))
+/** Whether the nearby search has run: before that, say nothing rather than "nothing near". */
+const settled = ref(false)
 watchEffect(async () => {
   const p = props.point
   if (!import.meta.client) return
@@ -48,6 +50,7 @@ watchEffect(async () => {
   where.value = b ? whereIs(p, b.regions, b.districts) : {}
   const city = p.lat > 40.9 && p.lat < 42.3 && p.lng < 61.7 ? 'xorazm' : 'toshkent'
   const pts = await $fetch<PlacePoint[]>(asset(`geo/places-${city}.json`)).catch(() => [] as PlacePoint[])
+  settled.value = true
   near.value = pts.map((x) => ({ s: x.s, n: x.n, d: km(p, { lat: x.la, lng: x.lo }) })).filter((x) => x.d <= 1.5).sort((a, b2) => a.d - b2.d).slice(0, 5)
 })
 const place = computed(() => {
@@ -66,8 +69,8 @@ void name
       <div class="min-w-0 flex-1">
         <p class="font-semibold">{{ label || t('loc.here') }}</p>
         <p class="tabular-nums text-muted">{{ coords }}</p>
-        <p v-if="outside" class="mt-0.5 text-muted">{{ t('loc.outside') }}</p>
-        <p v-else-if="place" class="mt-0.5">{{ place }}</p>
+        <!-- The line is always there, so the answer arriving does not move what is below. -->
+        <p class="mt-0.5 min-h-6" :class="outside ? 'text-muted' : ''">{{ outside ? t('loc.outside') : place }}</p>
       </div>
     </div>
 
@@ -95,7 +98,8 @@ void name
       <Icon3d name="car" :size="18" />{{ t('loc.directions') }} ›
     </NuxtLink>
 
-    <div class="mt-3 border-t border-line pt-2">
+    <!-- Room for five rows from the start: the list fills in after the page has loaded, and must not push the page down. -->
+    <div class="mt-3 min-h-[9.5rem] border-t border-line pt-2">
       <p class="font-medium">{{ t('loc.near') }}</p>
       <ul v-if="near.length" class="mt-1 space-y-0.5">
         <li v-for="x in near" :key="x.s" class="flex justify-between gap-3">
@@ -103,7 +107,7 @@ void name
           <span class="shrink-0 tabular-nums text-muted">{{ dist(x.d) }}</span>
         </li>
       </ul>
-      <p v-else class="text-muted">{{ t('loc.noneNear') }}</p>
+      <p v-else-if="settled" class="text-muted">{{ t('loc.noneNear') }}</p>
     </div>
   </section>
 </template>

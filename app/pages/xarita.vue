@@ -57,15 +57,32 @@ const view = computed(() => {
   }
 })
 
-function submit() {
+const busy = ref(false)
+async function submit() {
   const r = parseLocation(text.value)
   if (r.ok) {
     error.value = ''
     set(r.point, '')
     nextTick(() => mapRef.value?.focus(r.point, r.zoom ?? 15))
-  } else {
-    error.value = r.reason === 'short-link' ? t('loc.errShort') : r.reason === 'out-of-range' ? t('loc.errRange') : t('loc.errNone')
+    return
   }
+  if (r.reason === 'short-link') {
+    // A short link holds no coordinates: our server follows it (to map hosts only, see api/resolve-link) and reads where it ends up.
+    const url = /https?:\/\/\S+/.exec(text.value)?.[0] ?? text.value.trim()
+    busy.value = true
+    try {
+      const res = await $fetch<{ ok: boolean; coords?: { lat: number; lng: number }; name?: string }>('/api/resolve-link', { method: 'POST', body: { url } })
+      if (res.ok && res.coords) {
+        error.value = ''
+        set(res.coords, res.name ?? '')
+        nextTick(() => mapRef.value?.focus(res.coords!, 15))
+        return
+      }
+    } catch { /* fall through to the explanation */ } finally { busy.value = false }
+    error.value = t('loc.errShort')
+    return
+  }
+  error.value = r.reason === 'out-of-range' ? t('loc.errRange') : t('loc.errNone')
 }
 function set(p: Point, name: string) {
   point.value = p; label.value = name
