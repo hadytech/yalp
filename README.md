@@ -519,6 +519,49 @@ Moderation is `hidden_at` on a review, or `blocked_at` on an account to
 hide everything it wrote at once. Both are reversible; neither deletes
 anything.
 
+### Reporting a review
+
+Every review that is not yours has a **Şikoyat** button: pick a reason
+(spam, abusive, fake, personal details, other), add a note if you like.
+No account needed — the reporter is the same account-or-cookie identity
+votes use, and one reader can flag one review once (a primary key, not a
+check in a handler).
+
+**A flag is a request, not a verdict.** Nothing is hidden because of how
+many arrive: auto-hiding at *N* flags would give anyone with a few
+cookies a button that deletes a competitor's reviews, which is the abuse
+this exists to reduce. Flags land in the maintainer queue at `/tekshiruv`,
+most-flagged first, with every reason and note. A maintainer either
+**hides** the review (sets `hidden_at`, closes its reports, one
+transaction) or **leaves it up** (closes them as dismissed). Reporting
+your own review is refused — delete is for that. Throttled per reader
+(20/day) and per network pseudonym (60/day), so the queue cannot be
+buried.
+
+### Owners and replies
+
+Under the reviews: **Bu sizning biznesingizmi?** An account (email link,
+as above) sends a short proof — a phone that matches the listing, a
+Telegram handle, the business's own site — which only the maintainer
+sees, together with the address. **A maintainer approves from
+`/tekshiruv`**; it is deliberately not self-service, because "anyone can
+become the owner of a competitor and answer its reviews in the owner's
+voice" is worse than having no replies.
+
+An approved owner gets **Javob yoziş** under each review of *that* place
+(the server looks the claim up from the review's own business, never from
+a field the client sends) — one reply per review, editable, deletable,
+labelled *Egasi javobi* with the role they gave. A reply shows only while
+its author still holds an approved claim, so **revoking a claim silences
+their replies at once**, and approving again brings them back; nothing is
+deleted. A person may hold one live claim per place, and three requests
+waiting at a time. Claims and replies cover the YAML listings, like
+reviews do.
+
+Both features are additive tables in `db/schema.sql` (`review_reports`,
+`owner_claims`, `review_replies`) and apply themselves on first use, like
+the rest of the schema.
+
 ## Layout
 
 Three columns on a wide screen, one on a phone — a timeline rather than a
@@ -752,9 +795,9 @@ base-URL mismatch. Exits non-zero on any failure, so it can gate a deploy.
 - [x] **Reviews, ratings, votes** — built. Postgres behind Vercel
       functions, email magic-link login, one review per person per place.
       See *Reviews* below.
-- [ ] **Connect Vercel and Neon.** The code is deployed-ready and tested,
-      but no project or database exists yet — both are the account
-      owner's to create.
+- [x] **Vercel and Neon connected.** Every push to `main` deploys to
+      yalp.uz; the schema applies itself on first use. (Indexing is still
+      off — see the next items.)
 - [ ] Turn on `ANALYTICS` and `SITE_VERIFICATION` when the site goes
       live — the alphabet decision depends on ~8 weeks of query data, and
       that clock only starts once they are set.

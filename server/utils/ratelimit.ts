@@ -125,3 +125,53 @@ export async function checkSubmissionRate(submitterKey: string): Promise<void> {
     })
   }
 }
+
+/** Reports one person may file in a day. A reader flags a handful; a script flags hundreds. */
+const REPORTS_PER_REPORTER = 20
+/** Reports from one network in a day. Higher: one NAT is often a whole building. */
+const REPORTS_PER_NETWORK = 60
+
+/**
+ * Throttles flagging.
+ *
+ * A flag costs a maintainer's attention, which is the scarce thing here —
+ * so the limit protects the queue from being buried, not the database
+ * from being written to.
+ */
+export async function checkReportRate(reporter: string, writerKey: string): Promise<void> {
+  const sql = db()
+  const [row] = await sql<{ by_reporter: number; by_network: number }[]>`
+    select
+      count(*) filter (where reporter = ${reporter})      ::int as by_reporter,
+      count(*) filter (where writer_key = ${writerKey})   ::int as by_network
+      from review_reports
+     where created_at >= ${tashkentDayStart()}
+  `
+  if ((row?.by_reporter ?? 0) >= REPORTS_PER_REPORTER || (row?.by_network ?? 0) >= REPORTS_PER_NETWORK) {
+    throw createError({
+      statusCode: 429,
+      statusMessage: 'Bugunga yetarli şikoyat yuborildi. Ertaga davom eting.',
+    })
+  }
+}
+
+/** Ownership requests one account may have waiting at once. */
+const CLAIMS_PENDING_PER_USER = 3
+
+/**
+ * Throttles ownership requests. Each one is read by a person, so an
+ * account cannot queue up a pile of them.
+ */
+export async function checkClaimRate(userId: string): Promise<void> {
+  const sql = db()
+  const [row] = await sql<{ n: number }[]>`
+    select count(*)::int as n from owner_claims
+     where user_id = ${userId} and status = 'pending'
+  `
+  if ((row?.n ?? 0) >= CLAIMS_PENDING_PER_USER) {
+    throw createError({
+      statusCode: 429,
+      statusMessage: 'Avvalgi sörovlaringiz körib çiqilmagunça yangisini yubora olmaysiz.',
+    })
+  }
+}

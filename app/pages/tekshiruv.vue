@@ -85,6 +85,41 @@ async function decide(id: string, action: 'publish' | 'reject') {
 
 const lastPublished = ref('')
 
+/**
+ * Reports and ownership claims, worked from the same page.
+ *
+ * Both are decisions a person has to make, and both are cheap to make
+ * from a phone: read the review, tap hide or leave it. Nothing is ever
+ * deleted — hiding sets a timestamp, and a revoked owner's replies simply
+ * stop showing.
+ */
+const { data: mod, refresh: refreshMod } = await useFetch('/api/admin/moderation')
+watch(() => data.value?.admin, () => refreshMod())
+
+async function moderate(key: string, body: Record<string, unknown>) {
+  if (busy.value) return
+  busy.value = key
+  error.value = ''
+  try {
+    await $fetch('/api/admin/moderate', { method: 'POST', body })
+    await refreshMod()
+  } catch (err: unknown) {
+    error.value = (err as { data?: { statusMessage?: string } })?.data?.statusMessage
+      || 'Bajarilmadi.'
+  } finally {
+    busy.value = ''
+  }
+}
+
+const REASON_LABEL: Record<string, string> = {
+  spam: 'Spam yoki reklama',
+  offensive: 'Haqoratli yoki nomaqbul',
+  fake: 'Soxta yoki aloqasiz',
+  personal: 'Şaxsiy maʼlumot',
+  other: 'Boşqa',
+}
+
+
 const fmt = new Intl.DateTimeFormat('uz-UZ', {
   day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit',
 })
@@ -232,6 +267,95 @@ useHead({
           </div>
         </li>
       </ol>
+
+      <!-- Reports -->
+      <section class="mt-10" aria-labelledby="reports-h">
+        <h2 id="reports-h" class="text-xl font-bold">
+          Şikoyatlar
+          <span class="text-sm font-normal text-muted tabular-nums">{{ mod?.reports?.length ?? 0 }}</span>
+        </h2>
+        <p v-if="!mod?.reports?.length" class="mt-2 text-sm text-muted">Hammasi körib çiqilgan.</p>
+        <ol v-else class="mt-4 space-y-4">
+          <li v-for="rp in mod.reports" :key="rp.reviewId" class="rounded-soft border border-line p-4">
+            <div class="flex flex-wrap items-baseline gap-x-2">
+              <NuxtLink :to="`/b/${rp.slug}`" class="font-semibold underline">{{ rp.businessName }}</NuxtLink>
+              <StarRating :value="rp.rating" size="sm" />
+              <span class="text-sm text-muted">{{ rp.authorName }}</span>
+              <span class="ml-auto rounded-pill bg-accent-soft px-2 py-0.5 text-xs text-accent tabular-nums">
+                {{ rp.count }} ta şikoyat
+              </span>
+            </div>
+            <p class="mt-2 text-sm leading-relaxed whitespace-pre-line">{{ rp.body }}</p>
+            <p class="mt-2 text-xs text-muted">
+              {{ rp.reasons.map((x: string) => REASON_LABEL[x] ?? x).join(' · ') }}
+            </p>
+            <ul v-if="rp.notes.length" class="mt-1 list-disc pl-5 text-xs text-muted">
+              <li v-for="(n, i) in rp.notes" :key="i">{{ n }}</li>
+            </ul>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <button
+                :disabled="busy === rp.reviewId"
+                class="rounded-pill bg-accent px-5 py-2 font-medium text-accent-ink disabled:opacity-50"
+                @click="moderate(rp.reviewId, { kind: 'report', reviewId: rp.reviewId, action: 'hide' })"
+              >Şarhni yaşiriş</button>
+              <button
+                :disabled="busy === rp.reviewId"
+                class="rounded-pill border border-line px-5 py-2 text-muted hover:border-accent disabled:opacity-50"
+                @click="moderate(rp.reviewId, { kind: 'report', reviewId: rp.reviewId, action: 'dismiss' })"
+              >Qoldiriş</button>
+            </div>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Ownership claims -->
+      <section class="mt-10" aria-labelledby="claims-h">
+        <h2 id="claims-h" class="text-xl font-bold">
+          Egalik sörovlari
+          <span class="text-sm font-normal text-muted tabular-nums">{{ mod?.claims?.length ?? 0 }}</span>
+        </h2>
+        <p v-if="!mod?.claims?.length" class="mt-2 text-sm text-muted">Yangi sörov yöq.</p>
+        <ol v-else class="mt-4 space-y-4">
+          <li v-for="c in mod.claims" :key="c.id" class="rounded-soft border border-line p-4">
+            <div class="flex flex-wrap items-baseline gap-x-2">
+              <NuxtLink :to="`/b/${c.slug}`" class="font-semibold underline">{{ c.businessName }}</NuxtLink>
+              <span class="text-xs text-muted">{{ fmt.format(new Date(c.createdAt)) }}</span>
+            </div>
+            <dl class="mt-2 grid grid-cols-[auto_1fr] gap-x-3 gap-y-1 text-sm text-muted">
+              <dt>Kim</dt><dd>{{ c.name }} · <span class="break-all">{{ c.email }}</span></dd>
+              <template v-if="c.role"><dt>Lavozim</dt><dd>{{ c.role }}</dd></template>
+              <dt>Tasdiq</dt><dd class="whitespace-pre-line text-ink">{{ c.proof }}</dd>
+            </dl>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <button
+                :disabled="busy === c.id"
+                class="rounded-pill bg-accent px-5 py-2 font-medium text-accent-ink disabled:opacity-50"
+                @click="moderate(c.id, { kind: 'claim', id: c.id, action: 'approve' })"
+              >Tasdiqlaş</button>
+              <button
+                :disabled="busy === c.id"
+                class="rounded-pill border border-line px-5 py-2 text-muted hover:border-accent disabled:opacity-50"
+                @click="moderate(c.id, { kind: 'claim', id: c.id, action: 'reject' })"
+              >Rad etiş</button>
+            </div>
+          </li>
+        </ol>
+
+        <details v-if="mod?.owners?.length" class="mt-4 text-sm">
+          <summary class="cursor-pointer text-muted">Tasdiqlangan egalar ({{ mod.owners.length }})</summary>
+          <ul class="mt-2 space-y-2">
+            <li v-for="o in mod.owners" :key="o.id" class="flex flex-wrap items-center gap-2">
+              <NuxtLink :to="`/b/${o.slug}`" class="underline">{{ o.businessName }}</NuxtLink>
+              <span class="text-muted">{{ o.name }} · {{ o.email }}</span>
+              <button
+                :disabled="busy === o.id"
+                class="ml-auto rounded-pill border border-line px-3 py-1 text-xs text-muted hover:border-accent disabled:opacity-50"
+                @click="moderate(o.id, { kind: 'claim', id: o.id, action: 'revoke' })"
+              >Bekor qiliş</button>
+            </li>
+          </ul>
+        </details>
+      </section>
 
       <p class="mt-8 text-xs text-muted">
         Eʼlon qilingan joy darhol saytda körinadi. Keyinroq
