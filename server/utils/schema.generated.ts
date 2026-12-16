@@ -448,7 +448,29 @@ create table if not exists review_replies (
 );
 
 create index if not exists review_replies_user_idx on review_replies (user_id);
+
+-- ------------------------------------------------------------- rate limits
+--
+-- Request counters for the per-minute limit on the endpoints that can be
+-- abused (sending mail, the admin token, fetching URLs, every write). A
+-- serverless host runs many instances, so an in-memory counter on each lets
+-- a parallel burst through; this one is shared and exact.
+--
+-- \`k\` is a daily pseudonym of the caller's address (lib/privacy.ts), never
+-- the address. Rows older than a few minutes are useless and are deleted by
+-- the requests themselves. UNLOGGED: a crash may lose the counters, which
+-- merely forgives a minute; it is not worth the write-ahead log.
+
+create unlogged table if not exists rate_hits (
+  k       text   not null,
+  class   text   not null,
+  minute  bigint not null,
+  n       int    not null default 0,
+  primary key (k, class, minute)
+);
+
+create index if not exists rate_hits_minute_idx on rate_hits (minute);
 `
 
 /** SHA-256 of the SQL above, used to skip a migration that already ran. */
-export const SCHEMA_DIGEST = 'e701a986a8bb06774b0c40a65fb71f8b6093223620d3ed5c39ca57c81bbce536'
+export const SCHEMA_DIGEST = 'fb8b8c16680786f7c67a2f64a5714bfdaed2ac9d4c60da2e1856cf4f3b1f80bc'

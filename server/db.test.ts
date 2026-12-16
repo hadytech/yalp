@@ -680,3 +680,55 @@ run('schema', () => {
     })
   })
 })
+
+run('shared rate limit counters', () => {
+  let sql: postgres.Sql
+  beforeAll(async () => {
+    sql = postgres(url!, { max: 1, prepare: false, onnotice: () => {} })
+    await sql.unsafe(readFileSync('db/schema.sql', 'utf8'))
+  })
+  afterAll(async () => { await sql?.end() })
+  beforeEach(async () => { await sql`truncate rate_hits` })
+
+  const hit = async (k: string, cls: string, minute: number) => {
+    const [r] = await sql<{ n: number }[]>`
+      insert into rate_hits (k, class, minute, n) values (${k}, ${cls}, ${minute}, 1)
+      on conflict (k, class, minute) do update set n = rate_hits.n + 1
+      returning n`
+    return r!.n
+  }
+
+  it('counts one client in one window, exactly, under concurrency', async () => {
+    // Fifty callers at once, as fifty serverless instances would be: no update may be lost.
+    const sql2 = postgres(url!, { max: 10, prepare: false, onnotice: () => {} })
+    try {
+      const ns = await Promise.all(Array.from({ length: 50 }, async () => {
+        const [r] = await sql2<{ n: number }[]>`
+          insert into rate_hits (k, class, minute, n) values ('a', 'write', 1000, 1)
+          on conflict (k, class, minute) do update set n = rate_hits.n + 1 returning n`
+        return r!.n
+      }))
+      expect([...ns].sort((x, y) => x - y)).toEqual(Array.from({ length: 50 }, (_, i) => i + 1))
+    } finally { await sql2.end() }
+  })
+
+  it('keeps clients, classes and minutes apart', async () => {
+    expect(await hit('a', 'write', 1)).toBe(1)
+    expect(await hit('a', 'write', 1)).toBe(2)
+    expect(await hit('b', 'write', 1)).toBe(1)        // another client
+    expect(await hit('a', 'sensitive', 1)).toBe(1)    // another class
+    expect(await hit('a', 'write', 2)).toBe(1)        // the next minute starts again
+  })
+
+  it('old rows can be cleared by minute', async () => {
+    await hit('a', 'write', 1); await hit('a', 'write', 100)
+    await sql`delete from rate_hits where minute < ${50}`
+    const rows = await sql<{ minute: string }[]>`select minute from rate_hits`
+    expect(rows.map((r) => Number(r.minute))).toEqual([100])
+  })
+
+  it('the schema applies twice without error (it is run on every cold start)', async () => {
+    await sql.unsafe(readFileSync('db/schema.sql', 'utf8'))
+    await sql.unsafe(readFileSync('db/schema.sql', 'utf8'))
+  })
+})

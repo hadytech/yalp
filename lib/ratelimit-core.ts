@@ -23,6 +23,8 @@ export interface Policy {
   name: string
   /** Requests per minute a client may sustain; also the burst size. */
   perMinute: number
+  /** Also counted in the shared store (exact across instances). For the endpoints worth the database round trip. */
+  shared?: boolean
 }
 
 /** Cheap reads of data the site already ships. */
@@ -32,11 +34,11 @@ const DB_READ: Policy = { name: 'db-read', perMinute: 90 }
 /** The weather proxy: cached, but it reaches a third party when the cache is cold. */
 const WEATHER: Policy = { name: 'weather', perMinute: 30 }
 /** Anything that writes. The daily caps are the real limit; this stops bursts. */
-const WRITE: Policy = { name: 'write', perMinute: 20 }
+const WRITE: Policy = { name: 'write', perMinute: 20, shared: true }
 /** Fetches a URL the caller chose: the most abusable endpoint here. */
-const RESOLVE: Policy = { name: 'resolve-link', perMinute: 10 }
+const RESOLVE: Policy = { name: 'resolve-link', perMinute: 10, shared: true }
 /** Sending an email, or guessing the admin token. */
-const SENSITIVE: Policy = { name: 'sensitive', perMinute: 6 }
+const SENSITIVE: Policy = { name: 'sensitive', perMinute: 6, shared: true }
 /** Everything else: the sitemap, robots.txt, anything added later and forgotten here. */
 const DEFAULT: Policy = { name: 'default', perMinute: 60 }
 
