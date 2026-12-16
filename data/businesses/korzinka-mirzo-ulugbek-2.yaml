@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33214
+  lng: 69.36353
+phones: ["+998 78 140 14 14"]
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4253911591 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

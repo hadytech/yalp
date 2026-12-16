@@ -1,0 +1,14 @@
+name: "Yakkasaray"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yakkasaroy
+address: "Yakkasaroy köçasi 5, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.26648
+  lng: 69.22839
+description: "Yakkasaroydagi masjid."
+phones: ["+998 71 250 54 09"]
+website: "https://masjid.uz/toshkent-v/toshkent-sh/yakkasaroy-tumani/216-yakkasaroy.html"
+logo: yakkasaray-yakkasaroy.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/387466101 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

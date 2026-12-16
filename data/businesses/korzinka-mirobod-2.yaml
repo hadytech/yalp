@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: mirobod
+address: "Sariköl köçasi 13A, Mirobod tumani, Toşkent"
+location:
+  lat: 41.27730
+  lng: 69.28727
+phones: ["+998 78 140 14 14"]
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6358688985 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

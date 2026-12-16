@@ -1,0 +1,11 @@
+name: "ZANGI - OTA jome masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31354
+  lng: 69.22577
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4683194592 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Boqireşon jome masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32646
+  lng: 61.08741
+description: "Hazoraspdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6337964265 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

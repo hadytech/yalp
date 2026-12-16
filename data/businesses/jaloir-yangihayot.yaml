@@ -1,0 +1,11 @@
+name: "Jaloir"
+city: toshkent
+category: "transport/vokzal"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.17657
+  lng: 69.26034
+description: "Yangihayotdagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1212935883 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

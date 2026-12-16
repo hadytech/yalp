@@ -1,0 +1,11 @@
+name: "449 km"
+city: xorazm
+category: "transport/vokzal"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.78024
+  lng: 60.12532
+description: "Şovotdagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12201416058 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

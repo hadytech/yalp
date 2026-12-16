@@ -1,0 +1,11 @@
+name: "jomʼe masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: bektemir
+address: "Bektemir şoh köçasi 56, Bektemir tumani, Toşkent"
+location:
+  lat: 41.22843
+  lng: 69.33501
+description: "Bektemirdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1446312149 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

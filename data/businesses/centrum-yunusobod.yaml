@@ -1,0 +1,11 @@
+name: "CENTRUM"
+city: toshkent
+category: "savdo/kitob"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.33447
+  lng: 69.28422
+description: "Yunusoboddagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4642395889 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

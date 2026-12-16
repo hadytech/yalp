@@ -1,0 +1,12 @@
+name: "Oqtepa Lavash"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27250
+  lng: 69.30826
+phones: ["+998 78 150 00 30"]
+website: "https://oqtepalavash.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11027819866 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

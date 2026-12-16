@@ -1,0 +1,11 @@
+name: "Abu Bakir Qafol şoşe"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.37928
+  lng: 69.21915
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/189733799 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

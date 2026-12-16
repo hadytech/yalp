@@ -1,0 +1,11 @@
+name: "Jami"
+city: toshkent
+category: "transport/vokzal"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35964
+  lng: 69.26542
+description: "Yunusoboddagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1214675519 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

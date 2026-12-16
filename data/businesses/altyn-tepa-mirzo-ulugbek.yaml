@@ -1,0 +1,11 @@
+name: "Altyn tepa"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32772
+  lng: 69.35148
+description: "Mirzo Uluğbekdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/190376949 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

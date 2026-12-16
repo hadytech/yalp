@@ -54,6 +54,8 @@
       name: Til markazlari
     - slug: maktab
       name: Maktablar
+    - slug: kutubxona
+      name: Kutubxonalar
 
 - slug: savdo
   name: Savdo
@@ -67,6 +69,10 @@
       name: Savdo markazlari
     - slug: texnika
       name: Maişiy texnika
+    - slug: kitob
+      name: Kitob dökonlari
+    - slug: supermarket
+      name: Supermarketlar
 
 # Toşkentning maşhur joylari. Bu kategoriya boşqalaridan farq qiladi:
 # bu yerdagilar biznes emas, şahar belgilaridir — ularning manzili va
@@ -86,6 +92,8 @@
       name: Maydon va boğlar
     - slug: manzara
       name: Manzarali joylar
+    - slug: masjid
+      name: Masjidlar
 
 # Jamoat transporti. Metro bekatlari joy sifatida: xaritada körinadi, şahar
 # yöl xaritasida (/metro) va "qanday borış" bölimida ishlatiladi.
@@ -95,3 +103,7 @@
   children:
     - slug: metro
       name: Metro bekatlari
+    - slug: vokzal
+      name: Temir yöl vokzallari
+    - slug: aeroport
+      name: Aeroportlar

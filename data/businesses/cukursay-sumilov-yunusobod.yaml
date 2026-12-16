@@ -1,0 +1,11 @@
+name: "Çukursay (Şumilov)"
+city: toshkent
+category: "transport/vokzal"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37556
+  lng: 69.24548
+description: "Yunusoboddagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2203073383 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Sabitkhan Hoji"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor 1-ötiş köçasi 19, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29168
+  lng: 69.23098
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/387466102 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

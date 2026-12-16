@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27857
+  lng: 69.18592
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10159941733 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

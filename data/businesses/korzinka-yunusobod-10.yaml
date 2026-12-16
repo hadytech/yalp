@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35554
+  lng: 69.33402
+phones: ["+998 78 140 14 14"]
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9749261008 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

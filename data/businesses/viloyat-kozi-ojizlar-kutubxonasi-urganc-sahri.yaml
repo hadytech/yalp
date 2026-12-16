@@ -1,0 +1,11 @@
+name: "Viloyat közi ojizlar kutubxonasi"
+city: xorazm
+category: "talim/kutubxona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55982
+  lng: 60.61393
+description: "Urganç şahridagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876977501 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

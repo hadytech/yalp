@@ -1,0 +1,11 @@
+name: "JIDU Kutubxona"
+city: toshkent
+category: "talim/kutubxona"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32336
+  lng: 69.31888
+description: "Mirzo Uluğbekdagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/87761130 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

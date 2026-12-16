@@ -1,0 +1,11 @@
+name: "Kok"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "Kök masjid köçasi 1, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31828
+  lng: 69.23830
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/152789954 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

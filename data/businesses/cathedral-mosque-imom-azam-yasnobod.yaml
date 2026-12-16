@@ -1,0 +1,11 @@
+name: "Cathedral Mosque IMOM AZAM"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.25810
+  lng: 69.32741
+description: "Yaşnoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4644532889 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

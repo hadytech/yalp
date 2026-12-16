@@ -1,0 +1,12 @@
+name: "books"
+city: toshkent
+category: "savdo/kitob"
+district: mirobod
+address: "Buyuk Turon köçasi 73, Mirobod tumani, Toşkent"
+location:
+  lat: 41.30730
+  lng: 69.26852
+description: "Miroboddagi kitob dökoni."
+phones: ["+998 90 931 91 81"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4464567794 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Aziz Ota"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Somoniy köçasi 56, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29808
+  lng: 69.16515
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/589832467 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yunusobod
+address: "Amir Temur şoh köçasi, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36455
+  lng: 69.28664
+website: "https://evos.uz/"
+logo: evos-yunusobod-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11830444217 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

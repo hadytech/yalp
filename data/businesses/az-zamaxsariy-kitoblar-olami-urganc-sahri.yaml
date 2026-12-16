@@ -1,0 +1,12 @@
+name: "Az Zamaxşariy kitoblar olami"
+city: xorazm
+category: "savdo/kitob"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56014
+  lng: 60.61605
+description: "Urganç şahridagi kitob dökoni."
+phones: ["+998 93 747 77 74"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6417827489 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

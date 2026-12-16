@@ -1,0 +1,11 @@
+name: "Gurlan"
+city: xorazm
+category: "transport/vokzal"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.90028
+  lng: 60.30615
+description: "Gurlandagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13190564919 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

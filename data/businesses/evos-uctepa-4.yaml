@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: uchtepa
+address: "Lutfiy köçasi, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27323
+  lng: 69.16979
+website: "https://evos.uz/"
+logo: evos-uctepa-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11836560533 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

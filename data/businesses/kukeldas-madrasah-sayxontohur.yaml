@@ -1,0 +1,11 @@
+name: "Kukeldaş Madrasah"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "Navoiy şoh köçasi 46, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32341
+  lng: 69.23627
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2324986 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

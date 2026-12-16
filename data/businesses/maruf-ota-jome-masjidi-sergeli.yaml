@@ -1,0 +1,11 @@
+name: "Maʼruf ota jomʼe masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: sergeli
+address: "Çoştepa 1-ötiş köçasi 3A, Sergeli tumani, Toşkent"
+location:
+  lat: 41.24472
+  lng: 69.20393
+description: "Sergelidagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/474532394 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

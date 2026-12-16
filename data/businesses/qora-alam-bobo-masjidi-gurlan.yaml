@@ -1,0 +1,11 @@
+name: "Qora alam bobo masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85143
+  lng: 60.38037
+description: "Gurlandagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866526553 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

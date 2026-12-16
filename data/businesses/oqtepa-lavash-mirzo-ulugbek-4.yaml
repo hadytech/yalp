@@ -1,0 +1,12 @@
+name: "Oqtepa Lavash"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35483
+  lng: 69.36863
+phones: ["+998 78 150 00 30"]
+website: "https://oqtepalavash.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11545864640 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

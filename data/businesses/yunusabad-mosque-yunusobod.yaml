@@ -1,0 +1,12 @@
+name: "Yunusabad mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35749
+  lng: 69.29122
+description: "Yunusoboddagi masjid."
+website: "http://masjidlar.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1856998295 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

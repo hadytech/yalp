@@ -1,0 +1,12 @@
+name: "Makro"
+city: toshkent
+category: "savdo/supermarket"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31860
+  lng: 69.35705
+website: "https://makromarket.uz/"
+logo: makro-mirzo-ulugbek-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8097657418 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Munavvar qori masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "Алока улица, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33209
+  lng: 69.21151
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/594620485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

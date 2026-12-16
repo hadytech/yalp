@@ -1,0 +1,11 @@
+name: "Çaştepa"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çorboğ 2-ötiş köçasi 14/1, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.23704
+  lng: 69.18819
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/171849776 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

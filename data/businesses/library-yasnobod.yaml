@@ -1,0 +1,11 @@
+name: "Library"
+city: toshkent
+category: "talim/kutubxona"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.32781
+  lng: 69.42871
+description: "Yaşnoboddagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1031957084 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

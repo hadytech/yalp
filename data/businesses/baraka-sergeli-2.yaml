@@ -1,0 +1,13 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.21743
+  lng: 69.24362
+phones: ["+998 71 200 12 47"]
+website: "https://barakamarket.uz"
+logo: baraka-sergeli-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5560946721 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

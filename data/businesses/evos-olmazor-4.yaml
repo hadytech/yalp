@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35673
+  lng: 69.22722
+website: "https://evos.uz/"
+logo: evos-olmazor-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11830444219 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

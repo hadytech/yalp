@@ -1,0 +1,11 @@
+name: "Nasyrkhan"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.25718
+  lng: 69.20058
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204581 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

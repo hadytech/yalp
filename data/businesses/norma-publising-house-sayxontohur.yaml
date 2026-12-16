@@ -1,0 +1,11 @@
+name: "\"Norma\" Publişing House"
+city: toshkent
+category: "savdo/kitob"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32175
+  lng: 69.25501
+description: "Şayxontohurdagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2901106105 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

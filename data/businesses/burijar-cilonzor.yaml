@@ -1,0 +1,12 @@
+name: "Burijar"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Al-Xorazmiy köçasi 63, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26383
+  lng: 69.18766
+description: "Çilonzordagi masjid."
+website: "http://vakillik.uz/2015/06/30/burizhar-zhome-maszhidi/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/110906325 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

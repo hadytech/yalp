@@ -1,0 +1,11 @@
+name: "Abu Saxiy mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Bunyodkor şoh köçasi 156Б, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.24823
+  lng: 69.16550
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/836477619 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

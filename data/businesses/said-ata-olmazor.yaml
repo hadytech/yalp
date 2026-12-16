@@ -1,0 +1,11 @@
+name: "Said Ata"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Maxamat Urozboeva 2a/3, Olmazor tumani, Toşkent"
+location:
+  lat: 41.36493
+  lng: 69.21774
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/394541601 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Cathedral Mosque Mirza Yusuf"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yunusobod
+address: "Bogişamol köçasi, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.33976
+  lng: 69.29225
+description: "Yunusoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/535736318 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

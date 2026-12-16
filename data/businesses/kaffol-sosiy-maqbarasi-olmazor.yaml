@@ -1,0 +1,11 @@
+name: "Kaffol Şoşiy maqbarasi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Zarqaynar 18-çi berk köça 49, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33818
+  lng: 69.23808
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/141624570 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

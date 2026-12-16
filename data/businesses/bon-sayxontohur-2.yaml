@@ -1,0 +1,12 @@
+name: "Bon!"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.34267
+  lng: 69.20525
+phones: ["+998 95 142 11 10"]
+website: "http://www.abnmbgroup.com"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11036911871 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Vaqqos ota jomʼe masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.30441
+  lng: 69.14871
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5774821426 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

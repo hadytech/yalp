@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24568
+  lng: 69.30187
+website: "https://evos.uz/"
+logo: evos-mirobod-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1554552414 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

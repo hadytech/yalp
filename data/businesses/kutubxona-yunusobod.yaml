@@ -1,0 +1,12 @@
+name: "Kutubxona"
+city: toshkent
+category: "talim/kutubxona"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32376
+  lng: 69.28287
+description: "Yunusoboddagi kutubxona."
+website: "https://tfi.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4588489492 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

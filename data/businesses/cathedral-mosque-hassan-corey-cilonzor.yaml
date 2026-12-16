@@ -1,0 +1,11 @@
+name: "Cathedral Mosque Hassan Corey"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29596
+  lng: 69.20315
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6647621672 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

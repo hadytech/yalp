@@ -1,0 +1,10 @@
+name: "Coffeetto"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28797
+  lng: 69.25201
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10693337614 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

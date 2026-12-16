@@ -1,0 +1,10 @@
+name: "Dodo Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29006
+  lng: 69.22525
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12895342964 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Töqay tepa jomeʼ masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yashnobod
+address: "Döstlik köçasi 15, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.33146
+  lng: 69.41884
+description: "Yaşnoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/201526473 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Islam-ata"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.27710
+  lng: 69.30930
+description: "Yaşnoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/6768036 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

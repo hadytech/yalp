@@ -1,0 +1,10 @@
+name: "CoffeeMilk"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.30347
+  lng: 69.28703
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3325223822 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

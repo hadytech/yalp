@@ -1,0 +1,11 @@
+name: "Avayxon Jomʼe masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31359
+  lng: 69.34381
+description: "Mirzo Uluğbekdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2394283334 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

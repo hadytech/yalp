@@ -1,0 +1,11 @@
+name: "BOUNTY COFFEE BAR"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27760
+  lng: 69.28699
+website: "https://sca.uz/bountycoffeebar.tashkent"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7024222385 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

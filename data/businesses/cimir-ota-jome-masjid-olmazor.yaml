@@ -1,0 +1,11 @@
+name: "\"Çimir ota\" jomʼe masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Toşkent halqa avtomobil yöli, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35041
+  lng: 69.16715
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204545 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

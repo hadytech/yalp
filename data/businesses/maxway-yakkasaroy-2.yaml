@@ -1,0 +1,12 @@
+name: "MaxWay"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29507
+  lng: 69.26806
+phones: ["+998 71 200 54 00"]
+website: "https://www.maxway.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9850624158 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

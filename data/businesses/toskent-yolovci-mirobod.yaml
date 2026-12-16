@@ -1,0 +1,11 @@
+name: "Toşkent-Yölovçi"
+city: toshkent
+category: "transport/vokzal"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29104
+  lng: 69.28731
+description: "Miroboddagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2204812766 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

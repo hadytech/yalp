@@ -1,0 +1,11 @@
+name: "Toşkent-Humo ((Vostoçny))"
+city: toshkent
+category: "transport/aeroport"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.31260
+  lng: 69.39299
+description: "Yaşnoboddagi aeroport."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/201100358 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

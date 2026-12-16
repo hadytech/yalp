@@ -1,0 +1,10 @@
+name: "Safia"
+city: toshkent
+category: "ovqatlanish/kafe"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.34233
+  lng: 69.26582
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11091332146 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Abd Allah ibn Masʼud"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27503
+  lng: 69.16911
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/173064093 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Community coffee bar"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "Taras Şevçenko köçasi, Mirobod tumani, Toşkent"
+location:
+  lat: 41.30120
+  lng: 69.27611
+phones: ["+998 33 370 03 33"]
+website: "https://cmnty.space"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11133421705 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

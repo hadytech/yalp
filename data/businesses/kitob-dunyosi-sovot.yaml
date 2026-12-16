@@ -1,0 +1,11 @@
+name: "Kitob Dunyosi"
+city: xorazm
+category: "savdo/kitob"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66120
+  lng: 60.27462
+description: "Şovotdagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025784261 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

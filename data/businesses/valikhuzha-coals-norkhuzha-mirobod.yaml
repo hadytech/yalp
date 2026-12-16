@@ -1,0 +1,11 @@
+name: "Valikhuzha coals Norkhuzha"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirobod
+address: "28, Mirobod tumani, Toşkent"
+location:
+  lat: 41.25585
+  lng: 69.30218
+description: "Miroboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13302385213 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

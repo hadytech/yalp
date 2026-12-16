@@ -1,0 +1,11 @@
+name: "Kutubxona"
+city: toshkent
+category: "talim/kutubxona"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28542
+  lng: 69.19337
+description: "Uçtepadagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9774088759 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

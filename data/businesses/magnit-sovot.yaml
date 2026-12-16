@@ -1,0 +1,10 @@
+name: "Magnit"
+city: xorazm
+category: "savdo/supermarket"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66325
+  lng: 60.26713
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5400839023 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

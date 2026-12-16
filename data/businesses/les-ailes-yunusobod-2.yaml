@@ -1,0 +1,11 @@
+name: "Les Ailes"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32814
+  lng: 69.27395
+website: "https://lesailes.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9041957076 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

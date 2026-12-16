@@ -1,0 +1,11 @@
+name: "Tukimaçi"
+city: toshkent
+category: "transport/vokzal"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.26534
+  lng: 69.24980
+description: "Yakkasaroydagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2197464147 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

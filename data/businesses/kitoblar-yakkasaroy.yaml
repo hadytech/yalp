@@ -1,0 +1,11 @@
+name: "Kitoblar"
+city: toshkent
+category: "savdo/kitob"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29037
+  lng: 69.25642
+description: "Yakkasaroydagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3668383471 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

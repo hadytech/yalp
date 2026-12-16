@@ -1,0 +1,14 @@
+name: "Alişer Navoiy nomli Özbekiston Milliy Kutubxonasi"
+city: toshkent
+category: "talim/kutubxona"
+district: yunusobod
+address: "Navoiy şoh köçasi 1, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.31709
+  lng: 69.27443
+description: "Yunusoboddagi kutubxona."
+phones: ["+998 71 232 83 94"]
+website: "https://www.natlib.uz/"
+logo: aliser-navoiy-nomli-ozbekiston-milliy-kutubxonasi-yunusobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/14662350 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

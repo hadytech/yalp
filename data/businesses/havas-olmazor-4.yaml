@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: olmazor
+address: "Уразбаева улица 46а, Olmazor tumani, Toşkent"
+location:
+  lat: 41.36779
+  lng: 69.21413
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7146811485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

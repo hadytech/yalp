@@ -1,0 +1,12 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yakkasaroy
+address: "Şota Rustaveli köçasi, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28964
+  lng: 69.25785
+website: "https://evos.uz/"
+logo: evos-yakkasaroy.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9695423417 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Viloyat Axbotot-kutubxona markazi"
+city: xorazm
+category: "talim/kutubxona"
+district: urganch-shahri
+address: "2Г, Urganç şahri, Xorazm"
+location:
+  lat: 41.54940
+  lng: 60.63540
+description: "Urganç şahridagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/173120350 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

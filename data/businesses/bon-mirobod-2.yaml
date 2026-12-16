@@ -1,0 +1,12 @@
+name: "Bon!"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "Fidokor köçasi 40, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29501
+  lng: 69.27160
+phones: ["+998 78 150 18 34"]
+website: "http://www.abnmbgroup.com"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4192222297 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Urgenç Airport"
+city: xorazm
+category: "transport/vokzal"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58370
+  lng: 60.63472
+description: "Urganç tumanidagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14110153095 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

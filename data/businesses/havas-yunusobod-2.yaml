@@ -1,0 +1,11 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: yunusobod
+address: "Уч Кахрамон улица, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37832
+  lng: 69.28302
+website: "http://havas.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9767824818 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

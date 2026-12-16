@@ -1,0 +1,11 @@
+name: "jomʼe masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31300
+  lng: 69.34388
+description: "Mirzo Uluğbekdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137204530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

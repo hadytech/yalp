@@ -1,0 +1,12 @@
+name: "Rakat"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yakkasaroy
+address: "Abdulla Avloni köçasi 20, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28999
+  lng: 69.24579
+description: "Yakkasaroydagi masjid."
+phones: ["+998 71 254 47 69"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/982206779 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

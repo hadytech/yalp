@@ -1,0 +1,11 @@
+name: "Pul Emas ata"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29024
+  lng: 69.33567
+description: "Yaşnoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7137247935 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

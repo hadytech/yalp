@@ -1,0 +1,11 @@
+name: "Nazar Xöja Bobo jome masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.59826
+  lng: 60.59411
+description: "Urganç tumanidagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874823146 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

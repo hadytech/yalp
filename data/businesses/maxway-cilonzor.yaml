@@ -1,0 +1,12 @@
+name: "MaxWay"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30436
+  lng: 69.24485
+phones: ["+998 71 200 54 00"]
+website: "https://www.maxway.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9692769900 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

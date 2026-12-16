@@ -1,0 +1,10 @@
+name: "Caffetruck Coffee"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.30823
+  lng: 69.29239
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12232047299 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

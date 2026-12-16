@@ -1,0 +1,11 @@
+name: "Chopar Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yunusobod
+address: "Çinobod köçasi, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35501
+  lng: 69.30477
+phones: ["+998 90 330 63 70"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8359983317 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "KFC"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29793
+  lng: 69.28026
+phones: ["+998 78 129 70 00"]
+website: "https://kfc.com.uz"
+logo: kfc-mirobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11668830502 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

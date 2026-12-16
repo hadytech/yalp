@@ -1,0 +1,14 @@
+name: "Hilol-Naşr"
+city: toshkent
+category: "savdo/kitob"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.25997
+  lng: 69.18912
+description: "Çilonzordagi kitob dökoni."
+phones: ["+998 71 217 59 99"]
+website: "https://hilolnashr.uz/"
+logo: hilol-nasr-cilonzor.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3739961807 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

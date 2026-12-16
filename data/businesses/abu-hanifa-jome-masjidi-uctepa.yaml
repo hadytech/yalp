@@ -1,0 +1,11 @@
+name: "Abu Hanifa jome masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28651
+  lng: 69.14128
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/474532390 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

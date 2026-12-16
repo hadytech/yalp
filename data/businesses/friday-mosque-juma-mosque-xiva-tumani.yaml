@@ -1,0 +1,11 @@
+name: "Friday Mosque (Juma Mosque)"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37751
+  lng: 60.35994
+description: "Xiva tumanidagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/185051424 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

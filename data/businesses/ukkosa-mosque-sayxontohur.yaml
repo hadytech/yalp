@@ -1,0 +1,11 @@
+name: "Ukkoşa mosque"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32050
+  lng: 69.23267
+description: "Şayxontohurdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/144057369 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

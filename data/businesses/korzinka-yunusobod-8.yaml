@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: yunusobod
+address: "Şarof Raşidov köçasi 71, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32620
+  lng: 69.27451
+phones: ["+998 78 140 14 14"]
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9749260998 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

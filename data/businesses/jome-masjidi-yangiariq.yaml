@@ -1,0 +1,11 @@
+name: "jomʼe masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.37158
+  lng: 60.60177
+description: "Yangiariqdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6341828146 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

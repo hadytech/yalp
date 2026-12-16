@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.27025
+  lng: 69.28026
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1917338756 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

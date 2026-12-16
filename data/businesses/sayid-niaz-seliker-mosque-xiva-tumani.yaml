@@ -1,0 +1,11 @@
+name: "Sayid Niaz Şeliker Mosque"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37684
+  lng: 60.36266
+description: "Xiva tumanidagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/13911901 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

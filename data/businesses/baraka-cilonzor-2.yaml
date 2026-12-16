@@ -1,0 +1,10 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28900
+  lng: 69.22766
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5609302770 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

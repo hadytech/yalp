@@ -1,0 +1,13 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: yashnobod
+address: "Quruvçilar köçasi 45, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.25708
+  lng: 69.34235
+phones: ["+998 71 205 95 95"]
+website: "https://havasfood.uz/"
+logo: havas-yasnobod-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13422227701 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

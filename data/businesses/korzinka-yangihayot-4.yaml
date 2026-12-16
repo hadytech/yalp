@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.21143
+  lng: 69.21471
+phones: ["+998 78 140 14 14"]
+website: "https://instagram.com/korzinkauz;https://korzinka.uz;https://www.youtube.com/channel/UCTlK86ffEvRSangeKlZ8pzQ/featured"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10207315102 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

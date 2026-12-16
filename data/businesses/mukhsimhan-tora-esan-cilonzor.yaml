@@ -1,0 +1,11 @@
+name: "Mukhsimhan Tora Eşan"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.25213
+  lng: 69.19919
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1184394293 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

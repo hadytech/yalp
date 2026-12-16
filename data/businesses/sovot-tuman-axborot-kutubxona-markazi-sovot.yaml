@@ -1,0 +1,11 @@
+name: "Şovot tuman Axborot kutubxona markazi"
+city: xorazm
+category: "talim/kutubxona"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65534
+  lng: 60.29244
+description: "Şovotdagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300035 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

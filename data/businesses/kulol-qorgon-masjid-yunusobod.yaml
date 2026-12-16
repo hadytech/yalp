@@ -1,0 +1,11 @@
+name: "Kulol qörğon masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yunusobod
+address: "Кулолкургон 5-й проезд 4/1, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.38050
+  lng: 69.29171
+description: "Yunusoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/243571770 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

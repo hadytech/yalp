@@ -1,0 +1,12 @@
+name: "Makro"
+city: toshkent
+category: "savdo/supermarket"
+district: shayxontohur
+address: "Nukus köçasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30723
+  lng: 69.20649
+website: "http://makromarket.uz/"
+logo: makro-sayxontohur-3.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6615577977 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

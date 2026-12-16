@@ -1,0 +1,11 @@
+name: "Kitoblar dunyosi"
+city: toshkent
+category: "savdo/kitob"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32293
+  lng: 69.29606
+description: "Mirzo Uluğbekdagi kitob dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13783958890 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "Makro"
+city: toshkent
+category: "savdo/supermarket"
+district: olmazor
+address: "Пересечение улиц Себзар и Нуравшон, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34017
+  lng: 69.25369
+phones: ["+998 71 205 12 05"]
+website: "https://makromarket.uz/"
+logo: makro-olmazor-3.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7924911985 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

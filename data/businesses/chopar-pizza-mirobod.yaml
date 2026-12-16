@@ -1,0 +1,10 @@
+name: "Chopar Pizza"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24997
+  lng: 69.30199
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9136836437 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

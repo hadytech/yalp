@@ -1,0 +1,11 @@
+name: "Les Ailes"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29809
+  lng: 69.24936
+website: "https://lesailes.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10690915793 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

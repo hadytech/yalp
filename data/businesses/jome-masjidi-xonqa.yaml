@@ -1,0 +1,11 @@
+name: "jomʼe masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48652
+  lng: 60.76766
+description: "Xonqadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6341933680 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.34840
+  lng: 69.23647
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10575982073 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

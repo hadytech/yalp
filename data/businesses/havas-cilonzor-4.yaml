@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: chilonzor
+address: "Gagarin köçasi 66, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28273
+  lng: 69.22569
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9669842170 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

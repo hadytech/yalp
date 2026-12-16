@@ -1,0 +1,11 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: yunusobod
+address: "Osiyo köçasi PHH000303057812, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32712
+  lng: 69.29025
+phones: ["+998 97 733 33 41"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13317658883 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

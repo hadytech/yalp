@@ -1,0 +1,12 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: chilonzor
+address: "Mehr köçasi 15, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28065
+  lng: 69.20420
+website: "http://sdelaynomer.uz"
+logo: havas-cilonzor.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4444300890 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

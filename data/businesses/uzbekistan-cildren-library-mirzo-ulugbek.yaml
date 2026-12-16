@@ -1,0 +1,14 @@
+name: "Uzbekistan Çildren Library"
+city: toshkent
+category: "talim/kutubxona"
+district: mirzo-ulugbek
+address: "Yaxyo Gulomov köçasi 47, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31223
+  lng: 69.28982
+description: "Mirzo Uluğbekdagi kutubxona."
+phones: ["+998 71 236 22 01"]
+website: "https://kitob.uz/"
+logo: uzbekistan-cildren-library-mirzo-ulugbek.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32082633 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Korzinka"
+city: toshkent
+category: "savdo/supermarket"
+district: olmazor
+address: "Себзар улица 52, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33655
+  lng: 69.25468
+phones: ["+998 78 140 14 14"]
+website: "https://korzinka.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13154436324 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

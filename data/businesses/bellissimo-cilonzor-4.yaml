@@ -1,0 +1,13 @@
+name: "Bellissimo"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27015
+  lng: 69.19134
+phones: ["+998 71 203 66 66"]
+website: "https://bellissimo.uz/"
+logo: bellissimo-cilonzor-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10715870727 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

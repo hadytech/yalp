@@ -1,0 +1,12 @@
+name: "Bon!"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.30534
+  lng: 69.27320
+phones: ["+998 71 256 34 04"]
+website: "http://www.abnmbgroup.com"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2664870801 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

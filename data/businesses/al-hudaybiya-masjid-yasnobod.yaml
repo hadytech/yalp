@@ -1,0 +1,11 @@
+name: "Al Hudaybiya masjid"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28954
+  lng: 69.35093
+description: "Yaşnoboddagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2011945499 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Tura buva"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: mirzo-ulugbek
+address: "Buyuk Ipak Yöli köçasi, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34983
+  lng: 69.37626
+description: "Mirzo Uluğbekdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/190376950 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

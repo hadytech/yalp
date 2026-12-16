@@ -1,0 +1,10 @@
+name: "Magnit"
+city: xorazm
+category: "savdo/supermarket"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21563
+  lng: 61.31145
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672333067 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

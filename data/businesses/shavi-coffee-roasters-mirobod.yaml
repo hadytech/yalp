@@ -1,0 +1,10 @@
+name: "Shavi Coffee Roasters"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.31054
+  lng: 69.26990
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14245307601 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

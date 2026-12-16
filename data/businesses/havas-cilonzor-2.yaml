@@ -1,0 +1,10 @@
+name: "Havas"
+city: toshkent
+category: "savdo/supermarket"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29776
+  lng: 69.20671
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4727301472 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

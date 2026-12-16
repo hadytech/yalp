@@ -1,0 +1,13 @@
+name: "KFC"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: chilonzor
+address: "Bobur köçasi 174/2, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30392
+  lng: 69.24649
+phones: ["+998 78 129 70 00"]
+website: "https://kfc.com.uz"
+logo: kfc-cilonzor-2.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9519468517 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

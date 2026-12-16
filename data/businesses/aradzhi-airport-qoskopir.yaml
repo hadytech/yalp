@@ -1,0 +1,11 @@
+name: "Aradzhi Airport"
+city: xorazm
+category: "transport/aeroport"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.50798
+  lng: 60.42180
+description: "Qöşköpirdagi aeroport."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1042091738 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

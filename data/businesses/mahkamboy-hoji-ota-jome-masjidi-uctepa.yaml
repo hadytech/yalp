@@ -1,0 +1,11 @@
+name: "Mahkamboy Hoji ota jome masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Oqşom köçasi 4a, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31925
+  lng: 69.16547
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/394001455 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

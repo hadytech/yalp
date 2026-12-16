@@ -1,0 +1,10 @@
+name: "Papa John's"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31691
+  lng: 69.25299
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11761701141 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

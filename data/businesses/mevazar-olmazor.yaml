@@ -1,0 +1,11 @@
+name: "Mevazar"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.34452
+  lng: 69.25196
+description: "Olmazordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4683194190 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

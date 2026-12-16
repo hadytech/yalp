@@ -1,0 +1,11 @@
+name: "Novza"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "13А, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29393
+  lng: 69.22687
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/33427229 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

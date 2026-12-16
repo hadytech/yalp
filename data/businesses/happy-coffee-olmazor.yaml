@@ -1,0 +1,10 @@
+name: "Happy coffee"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36380
+  lng: 69.20679
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10273084807 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

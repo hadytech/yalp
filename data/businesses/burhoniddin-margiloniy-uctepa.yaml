@@ -1,0 +1,11 @@
+name: "Burhoniddin Marğiloniy"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31529
+  lng: 69.16926
+description: "Uçtepadagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6185631085 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Nurhayot"
+city: toshkent
+category: "transport/vokzal"
+district: mirzo-ulugbek
+address: "Qodirdon köçasi 38, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.36478
+  lng: 69.38679
+description: "Mirzo Uluğbekdagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/2205078665 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

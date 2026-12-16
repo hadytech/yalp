@@ -1,0 +1,11 @@
+name: "Information and Resource Center"
+city: toshkent
+category: "talim/kutubxona"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32331
+  lng: 69.29591
+description: "Mirzo Uluğbekdagi kutubxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13783958891 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

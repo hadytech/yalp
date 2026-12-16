@@ -1,0 +1,11 @@
+name: "Muxammad Sayid ziyoratgohi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.35117
+  lng: 60.63666
+description: "Yangiariqdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1290044140 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

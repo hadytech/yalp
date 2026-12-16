@@ -1,0 +1,11 @@
+name: "Arab bobo masjidi"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.70094
+  lng: 60.28324
+description: "Şovotdagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12017165093 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

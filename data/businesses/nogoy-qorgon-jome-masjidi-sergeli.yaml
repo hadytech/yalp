@@ -1,0 +1,11 @@
+name: "Nöğoy qörğon jomʼe masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.24961
+  lng: 69.22188
+description: "Sergelidagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1771088936 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

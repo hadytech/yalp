@@ -1,0 +1,11 @@
+name: "Movlon bobo"
+city: xorazm
+category: "diqqatga-sazovor/masjid"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.78597
+  lng: 60.43936
+description: "Yangibozordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043288622 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

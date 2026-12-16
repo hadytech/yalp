@@ -1,0 +1,11 @@
+name: "Kazirabad"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor köçasi, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27747
+  lng: 69.21519
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/102381391 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "KFC"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36313
+  lng: 69.28774
+phones: ["+998 78 129 70 00"]
+website: "https://kfc.com.uz"
+logo: kfc-yunusobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11668830511 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

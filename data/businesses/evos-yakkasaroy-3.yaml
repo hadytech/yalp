@@ -1,0 +1,13 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: yakkasaroy
+address: "Bobur köçasi, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28552
+  lng: 69.25314
+phones: ["+998 71 203 55 55"]
+website: "https://evos.uz/"
+logo: evos-yakkasaroy-3.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10690960873 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

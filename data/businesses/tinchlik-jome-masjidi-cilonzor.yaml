@@ -1,0 +1,11 @@
+name: "TINCHLIK jome masjidi"
+city: toshkent
+category: "diqqatga-sazovor/masjid"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26472
+  lng: 69.17388
+description: "Çilonzordagi masjid."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4683193790 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

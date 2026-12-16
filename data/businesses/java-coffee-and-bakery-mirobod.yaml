@@ -1,0 +1,12 @@
+name: "Java Coffee and Bakery"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: mirobod
+address: "18, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29677
+  lng: 69.27444
+website: "https://www.instagram.com/_javacoffee_"
+logo: java-coffee-and-bakery-mirobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5594494721 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

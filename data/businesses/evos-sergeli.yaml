@@ -1,0 +1,13 @@
+name: "Evos"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: sergeli
+address: "Yangi Sergeli köçasi, Sergeli tumani, Toşkent"
+location:
+  lat: 41.22288
+  lng: 69.22151
+phones: ["+998 93 512 05 12"]
+website: "https://www.evos.uz/"
+logo: evos-sergeli.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5524415724 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

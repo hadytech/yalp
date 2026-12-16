@@ -1,0 +1,13 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33997
+  lng: 69.16549
+phones: ["+998 71 200 12 47"]
+website: "https://barakamarket.uz"
+logo: baraka-sayxontohur-3.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11237720328 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

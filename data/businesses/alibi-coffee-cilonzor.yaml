@@ -1,0 +1,10 @@
+name: "Alibi Coffee"
+city: toshkent
+category: "ovqatlanish/qahvaxona"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28914
+  lng: 69.22743
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5609302767 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

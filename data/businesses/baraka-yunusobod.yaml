@@ -1,0 +1,13 @@
+name: "Baraka"
+city: toshkent
+category: "savdo/supermarket"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37628
+  lng: 69.30239
+phones: ["+998 71 200 12 47"]
+website: "https://barakamarket.uz"
+logo: baraka-yunusobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4133133600 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

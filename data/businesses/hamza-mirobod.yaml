@@ -1,0 +1,11 @@
+name: "Hamza"
+city: toshkent
+category: "transport/vokzal"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.26747
+  lng: 69.30703
+description: "Miroboddagi temir yöl vokzali."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8321719332 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

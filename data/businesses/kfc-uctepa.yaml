@@ -1,0 +1,13 @@
+name: "KFC"
+city: toshkent
+category: "ovqatlanish/fast-food"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28588
+  lng: 69.18613
+phones: ["+998 78 129 70 00"]
+website: "https://kfc.com.uz"
+logo: kfc-uctepa.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9856427217 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."
