@@ -310,7 +310,7 @@ export default defineNuxtConfig({
       /** google-site-verification token, for Search Console. */
       siteVerification: process.env.NUXT_PUBLIC_SITE_VERIFICATION || '',
       /** Source repository. Update here if the repo is renamed. */
-      repoUrl: process.env.NUXT_PUBLIC_REPO_URL || 'https://github.com/hadytech/todo',
+      repoUrl: process.env.NUXT_PUBLIC_REPO_URL || 'https://github.com/hadytech/yalp',
       /**
        * Telegram account or channel that accepts place suggestions,
        * without the @.
