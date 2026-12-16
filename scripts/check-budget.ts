@@ -37,7 +37,7 @@ const gzipKb = (buf: Buffer | string) => gzipSync(buf).length / 1024
 /**
  * Maps a URL from the HTML back to a file on disk.
  *
- * Under a project-site base URL the page asks for "/todo/_nuxt/x.js"
+ * Under a project-site base URL the page asks for "/yalp/_nuxt/x.js"
  * while the file sits at "_nuxt/x.js", so leading segments are dropped
  * until something matches. Resolving only the literal path made every
  * page measure as 0 KB and still print "ok" — a budget gate that passes

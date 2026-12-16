@@ -16,7 +16,7 @@ useHead({
   }],
 })
 
-const REPO = 'https://github.com/hadytech/todo'
+const REPO = 'https://github.com/hadytech/yalp'
 </script>
 
 <template>
