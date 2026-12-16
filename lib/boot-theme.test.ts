@@ -91,6 +91,40 @@ describe('it never throws', () => {
     expect(['light', 'dark']).toContain(attrs['data-theme'])
   })
   it('is small enough to inline in every page', () => {
-    expect(BOOT_SCRIPT.length).toBeLessThan(1400)
+    expect(BOOT_SCRIPT.length).toBeLessThan(1800)
+  })
+})
+
+describe('language and direction before first paint', () => {
+  const noon = new Date('2026-07-01T12:00:00+05:00')
+  const storedLang = (l: string, at = noon.getTime()) => JSON.stringify({ l, at })
+  /** Like run(), but with the language key set too. */
+  function runLang(stored: string | null) {
+    const attrs: Record<string, string> = {}
+    const document = { documentElement: { setAttribute: (k: string, v: string) => { attrs[k] = v } } }
+    class FakeDate extends Date { constructor(...a: unknown[]) { super(...(a.length ? (a as [number]) : [noon.getTime()])) } }
+    new Function('document', 'location', 'localStorage', 'Date', BOOT_SCRIPT)(
+      document, { pathname: '/' }, { getItem: (k: string) => (k === 'yalp-lang' ? stored : null) }, FakeDate)
+    return attrs
+  }
+  it('an Arabic visitor gets right-to-left from the very first frame', () => {
+    const a = runLang(storedLang('ar'))
+    expect(a.lang).toBe('ar')
+    expect(a.dir).toBe('rtl')
+  })
+  it('an English visitor gets lang=en and stays left-to-right', () => {
+    const a = runLang(storedLang('en'))
+    expect(a.lang).toBe('en')
+    expect(a.dir).toBeUndefined()
+  })
+  it('nothing stored, or Uzbek, leaves the page as the server wrote it', () => {
+    for (const s of [null, storedLang('uz'), 'garbage', '{']) {
+      const a = runLang(s)
+      expect(a.lang, String(s)).toBeUndefined()
+      expect(a.dir, String(s)).toBeUndefined()
+    }
+  })
+  it('a stale answer (older than a day) is not trusted before paint', () => {
+    expect(runLang(storedLang('ar', noon.getTime() - 2 * 86_400_000)).dir).toBeUndefined()
   })
 })

@@ -330,7 +330,7 @@ useHead(() => {
              1 and 5 are very different places, and the mean hides that. -->
         <div v-if="data.count >= MIN_REVIEWS_FOR_AVERAGE" class="min-w-[9rem] flex-1 max-w-xs">
           <div v-for="n in [5, 4, 3, 2, 1]" :key="n" class="flex items-center gap-2 text-xs">
-            <span class="w-3 text-right tabular-nums text-muted">{{ n }}</span>
+            <span class="w-3 text-end tabular-nums text-muted">{{ n }}</span>
             <span class="h-1.5 flex-1 rounded-pill bg-raised overflow-hidden">
               <span
                 class="block h-full rounded-pill bg-accent"
@@ -486,7 +486,7 @@ useHead(() => {
             <button
               v-if="mine"
               type="button"
-              class="rounded-pill px-4 py-2 text-sm text-muted hover:text-accent ml-auto"
+              class="rounded-pill px-4 py-2 text-sm text-muted hover:text-accent ms-auto"
               @click="remove"
             >Öçiriş</button>
           </div>
@@ -559,10 +559,10 @@ useHead(() => {
 
             <!-- Flagging. Not offered on your own review: that is what
                  delete is for. -->
-            <span v-if="r.reported" class="ml-auto px-2.5 py-1 text-xs text-muted">Şikoyat yuborilgan</span>
+            <span v-if="r.reported" class="ms-auto px-2.5 py-1 text-xs text-muted">Şikoyat yuborilgan</span>
             <button
               v-else-if="!r.mine"
-              class="ml-auto rounded-pill px-2.5 py-1 text-xs text-muted hover:text-accent"
+              class="ms-auto rounded-pill px-2.5 py-1 text-xs text-muted hover:text-accent"
               @click="report.id === r.id ? (report.id = '') : startReport(r.id)"
             >Şikoyat</button>
           </div>
@@ -596,7 +596,7 @@ useHead(() => {
           </form>
 
           <!-- The owner's answer -->
-          <div v-if="r.reply" class="mt-3 border-l-2 border-accent pl-3">
+          <div v-if="r.reply" class="mt-3 border-s-2 border-accent ps-3">
             <p class="text-xs text-muted">
               <span class="font-medium text-ink">Egasi javobi</span>
               <span v-if="r.reply.role"> · {{ r.reply.role }}</span>

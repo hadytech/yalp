@@ -1,0 +1,10 @@
+name: "Turon metro bekati"
+category: "transport/metro"
+district: yangihayot
+address: "Halqa liniyasi, Yangihayot tumani, Toşkent"
+location:
+  lat: 41.21086
+  lng: 69.23465
+description: "Toşkent metropolitenining Halqa liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

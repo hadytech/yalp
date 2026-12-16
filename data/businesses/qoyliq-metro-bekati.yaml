@@ -1,0 +1,10 @@
+name: "Qöyliq metro bekati"
+category: "transport/metro"
+district: bektemir
+address: "Halqa liniyasi, Bektemir tumani, Toşkent"
+location:
+  lat: 41.23748
+  lng: 69.32750
+description: "Toşkent metropolitenining Halqa liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

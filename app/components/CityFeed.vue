@@ -14,6 +14,7 @@
 import { categoryPath } from '../../lib/browse'
 
 const props = defineProps<{ city?: string }>()
+const { t, name } = useI18n()
 
 // Eight rows, not the whole directory — see the limit in /api/list.
 const { data } = await useFetch('/api/list', {
@@ -86,7 +87,7 @@ const categoryHref = (slug: string) =>
       class="sticky top-14 lg:top-0 z-20 border-b border-line bg-canvas/85 px-4 py-3
              backdrop-blur"
     >
-      <h1 class="text-lg font-bold">Oqim</h1>
+      <h1 class="text-lg font-bold">{{ t('feed.title') }}</h1>
     </div>
 
     <CityTabs
@@ -109,12 +110,11 @@ const categoryHref = (slug: string) =>
       column, which reads as broken rather than new.
     -->
     <div v-if="!feed.length" class="border-b border-line px-4 py-8">
-      <h2 class="font-semibold">Maʼlumotnoma töldirilmoqda</h2>
+      <h2 class="font-semibold">{{ t('feed.fillingTitle') }}</h2>
       <p class="mt-1.5 text-muted text-pretty">
-        Hozirça tekşirilgan joy yöq.
+        {{ t('feed.fillingBody') }}
         <template v-if="data?.pending">
-          {{ data.pending }} ta joy nomi yozib qöyilgan — manzil, telefon va iş vaqti
-          tekşirilgaç, şu yerda paydo böladi.
+          {{ t('feed.pending', { n: data.pending }) }}
         </template>
       </p>
     </div>
@@ -125,12 +125,12 @@ const categoryHref = (slug: string) =>
       v-if="data?.total && data.total > feed.length"
       :to="{ path: '/qidiruv', query: { shahar: data?.city } }"
       class="block border-b border-line px-4 py-4 text-accent hover:bg-raised/40"
-    >Hammasini köriş ({{ data.total }} ta)</NuxtLink>
+    >{{ t('feed.showAll', { n: data.total }) }}</NuxtLink>
 
     <!-- Browsing, below the fold. On a phone this is the only place the
          categories and districts appear at all. -->
     <section v-if="liveCategories.length" class="border-b border-line px-4 py-4">
-      <h2 class="mb-3 text-sm font-semibold text-muted">Turlari böyiça</h2>
+      <h2 class="mb-3 text-sm font-semibold text-muted">{{ t('feed.byType') }}</h2>
       <div class="flex flex-wrap gap-2">
         <NuxtLink
           v-for="c in liveCategories"
@@ -139,21 +139,24 @@ const categoryHref = (slug: string) =>
           class="rounded-pill border border-line px-3.5 py-1.5 text-sm hover:border-accent"
         >
           <span aria-hidden="true">{{ c.icon }}</span>
-          {{ c.name }}
-          <span class="ml-1 text-muted tabular-nums">{{ counts?.categories[c.slug] }}</span>
+          {{ name('cat', c.slug, c.name) }}
+          <span class="ms-1 text-muted tabular-nums">{{ counts?.categories[c.slug] }}</span>
         </NuxtLink>
       </div>
     </section>
 
     <section v-if="liveDistricts.length" class="border-b border-line px-4 py-4">
-      <h2 class="mb-3 text-sm font-semibold text-muted">Tumanlar</h2>
+      <div class="mb-3 flex items-baseline justify-between">
+        <h2 class="text-sm font-semibold text-muted">{{ t('feed.districts') }}</h2>
+        <NuxtLink :to="data?.city === data?.defaultCity ? '/tumanlar' : `/${data?.city}/tumanlar`" class="text-sm text-accent">{{ t('feed.onMap') }}</NuxtLink>
+      </div>
       <div class="flex flex-wrap gap-2">
         <NuxtLink
           v-for="d in liveDistricts"
           :key="d.slug"
           :to="`/tuman/${d.slug}`"
           class="rounded-pill border border-line px-3.5 py-1.5 text-sm hover:border-accent"
-        >{{ d.name }}<span class="ml-1.5 text-muted tabular-nums">{{ counts?.districts[d.slug] }}</span></NuxtLink>
+        >{{ name('district', d.slug, d.name) }}<span class="ms-1.5 text-muted tabular-nums">{{ counts?.districts[d.slug] }}</span></NuxtLink>
       </div>
     </section>
 

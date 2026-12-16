@@ -1,0 +1,10 @@
+name: "Toşkent metro bekati"
+category: "transport/metro"
+district: mirobod
+address: "Özbekiston liniyasi, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29343
+  lng: 69.28806
+description: "Toşkent metropolitenining Özbekiston liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

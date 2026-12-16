@@ -16,6 +16,7 @@ onMounted(refresh)
  * The sky. `start()` (once, here) keeps the theme following the sun and
  * the weather, and puts the season and day/night on <html>.
  */
+const { t } = useI18n()
 const scene = useScene()
 const clock = useNetworkClock()
 const hydrated = useHydrated()
@@ -55,7 +56,7 @@ if (!indexable) {
       href="#asosiy"
       class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:m-2 focus:rounded-soft
              focus:bg-accent focus:px-4 focus:py-2 focus:text-accent-ink"
-    >Asosiy qismga ötiş</a>
+    >{{ t('nav.skip') }}</a>
 
     <!--
       Three columns on a wide screen, one on a phone. The centre column
@@ -112,7 +113,7 @@ if (!indexable) {
               v-if="loaded && enabled"
               to="/kirish"
               class="grid size-9 place-items-center rounded-pill text-muted hover:bg-raised hover:text-ink"
-              :aria-label="user ? user.name : 'Kiriş'"
+              :aria-label="user ? user.name : t('nav.signIn')"
               active-class="text-accent"
             >
               <svg viewBox="0 0 24 24" class="size-[18px]" fill="none" stroke="currentColor"
@@ -134,12 +135,12 @@ if (!indexable) {
           <div class="rounded-soft border border-line p-4 text-sm">
             <p class="font-semibold">yalp.uz</p>
             <p class="mt-1 text-muted text-pretty">
-              Toşkent joylari maʼlumotnomasi — oçiq kodli, oçiq maʼlumotli.
+              {{ t('site.tagline') }}
             </p>
             <nav class="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-muted">
-              <NuxtLink to="/qoshish" class="hover:text-ink">Joy qöşiş</NuxtLink>
-              <NuxtLink to="/maxfiylik" class="hover:text-ink">Maxfiylik</NuxtLink>
-              <a :href="repoUrl" rel="noopener" class="hover:text-ink">Manba kodi</a>
+              <NuxtLink to="/qoshish" class="hover:text-ink">{{ t('nav.addPlace') }}</NuxtLink>
+              <NuxtLink to="/maxfiylik" class="hover:text-ink">{{ t('nav.privacy') }}</NuxtLink>
+              <a :href="repoUrl" rel="noopener" class="hover:text-ink">{{ t('nav.source') }}</a>
             </nav>
           </div>
         </div>

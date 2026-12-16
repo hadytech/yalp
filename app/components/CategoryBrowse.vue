@@ -45,12 +45,13 @@ if (data.value) {
   }
 }
 
-const cityName = computed(() => data.value?.cityName ?? '')
+const { t, name, locale } = useI18n()
+const cityName = computed(() => name('city', data.value?.city, data.value?.cityName ?? ''))
 const cityId = computed(() => data.value?.city ?? props.city ?? '')
 const defaultCity = computed(() => data.value?.defaultCity ?? 'toshkent')
 
 const categoryName = computed(() =>
-  data.value?.categories.find((c) => c.slug === props.category)?.name ?? props.category)
+  name('cat', props.category, data.value?.categories.find((c) => c.slug === props.category)?.name ?? props.category))
 
 /** Grouped by district, in catalogue order. */
 const groups = computed(() =>
@@ -62,7 +63,10 @@ const total = computed(() => data.value?.items.length ?? 0)
 const path = computed(() => categoryPath(cityId.value, defaultCity.value, props.category))
 const pageUrl = computed(() => `${config.public.siteUrl}${path.value}`)
 const homeHref = computed(() => (cityId.value === defaultCity.value ? '/' : `/${cityId.value}`))
-const title = computed(() => `${inCity(cityName.value)} ${categoryName.value.toLowerCase()}`)
+/** Uzbek needs its case suffix (Toşkentdagi); the others are a template. */
+const title = computed(() => locale.value === 'uz'
+  ? `${inCity(cityName.value)} ${categoryName.value.toLowerCase()}`
+  : t('page.catTitle', { city: cityName.value, category: categoryName.value }))
 
 const structured = computed(() => [
   {
@@ -92,7 +96,9 @@ useHead({
   title: () => `${title.value} | yalp.uz`,
   meta: [{
     name: 'description',
-    content: () => `${inCity(cityName.value)} ${categoryName.value.toLowerCase()} — manzil, telefon va iş vaqti, tuman böyiça.`,
+    content: () => locale.value === 'uz'
+      ? `${inCity(cityName.value)} ${categoryName.value.toLowerCase()} — manzil, telefon va iş vaqti, tuman böyiça.`
+      : t('page.catDesc', { city: cityName.value, category: categoryName.value }),
   }],
   link: [{ rel: 'canonical', href: pageUrl.value }],
   script: () => structured.value.map((o) => ({
@@ -105,7 +111,7 @@ useHead({
 <template>
   <div class="px-4 py-4">
     <nav class="text-sm text-muted mb-2 flex flex-wrap gap-x-1">
-      <NuxtLink to="/" class="hover:text-accent">Boş sahifa</NuxtLink>
+      <NuxtLink to="/" class="hover:text-accent">{{ t('nav.home') }}</NuxtLink>
       <span>›</span>
       <NuxtLink :to="homeHref" class="hover:text-accent">{{ cityName }}</NuxtLink>
       <span>›</span>
@@ -113,18 +119,18 @@ useHead({
     </nav>
 
     <h1 class="text-xl font-bold mb-1">{{ title }}</h1>
-    <p class="text-muted text-sm mb-6">{{ total }} ta joy</p>
+    <p class="text-muted text-sm mb-6">{{ t('districts.places', { n: total }) }}</p>
 
     <section v-for="g in groups" :key="g.slug" class="mb-8">
       <div class="flex items-baseline justify-between mb-2">
-        <h2 class="font-semibold">{{ g.name }}</h2>
+        <h2 class="font-semibold">{{ name('district', g.slug, g.name) }}</h2>
         <!-- Always offered, even for a short group: it is the way to the
              district's own page for this category, and the count says how
              many are there. -->
         <NuxtLink
           :to="`/${g.city}/${g.slug}/${category}`"
           class="text-sm text-accent"
-        >Hammasi ({{ g.items.length }})</NuxtLink>
+        >{{ t('page.all', { n: g.items.length }) }}</NuxtLink>
       </div>
       <div class="-mx-4">
         <FeedRow v-for="b in g.items.slice(0, 4)" :key="b.slug" :business="b" />
@@ -132,8 +138,8 @@ useHead({
     </section>
 
     <p v-if="!groups.length" class="text-muted text-sm">
-      Bu turdagi joy hali qöşilmagan.
-      <NuxtLink to="/qoshish" class="text-accent">Birinçi bölib qöşing</NuxtLink>.
+      {{ t('page.emptyCat') }}
+      <NuxtLink to="/qoshish" class="text-accent">{{ t('page.beFirst') }}</NuxtLink>.
     </p>
   </div>
 </template>

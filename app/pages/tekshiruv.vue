@@ -171,7 +171,7 @@ useHead({
         <span><strong class="text-ink tabular-nums">{{ data.counts.pending }}</strong> kutyapti</span>
         <span><strong class="text-ink tabular-nums">{{ data.counts.published }}</strong> eʼlon qilindi</span>
         <span><strong class="text-ink tabular-nums">{{ data.counts.rejected }}</strong> rad etildi</span>
-        <button class="ml-auto hover:text-accent" @click="signOut">Çiqiş</button>
+        <button class="ms-auto hover:text-accent" @click="signOut">Çiqiş</button>
       </div>
 
       <p v-if="error" class="mt-4 text-sm text-accent font-medium">{{ error }}</p>
@@ -281,7 +281,7 @@ useHead({
               <NuxtLink :to="`/b/${rp.slug}`" class="font-semibold underline">{{ rp.businessName }}</NuxtLink>
               <StarRating :value="rp.rating" size="sm" />
               <span class="text-sm text-muted">{{ rp.authorName }}</span>
-              <span class="ml-auto rounded-pill bg-accent-soft px-2 py-0.5 text-xs text-accent tabular-nums">
+              <span class="ms-auto rounded-pill bg-accent-soft px-2 py-0.5 text-xs text-accent tabular-nums">
                 {{ rp.count }} ta şikoyat
               </span>
             </div>
@@ -289,7 +289,7 @@ useHead({
             <p class="mt-2 text-xs text-muted">
               {{ rp.reasons.map((x: string) => REASON_LABEL[x] ?? x).join(' · ') }}
             </p>
-            <ul v-if="rp.notes.length" class="mt-1 list-disc pl-5 text-xs text-muted">
+            <ul v-if="rp.notes.length" class="mt-1 list-disc ps-5 text-xs text-muted">
               <li v-for="(n, i) in rp.notes" :key="i">{{ n }}</li>
             </ul>
             <div class="mt-3 flex flex-wrap gap-2">
@@ -349,7 +349,7 @@ useHead({
               <span class="text-muted">{{ o.name }} · {{ o.email }}</span>
               <button
                 :disabled="busy === o.id"
-                class="ml-auto rounded-pill border border-line px-3 py-1 text-xs text-muted hover:border-accent disabled:opacity-50"
+                class="ms-auto rounded-pill border border-line px-3 py-1 text-xs text-muted hover:border-accent disabled:opacity-50"
                 @click="moderate(o.id, { kind: 'claim', id: o.id, action: 'revoke' })"
               >Bekor qiliş</button>
             </li>

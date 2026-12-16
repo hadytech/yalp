@@ -1,0 +1,10 @@
+name: "Özbekiston metro bekati"
+category: "transport/metro"
+district: shayxontohur
+address: "Özbekiston liniyasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31177
+  lng: 69.25336
+description: "Toşkent metropolitenining Özbekiston liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

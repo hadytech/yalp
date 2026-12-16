@@ -16,6 +16,28 @@ export const CATALOG: {
 } = {
   "businesses": [
     {
+      "name": "Abdulla Qodiriy metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yunusobod",
+      "address": "Yunusobod liniyasi, Yunusobod tumani, Toşkent",
+      "location": {
+        "lat": 41.31947,
+        "lng": 69.28158
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "abdulla-qodiriy-metro-bekati",
+      "nameStandard": "Abdulla Qodiriy metro bekati",
+      "nameAscii": "Abdulla Qodiriy metro bekati",
+      "searchKey": "abdulla qodiriy metro bekati yunusobod liniyasi yunusobod tumani toshkent yunusobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Abdullaxon Madrasasi",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -154,6 +176,28 @@ export const CATALOG: {
       "categorySub": "maydon"
     },
     {
+      "name": "Alişer Navoiy metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "shayxontohur",
+      "address": "Özbekiston liniyasi, Şayxontohur tumani, Toşkent",
+      "location": {
+        "lat": 41.31833,
+        "lng": 69.25414
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "alisher-navoiy-metro-bekati",
+      "nameStandard": "Alisher Navoiy metro bekati",
+      "nameAscii": "Alisher Navoiy metro bekati",
+      "searchKey": "alisher navoiy metro bekati ozbekiston liniyasi shayxontohur tumani toshkent shayxontohur metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Alişer Navoiy Nomidagi Katta Teatr",
       "city": "toshkent",
       "category": "diqqatga-sazovor/teatr",
@@ -223,6 +267,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Almas metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.28207,
+        "lng": 69.36032
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "almas-metro-bekati",
+      "nameStandard": "Almas metro bekati",
+      "nameAscii": "Almas metro bekati",
+      "searchKey": "almas metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Amir Temur Parki (Urganç)",
       "city": "xorazm",
       "category": "diqqatga-sazovor/maydon",
@@ -265,6 +331,28 @@ export const CATALOG: {
       "searchKey": "amir temur xiyoboni mustaqillik shoh kochasi toshkent mirzo ulugbek maydon",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "maydon"
+    },
+    {
+      "name": "Amir Temur xiyoboni metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirzo-ulugbek",
+      "address": "Çilonzor liniyasi, Mirzo Uluğbek tumani, Toşkent",
+      "location": {
+        "lat": 41.31296,
+        "lng": 69.28402
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "amir-temur-xiyoboni-metro-bekati",
+      "nameStandard": "Amir Temur xiyoboni metro bekati",
+      "nameAscii": "Amir Temur xiyoboni metro bekati",
+      "searchKey": "amir temur xiyoboni metro bekati chilonzor liniyasi mirzo ulugbek tumani toshkent mirzo ulugbek metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Amir Tura Madrasasi",
@@ -401,6 +489,50 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Beruniy metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "shayxontohur",
+      "address": "Özbekiston liniyasi, Şayxontohur tumani, Toşkent",
+      "location": {
+        "lat": 41.34464,
+        "lng": 69.20619
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "beruniy-metro-bekati",
+      "nameStandard": "Beruniy metro bekati",
+      "nameAscii": "Beruniy metro bekati",
+      "searchKey": "beruniy metro bekati ozbekiston liniyasi shayxontohur tumani toshkent shayxontohur metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Bodomzor metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yunusobod",
+      "address": "Yunusobod liniyasi, Yunusobod tumani, Toşkent",
+      "location": {
+        "lat": 41.33661,
+        "lng": 69.28443
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "bodomzor-metro-bekati",
+      "nameStandard": "Bodomzor metro bekati",
+      "nameAscii": "Bodomzor metro bekati",
+      "searchKey": "bodomzor metro bekati yunusobod liniyasi yunusobod tumani toshkent yunusobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Boğça Darvoza",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -421,6 +553,72 @@ export const CATALOG: {
       "searchKey": "bogcha darvoza ichon qalaning shimoliy darvozasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Buyuk Ipak Yöli metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirzo-ulugbek",
+      "address": "Çilonzor liniyasi, Mirzo Uluğbek tumani, Toşkent",
+      "location": {
+        "lat": 41.32608,
+        "lng": 69.32854
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "buyuk-ipak-yoli-metro-bekati",
+      "nameStandard": "Buyuk Ipak Yoʻli metro bekati",
+      "nameAscii": "Buyuk Ipak Yoli metro bekati",
+      "searchKey": "buyuk ipak yoli metro bekati chilonzor liniyasi mirzo ulugbek tumani toshkent mirzo ulugbek metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Çilonzor metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "chilonzor",
+      "address": "Çilonzor liniyasi, Çilonzor tumani, Toşkent",
+      "location": {
+        "lat": 41.27444,
+        "lng": 69.20517
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "chilonzor-metro-bekati",
+      "nameStandard": "Chilonzor metro bekati",
+      "nameAscii": "Chilonzor metro bekati",
+      "searchKey": "chilonzor metro bekati chilonzor liniyasi chilonzor tumani toshkent chilonzor metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Çinor metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Çilonzor liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.20706,
+        "lng": 69.21875
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "chinor-metro-bekati",
+      "nameStandard": "Chinor metro bekati",
+      "nameAscii": "Chinor metro bekati",
+      "searchKey": "chinor metro bekati chilonzor liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Çodra Hovli",
@@ -489,6 +687,50 @@ export const CATALOG: {
       "categorySub": "bozor"
     },
     {
+      "name": "Çorsu metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "shayxontohur",
+      "address": "Özbekiston liniyasi, Şayxontohur tumani, Toşkent",
+      "location": {
+        "lat": 41.3259,
+        "lng": 69.23723
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "chorsu-metro-bekati",
+      "nameStandard": "Chorsu metro bekati",
+      "nameAscii": "Chorsu metro bekati",
+      "searchKey": "chorsu metro bekati ozbekiston liniyasi shayxontohur tumani toshkent shayxontohur metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Çoştepa metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yangihayot",
+      "address": "Çilonzor liniyasi, Yangihayot tumani, Toşkent",
+      "location": {
+        "lat": 41.23858,
+        "lng": 69.19586
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "choshtepa-metro-bekati",
+      "nameStandard": "Choshtepa metro bekati",
+      "nameAscii": "Choshtepa metro bekati",
+      "searchKey": "choshtepa metro bekati chilonzor liniyasi yangihayot tumani toshkent yangihayot metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Dişan Qalʼa",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -533,6 +775,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Döstlik metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Özbekiston liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29345,
+        "lng": 69.3227
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "dostlik-metro-bekati",
+      "nameStandard": "Doʻstlik metro bekati",
+      "nameAscii": "Dostlik metro bekati",
+      "searchKey": "dostlik metro bekati ozbekiston liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Farhod Bozori",
       "city": "toshkent",
       "category": "savdo/bozor",
@@ -555,6 +819,28 @@ export const CATALOG: {
       "categorySub": "bozor"
     },
     {
+      "name": "Gafur Ğulom metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "olmazor",
+      "address": "Özbekiston liniyasi, Olmazor tumani, Toşkent",
+      "location": {
+        "lat": 41.32773,
+        "lng": 69.2462
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "gafur-gulom-metro-bekati",
+      "nameStandard": "Gafur Gʻulom metro bekati",
+      "nameAscii": "Gafur Gulom metro bekati",
+      "searchKey": "gafur gulom metro bekati ozbekiston liniyasi olmazor tumani toshkent olmazor metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Ğafur Ğulom Nomidagi Park",
       "city": "toshkent",
       "category": "diqqatga-sazovor/maydon",
@@ -575,6 +861,28 @@ export const CATALOG: {
       "searchKey": "gafur gulom nomidagi park choponota kochasi toshkent chilonzor maydon",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "maydon"
+    },
+    {
+      "name": "Hamid Olimjon metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirzo-ulugbek",
+      "address": "Çilonzor liniyasi, Mirzo Uluğbek tumani, Toşkent",
+      "location": {
+        "lat": 41.31836,
+        "lng": 69.2963
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "hamid-olimjon-metro-bekati",
+      "nameStandard": "Hamid Olimjon metro bekati",
+      "nameAscii": "Hamid Olimjon metro bekati",
+      "searchKey": "hamid olimjon metro bekati chilonzor liniyasi mirzo ulugbek tumani toshkent mirzo ulugbek metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Hazorasp Qalʼasi",
@@ -819,6 +1127,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Kosmonavtlar metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yakkasaroy",
+      "address": "Özbekiston liniyasi, Yakkasaroy tumani, Toşkent",
+      "location": {
+        "lat": 41.30492,
+        "lng": 69.26541
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "kosmonavtlar-metro-bekati",
+      "nameStandard": "Kosmonavtlar metro bekati",
+      "nameAscii": "Kosmonavtlar metro bekati",
+      "searchKey": "kosmonavtlar metro bekati ozbekiston liniyasi yakkasaroy tumani toshkent yakkasaroy metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Lokomotiv Attraksionlar Parki",
       "city": "toshkent",
       "category": "diqqatga-sazovor/maydon",
@@ -885,6 +1215,28 @@ export const CATALOG: {
       "categorySub": "kompyuter"
     },
     {
+      "name": "Maşinasozlar metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Özbekiston liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29886,
+        "lng": 69.30559
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "mashinasozlar-metro-bekati",
+      "nameStandard": "Mashinasozlar metro bekati",
+      "nameAscii": "Mashinasozlar metro bekati",
+      "searchKey": "mashinasozlar metro bekati ozbekiston liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Matniyoz Devonbegi Madrasasi",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -905,6 +1257,28 @@ export const CATALOG: {
       "searchKey": "matniyoz devonbegi madrasasi palvon mahmud kochasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Matonat metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirobod",
+      "address": "Halqa liniyasi, Mirobod tumani, Toşkent",
+      "location": {
+        "lat": 41.24444,
+        "lng": 69.30883
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "matonat-metro-bekati",
+      "nameStandard": "Matonat metro bekati",
+      "nameAscii": "Matonat metro bekati",
+      "searchKey": "matonat metro bekati halqa liniyasi mirobod tumani toshkent mirobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Matpanoboy Madrasasi",
@@ -1041,6 +1415,50 @@ export const CATALOG: {
       "categorySub": "savdo-markazi"
     },
     {
+      "name": "Milliy boğ metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "chilonzor",
+      "address": "Çilonzor liniyasi, Çilonzor tumani, Toşkent",
+      "location": {
+        "lat": 41.30364,
+        "lng": 69.23598
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "milliy-bog-metro-bekati",
+      "nameStandard": "Milliy bogʻ metro bekati",
+      "nameAscii": "Milliy bog metro bekati",
+      "searchKey": "milliy bog metro bekati chilonzor liniyasi chilonzor tumani toshkent chilonzor metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Mingörik metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirobod",
+      "address": "Yunusobod liniyasi, Mirobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29943,
+        "lng": 69.27392
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "mingorik-metro-bekati",
+      "nameStandard": "Mingoʻrik metro bekati",
+      "nameAscii": "Mingorik metro bekati",
+      "searchKey": "mingorik metro bekati yunusobod liniyasi mirobod tumani toshkent mirobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Minor Masjidi",
       "city": "toshkent",
       "category": "diqqatga-sazovor/tarixiy",
@@ -1061,6 +1479,28 @@ export const CATALOG: {
       "searchKey": "minor masjidi minor mahallasi yunusobod tumani toshkent yunusobod tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Minor metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yunusobod",
+      "address": "Yunusobod liniyasi, Yunusobod tumani, Toşkent",
+      "location": {
+        "lat": 41.32639,
+        "lng": 69.28336
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "minor-metro-bekati",
+      "nameStandard": "Minor metro bekati",
+      "nameAscii": "Minor metro bekati",
+      "searchKey": "minor metro bekati yunusobod liniyasi yunusobod tumani toshkent yunusobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Mirobod Bozori",
@@ -1085,6 +1525,28 @@ export const CATALOG: {
       "searchKey": "mirobod bozori nukus kochasi toshkent mirobod bozor",
       "categoryTop": "savdo",
       "categorySub": "bozor"
+    },
+    {
+      "name": "Mirzo Uluğbek metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "chilonzor",
+      "address": "Çilonzor liniyasi, Çilonzor tumani, Toşkent",
+      "location": {
+        "lat": 41.28199,
+        "lng": 69.21266
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "mirzo-ulugbek-metro-bekati",
+      "nameStandard": "Mirzo Ulugʻbek metro bekati",
+      "nameAscii": "Mirzo Ulugbek metro bekati",
+      "searchKey": "mirzo ulugbek metro bekati chilonzor liniyasi chilonzor tumani toshkent chilonzor metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Möyi Muborak Madrasasi",
@@ -1175,6 +1637,50 @@ export const CATALOG: {
       "categorySub": "maydon"
     },
     {
+      "name": "Mustaqillik maydoni metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yunusobod",
+      "address": "Çilonzor liniyasi, Yunusobod tumani, Toşkent",
+      "location": {
+        "lat": 41.31476,
+        "lng": 69.27168
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "mustaqillik-maydoni-metro-bekati",
+      "nameStandard": "Mustaqillik maydoni metro bekati",
+      "nameAscii": "Mustaqillik maydoni metro bekati",
+      "searchKey": "mustaqillik maydoni metro bekati chilonzor liniyasi yunusobod tumani toshkent yunusobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Novza metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "chilonzor",
+      "address": "Çilonzor liniyasi, Çilonzor tumani, Toşkent",
+      "location": {
+        "lat": 41.29226,
+        "lng": 69.22417
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "novza-metro-bekati",
+      "nameStandard": "Novza metro bekati",
+      "nameAscii": "Novza metro bekati",
+      "searchKey": "novza metro bekati chilonzor liniyasi chilonzor tumani toshkent chilonzor metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Nurullaboy Saroyi",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -1195,6 +1701,28 @@ export const CATALOG: {
       "searchKey": "nurullaboy saroyi mustaqillik kochasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Olmazor metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "chilonzor",
+      "address": "Çilonzor liniyasi, Çilonzor tumani, Toşkent",
+      "location": {
+        "lat": 41.25711,
+        "lng": 69.19622
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "olmazor-metro-bekati",
+      "nameStandard": "Olmazor metro bekati",
+      "nameAscii": "Olmazor metro bekati",
+      "searchKey": "olmazor metro bekati chilonzor liniyasi chilonzor tumani toshkent chilonzor metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Oloy Bozori",
@@ -1403,6 +1931,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Oybek metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirobod",
+      "address": "Özbekiston liniyasi, Mirobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29775,
+        "lng": 69.27428
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "oybek-metro-bekati",
+      "nameStandard": "Oybek metro bekati",
+      "nameAscii": "Oybek metro bekati",
+      "searchKey": "oybek metro bekati ozbekiston liniyasi mirobod tumani toshkent mirobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Özbek Milliy Akademik Drama Teatri",
       "city": "toshkent",
       "category": "diqqatga-sazovor/teatr",
@@ -1492,6 +2042,28 @@ export const CATALOG: {
       "searchKey": "ozbekiston davlat xoreografiya akademiyasi urganch filiali al beruniy kochasi 2a urganch urganch shahri universitet",
       "categoryTop": "talim",
       "categorySub": "universitet"
+    },
+    {
+      "name": "Özbekiston metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "shayxontohur",
+      "address": "Özbekiston liniyasi, Şayxontohur tumani, Toşkent",
+      "location": {
+        "lat": 41.31177,
+        "lng": 69.25336
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "ozbekiston-metro-bekati",
+      "nameStandard": "Oʻzbekiston metro bekati",
+      "nameAscii": "Ozbekiston metro bekati",
+      "searchKey": "ozbekiston metro bekati ozbekiston liniyasi shayxontohur tumani toshkent shayxontohur metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Özbekiston Milliy Universiteti",
@@ -1605,6 +2177,28 @@ export const CATALOG: {
       "categorySub": "muzey"
     },
     {
+      "name": "Özgariş metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Çilonzor liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.22774,
+        "lng": 69.20374
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "ozgarish-metro-bekati",
+      "nameStandard": "Oʻzgarish metro bekati",
+      "nameAscii": "Ozgarish metro bekati",
+      "searchKey": "ozgarish metro bekati chilonzor liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Pahlavon Mahmud Maqbarasi",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -1625,6 +2219,28 @@ export const CATALOG: {
       "searchKey": "pahlavon mahmud maqbarasi pahlavon mahmud kochasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Paxtakor metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "shayxontohur",
+      "address": "Çilonzor liniyasi, Şayxontohur tumani, Toşkent",
+      "location": {
+        "lat": 41.31768,
+        "lng": 69.25577
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "paxtakor-metro-bekati",
+      "nameStandard": "Paxtakor metro bekati",
+      "nameAscii": "Paxtakor metro bekati",
+      "searchKey": "paxtakor metro bekati chilonzor liniyasi shayxontohur tumani toshkent shayxontohur metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Polvon Darvoza",
@@ -1671,6 +2287,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Puşkin metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirzo-ulugbek",
+      "address": "Çilonzor liniyasi, Mirzo Uluğbek tumani, Toşkent",
+      "location": {
+        "lat": 41.32214,
+        "lng": 69.31181
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "pushkin-metro-bekati",
+      "nameStandard": "Pushkin metro bekati",
+      "nameAscii": "Pushkin metro bekati",
+      "searchKey": "pushkin metro bekati chilonzor liniyasi mirzo ulugbek tumani toshkent mirzo ulugbek metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Qatağon Qurbonlari Xotirasi Muzeyi",
       "city": "toshkent",
       "category": "diqqatga-sazovor/muzey",
@@ -1691,6 +2329,50 @@ export const CATALOG: {
       "searchKey": "qatagon qurbonlari xotirasi muzeyi xiyobontepa kochasi 110 1 toshkent yunusobod muzey",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "muzey"
+    },
+    {
+      "name": "Qipçok metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yangihayot",
+      "address": "Halqa liniyasi, Yangihayot tumani, Toşkent",
+      "location": {
+        "lat": 41.20559,
+        "lng": 69.22196
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "qipchok-metro-bekati",
+      "nameStandard": "Qipchok metro bekati",
+      "nameAscii": "Qipchok metro bekati",
+      "searchKey": "qipchok metro bekati halqa liniyasi yangihayot tumani toshkent yangihayot metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Qiyot metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Halqa liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.24442,
+        "lng": 69.30025
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "qiyot-metro-bekati",
+      "nameStandard": "Qiyot metro bekati",
+      "nameAscii": "Qiyot metro bekati",
+      "searchKey": "qiyot metro bekati halqa liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Qöş Darvoza",
@@ -1715,6 +2397,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Qöyliq metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "bektemir",
+      "address": "Halqa liniyasi, Bektemir tumani, Toşkent",
+      "location": {
+        "lat": 41.23748,
+        "lng": 69.3275
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "qoyliq-metro-bekati",
+      "nameStandard": "Qoʻyliq metro bekati",
+      "nameAscii": "Qoyliq metro bekati",
+      "searchKey": "qoyliq metro bekati halqa liniyasi bektemir tumani toshkent bektemir metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Qozixona",
       "city": "xorazm",
       "category": "diqqatga-sazovor/muzey",
@@ -1735,6 +2439,28 @@ export const CATALOG: {
       "searchKey": "qozixona boltaev kochasi xiva xiva shahri muzey",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "muzey"
+    },
+    {
+      "name": "Quruvçilar metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Halqa liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.2218,
+        "lng": 69.26102
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "quruvchilar-metro-bekati",
+      "nameStandard": "Quruvchilar metro bekati",
+      "nameAscii": "Quruvchilar metro bekati",
+      "searchKey": "quruvchilar metro bekati halqa liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Qutluğmurod Inoq Madrasasi",
@@ -1781,6 +2507,28 @@ export const CATALOG: {
       "categorySub": "teatr"
     },
     {
+      "name": "Rohat metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.26561,
+        "lng": 69.36505
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "rohat-metro-bekati",
+      "nameStandard": "Rohat metro bekati",
+      "nameAscii": "Rohat metro bekati",
+      "searchKey": "rohat metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Romanov Saroyi",
       "city": "toshkent",
       "category": "diqqatga-sazovor/tarixiy",
@@ -1801,6 +2549,28 @@ export const CATALOG: {
       "searchKey": "romanov saroyi sharof rashidov kochasi 1 toshkent yunusobod tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Şahriston metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yunusobod",
+      "address": "Yunusobod liniyasi, Yunusobod tumani, Toşkent",
+      "location": {
+        "lat": 41.35259,
+        "lng": 69.28796
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "shahriston-metro-bekati",
+      "nameStandard": "Shahriston metro bekati",
+      "nameAscii": "Shahriston metro bekati",
+      "searchKey": "shahriston metro bekati yunusobod liniyasi yunusobod tumani toshkent yunusobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Said Niyoz Şolikorboy Minorasi",
@@ -1933,6 +2703,28 @@ export const CATALOG: {
       "searchKey": "shayx zayniddin maqbarasi qorgoncha 7 tor kochasi toshkent shayxontohur tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Sergeli metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Çilonzor liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.22105,
+        "lng": 69.2086
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "sergeli-metro-bekati",
+      "nameStandard": "Sergeli metro bekati",
+      "nameAscii": "Sergeli metro bekati",
+      "searchKey": "sergeli metro bekati chilonzor liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Şergozixon Madrasasi",
@@ -2113,6 +2905,28 @@ export const CATALOG: {
       "categorySub": "muzey"
     },
     {
+      "name": "Texnopark metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29453,
+        "lng": 69.32268
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "texnopark-metro-bekati",
+      "nameStandard": "Texnopark metro bekati",
+      "nameAscii": "Texnopark metro bekati",
+      "searchKey": "texnopark metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Tibbiyot Muzeyi (Xorazm)",
       "city": "xorazm",
       "category": "diqqatga-sazovor/muzey",
@@ -2133,6 +2947,50 @@ export const CATALOG: {
       "searchKey": "tibbiyot muzeyi xorazm buxoro kochasi xiva xiva shahri muzey",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "muzey"
+    },
+    {
+      "name": "Tinçlik metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "shayxontohur",
+      "address": "Özbekiston liniyasi, Şayxontohur tumani, Toşkent",
+      "location": {
+        "lat": 41.33207,
+        "lng": 69.21944
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "tinchlik-metro-bekati",
+      "nameStandard": "Tinchlik metro bekati",
+      "nameAscii": "Tinchlik metro bekati",
+      "searchKey": "tinchlik metro bekati ozbekiston liniyasi shayxontohur tumani toshkent shayxontohur metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Tolarik metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Halqa liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.24447,
+        "lng": 69.28556
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "tolarik-metro-bekati",
+      "nameStandard": "Tolarik metro bekati",
+      "nameAscii": "Tolarik metro bekati",
+      "searchKey": "tolarik metro bekati halqa liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Toş Darvoza",
@@ -2371,6 +3229,28 @@ export const CATALOG: {
       "categorySub": "maydon"
     },
     {
+      "name": "Toşkent metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirobod",
+      "address": "Özbekiston liniyasi, Mirobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29343,
+        "lng": 69.28806
+      },
+      "description": "Toşkent metropolitenining Özbekiston liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "toshkent-metro-bekati",
+      "nameStandard": "Toshkent metro bekati",
+      "nameAscii": "Toshkent metro bekati",
+      "searchKey": "toshkent metro bekati ozbekiston liniyasi mirobod tumani toshkent mirobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Toşkent Pediatriya Tibbiyot Instituti",
       "city": "toshkent",
       "category": "talim/universitet",
@@ -2558,6 +3438,72 @@ export const CATALOG: {
       "searchKey": "toshkent teleminorasi amir temur shoh kochasi 109a toshkent yunusobod manzara",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "manzara"
+    },
+    {
+      "name": "Turkiston metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yunusobod",
+      "address": "Yunusobod liniyasi, Yunusobod tumani, Toşkent",
+      "location": {
+        "lat": 41.37715,
+        "lng": 69.29586
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "turkiston-metro-bekati",
+      "nameStandard": "Turkiston metro bekati",
+      "nameAscii": "Turkiston metro bekati",
+      "searchKey": "turkiston metro bekati yunusobod liniyasi yunusobod tumani toshkent yunusobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Turon metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yangihayot",
+      "address": "Halqa liniyasi, Yangihayot tumani, Toşkent",
+      "location": {
+        "lat": 41.21086,
+        "lng": 69.23465
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "turon-metro-bekati",
+      "nameStandard": "Turon metro bekati",
+      "nameAscii": "Turon metro bekati",
+      "searchKey": "turon metro bekati halqa liniyasi yangihayot tumani toshkent yangihayot metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Tuzel metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29186,
+        "lng": 69.35641
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "tuzel-metro-bekati",
+      "nameStandard": "Tuzel metro bekati",
+      "nameAscii": "Tuzel metro bekati",
+      "searchKey": "tuzel metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Urganç Davlat Pedagogika Instituti",
@@ -2753,6 +3699,28 @@ export const CATALOG: {
       "categorySub": "universitet"
     },
     {
+      "name": "Xalqlar Döstligi metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "shayxontohur",
+      "address": "Çilonzor liniyasi, Şayxontohur tumani, Toşkent",
+      "location": {
+        "lat": 41.31209,
+        "lng": 69.24338
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "xalqlar-dostligi-metro-bekati",
+      "nameStandard": "Xalqlar Doʻstligi metro bekati",
+      "nameAscii": "Xalqlar Dostligi metro bekati",
+      "searchKey": "xalqlar dostligi metro bekati chilonzor liniyasi shayxontohur tumani toshkent shayxontohur metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Xon Dorixonasi",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -2773,6 +3741,28 @@ export const CATALOG: {
       "searchKey": "xon dorixonasi amir temur kochasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Xonobod metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Halqa liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.23031,
+        "lng": 69.27068
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "xonobod-metro-bekati",
+      "nameStandard": "Xonobod metro bekati",
+      "nameAscii": "Xonobod metro bekati",
+      "searchKey": "xonobod metro bekati halqa liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Xorazm Milliy Kiyimlari Muzeyi",
@@ -2841,6 +3831,28 @@ export const CATALOG: {
       "categorySub": "maydon"
     },
     {
+      "name": "Yangihayot metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "sergeli",
+      "address": "Çilonzor liniyasi, Sergeli tumani, Toşkent",
+      "location": {
+        "lat": 41.21387,
+        "lng": 69.21379
+      },
+      "description": "Toşkent metropolitenining Çilonzor liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "yangihayot-metro-bekati",
+      "nameStandard": "Yangihayot metro bekati",
+      "nameAscii": "Yangihayot metro bekati",
+      "searchKey": "yangihayot metro bekati chilonzor liniyasi sergeli tumani toshkent sergeli metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Yangiobod Bozori",
       "city": "toshkent",
       "category": "savdo/bozor",
@@ -2861,6 +3873,50 @@ export const CATALOG: {
       "searchKey": "yangiobod bozori quyi talarik kochasi 1 toshkent yashnobod bozor",
       "categoryTop": "savdo",
       "categorySub": "bozor"
+    },
+    {
+      "name": "Yangiobod metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.25686,
+        "lng": 69.35903
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "yangiobod-metro-bekati",
+      "nameStandard": "Yangiobod metro bekati",
+      "nameAscii": "Yangiobod metro bekati",
+      "searchKey": "yangiobod metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
+      "name": "Yaşnobod metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.29785,
+        "lng": 69.34944
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "yashnobod-metro-bekati",
+      "nameStandard": "Yashnobod metro bekati",
+      "nameAscii": "Yashnobod metro bekati",
+      "searchKey": "yashnobod metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Yoqubboy Xoja Madrasasi",
@@ -2885,6 +3941,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Yunus Rajabiy metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "mirzo-ulugbek",
+      "address": "Yunusobod liniyasi, Mirzo Uluğbek tumani, Toşkent",
+      "location": {
+        "lat": 41.31354,
+        "lng": 69.28388
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "yunus-rajabiy-metro-bekati",
+      "nameStandard": "Yunus Rajabiy metro bekati",
+      "nameAscii": "Yunus Rajabiy metro bekati",
+      "searchKey": "yunus rajabiy metro bekati yunusobod liniyasi mirzo ulugbek tumani toshkent mirzo ulugbek metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
+    },
+    {
       "name": "Yunusobod Dehqon Bozori",
       "city": "toshkent",
       "category": "savdo/bozor",
@@ -2905,6 +3983,28 @@ export const CATALOG: {
       "searchKey": "yunusobod dehqon bozori ahmad donish kochasi toshkent yunusobod bozor",
       "categoryTop": "savdo",
       "categorySub": "bozor"
+    },
+    {
+      "name": "Yunusobod metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yunusobod",
+      "address": "Yunusobod liniyasi, Yunusobod tumani, Toşkent",
+      "location": {
+        "lat": 41.36635,
+        "lng": 69.29171
+      },
+      "description": "Toşkent metropolitenining Yunusobod liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "yunusobod-metro-bekati",
+      "nameStandard": "Yunusobod metro bekati",
+      "nameAscii": "Yunusobod metro bekati",
+      "searchKey": "yunusobod metro bekati yunusobod liniyasi yunusobod tumani toshkent yunusobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Yunusxon Maqbarasi",
@@ -3075,133 +4175,220 @@ export const CATALOG: {
           "name": "Manzarali joylar"
         }
       ]
+    },
+    {
+      "slug": "transport",
+      "name": "Transport",
+      "icon": "🚇",
+      "children": [
+        {
+          "slug": "metro",
+          "name": "Metro bekatlari"
+        }
+      ]
     }
   ],
   "districts": [
     {
       "slug": "bektemir",
       "name": "Bektemir",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 31400,
+      "populationYear": 2021,
+      "areaKm2": 35.7
     },
     {
       "slug": "chilonzor",
       "name": "Çilonzor",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 260700,
+      "populationYear": 2021,
+      "areaKm2": 30.4
     },
     {
       "slug": "mirobod",
       "name": "Mirobod",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 142800,
+      "populationYear": 2021,
+      "areaKm2": 16.8
     },
     {
       "slug": "mirzo-ulugbek",
       "name": "Mirzo Uluğbek",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 285000,
+      "populationYear": 2021,
+      "areaKm2": 38.8
     },
     {
       "slug": "olmazor",
       "name": "Olmazor",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 377100,
+      "populationYear": 2021,
+      "areaKm2": 33.8
     },
     {
       "slug": "sergeli",
       "name": "Sergeli",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 105700,
+      "populationYear": 2021,
+      "areaKm2": 51.6
     },
     {
       "slug": "shayxontohur",
       "name": "Şayxontohur",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 348300,
+      "populationYear": 2021,
+      "areaKm2": 27
     },
     {
       "slug": "uchtepa",
       "name": "Uçtepa",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 278200,
+      "populationYear": 2021,
+      "areaKm2": 28.2
     },
     {
       "slug": "yakkasaroy",
       "name": "Yakkasaroy",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 121600,
+      "populationYear": 2021,
+      "areaKm2": 14.1
     },
     {
       "slug": "yangihayot",
       "name": "Yangihayot",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 132800,
+      "populationYear": 2021,
+      "areaKm2": 42.3
     },
     {
       "slug": "yashnobod",
       "name": "Yaşnobod",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 258800,
+      "populationYear": 2021,
+      "areaKm2": 78.4
     },
     {
       "slug": "yunusobod",
       "name": "Yunusobod",
-      "city": "toshkent"
+      "city": "toshkent",
+      "population": 352000,
+      "populationYear": 2021,
+      "areaKm2": 41.4
     },
     {
       "slug": "urganch-shahri",
       "name": "Urganç şahri",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 145000,
+      "populationYear": 2021,
+      "areaKm2": 36.8
     },
     {
       "slug": "xiva-shahri",
       "name": "Xiva şahri",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 115000,
+      "populationYear": 2021,
+      "center": {
+        "lat": 41.3786,
+        "lng": 60.36
+      }
     },
     {
       "slug": "bogot",
       "name": "Boğot",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 200000,
+      "populationYear": 2024,
+      "areaKm2": 443.6
     },
     {
       "slug": "gurlan",
       "name": "Gurlan",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 149500,
+      "populationYear": 2021,
+      "areaKm2": 439
     },
     {
       "slug": "hazorasp",
       "name": "Hazorasp",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 196900,
+      "populationYear": 2021,
+      "areaKm2": 388.9
     },
     {
       "slug": "qoshkopir",
       "name": "Qöşköpir",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 173700,
+      "populationYear": 2021,
+      "areaKm2": 546.7
     },
     {
       "slug": "shovot",
       "name": "Şovot",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 171700,
+      "populationYear": 2021,
+      "areaKm2": 445.4
     },
     {
       "slug": "tuproqqala",
       "name": "Tuproqqalʼa",
-      "city": "xorazm"
+      "city": "xorazm",
+      "areaKm2": 122.5
     },
     {
       "slug": "urganch",
       "name": "Urganç tumani",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 201200,
+      "populationYear": 2021,
+      "areaKm2": 474.7
     },
     {
       "slug": "xonqa",
       "name": "Xonqa",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 188300,
+      "populationYear": 2021,
+      "areaKm2": 418.7
     },
     {
       "slug": "xiva",
       "name": "Xiva tumani",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 147400,
+      "populationYear": 2021,
+      "areaKm2": 464.4
     },
     {
       "slug": "yangiariq",
       "name": "Yangiariq",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 117200,
+      "populationYear": 2021,
+      "areaKm2": 413
     },
     {
       "slug": "yangibozor",
       "name": "Yangibozor",
-      "city": "xorazm"
+      "city": "xorazm",
+      "population": 88000,
+      "populationYear": 2021,
+      "areaKm2": 340.4
     }
   ],
   "cities": [
@@ -3218,7 +4405,9 @@ export const CATALOG: {
         "lat": 41.2995,
         "lng": 69.2401
       },
-      "default": true
+      "default": true,
+      "population": 3212200,
+      "populationAsOf": "2026-07-01"
     },
     {
       "slug": "xorazm",
@@ -3232,7 +4421,10 @@ export const CATALOG: {
       "center": {
         "lat": 41.55,
         "lng": 60.6333
-      }
+      },
+      "population": 1959300,
+      "populationAsOf": "2023",
+      "areaKm2": 6050
     }
   ],
   "pendingCount": 14

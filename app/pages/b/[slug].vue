@@ -4,6 +4,7 @@ import { WEEKDAYS, normalizeDay, formatDay, isOpenAt, tashkentNow } from '../../
 const route = useRoute()
 const config = useRuntimeConfig()
 const asset = useAssetUrl()
+const { t } = useI18n()
 const { data: b } = await useFetch(`/api/business/${route.params.slug}`)
 
 // A business belongs to one city, and the sky should be that city's.
@@ -11,10 +12,6 @@ useSceneCity(() => b.value?.city)
 
 if (!b.value) throw createError({ statusCode: 404, statusMessage: 'Joy topilmadi' })
 
-const DAY_LABELS: Record<string, string> = {
-  mon: 'Dushanba', tue: 'Seşanba', wed: 'Çorşanba', thu: 'Payşanba',
-  fri: 'Juma', sat: 'Şanba', sun: 'Yakşanba',
-}
 const SCHEMA_DAYS: Record<string, string> = {
   mon: 'Monday', tue: 'Tuesday', wed: 'Wednesday', thu: 'Thursday',
   fri: 'Friday', sat: 'Saturday', sun: 'Sunday',
@@ -157,7 +154,7 @@ useHead({
       <img
         v-if="b.logo"
         :src="asset(`logos/${b.logo}`)"
-        :alt="`${b.name} logotipi`"
+        :alt="t('biz.logo', { name: b.name })"
         width="56"
         height="56"
         class="h-14 w-14 shrink-0 rounded-soft border border-line bg-white object-contain p-1.5"
@@ -167,7 +164,7 @@ useHead({
 
     <!-- Visible, indexed, and genuinely useful: the spelling people know. -->
     <p v-if="b.nameAscii !== b.name" class="text-sm text-muted mt-1">
-      Boşqaça yozilişi: {{ b.nameAscii }}
+      {{ t('biz.altName', { name: b.nameAscii }) }}
     </p>
 
     <div class="flex flex-wrap items-center gap-x-2 gap-y-1 mt-2 text-sm text-muted">
@@ -179,7 +176,7 @@ useHead({
         :class="openNow
           ? 'bg-accent-soft text-accent'
           : 'bg-raised text-muted'"
-      >{{ openNow ? 'Hozir oçiq' : 'Hozir yopiq' }}</span>
+      >{{ openNow ? t('biz.open') : t('biz.closed') }}</span>
     </div>
 
     <div v-if="b.photos?.length" class="mt-4 flex gap-2 overflow-x-auto -mx-4 px-4 snap-x">
@@ -200,55 +197,57 @@ useHead({
 
     <dl class="mt-6 space-y-2 text-sm">
       <div>
-        <dt class="text-muted">Manzil</dt>
+        <dt class="text-muted">{{ t('biz.address') }}</dt>
         <dd>{{ b.address }}</dd>
       </div>
       <div v-if="b.phones?.length">
-        <dt class="text-muted">Telefon</dt>
+        <dt class="text-muted">{{ t('biz.phone') }}</dt>
         <dd>
           <a v-for="p in b.phones" :key="p" :href="`tel:${p.replace(/\s/g, '')}`"
-             class="text-accent mr-3">{{ p }}</a>
+             class="text-accent me-3">{{ p }}</a>
         </dd>
       </div>
       <div v-if="b.telegram || b.instagram || b.website">
-        <dt class="text-muted">Havolalar</dt>
+        <dt class="text-muted">{{ t('biz.links') }}</dt>
         <dd class="flex gap-3">
           <a v-if="b.telegram" :href="`https://t.me/${b.telegram.slice(1)}`" rel="noopener"
              class="text-accent">Telegram</a>
           <a v-if="b.instagram" :href="`https://instagram.com/${b.instagram}`" rel="noopener"
              class="text-accent">Instagram</a>
           <a v-if="b.website" :href="b.website" rel="noopener"
-             class="text-accent">Sayt</a>
+             class="text-accent">{{ t('biz.site') }}</a>
         </dd>
       </div>
     </dl>
 
     <section v-if="b.hours" class="mt-6">
-      <h2 class="font-semibold mb-2">Iş vaqti</h2>
+      <h2 class="font-semibold mb-2">{{ t('biz.hours') }}</h2>
       <table class="text-sm w-full max-w-sm">
         <tbody>
           <tr v-for="d in WEEKDAYS" :key="d">
-            <td class="py-0.5 text-muted">{{ DAY_LABELS[d] }}</td>
-            <td class="py-0.5 text-right tabular-nums">{{ formatDay(b.hours[d]) }}</td>
+            <td class="py-0.5 text-muted">{{ t('day.' + d) }}</td>
+            <td class="py-0.5 text-end tabular-nums">{{ formatDay(b.hours[d]) }}</td>
           </tr>
         </tbody>
       </table>
     </section>
 
     <section class="mt-6">
-      <h2 class="font-semibold mb-2">Xaritada</h2>
+      <h2 class="font-semibold mb-2">{{ t('biz.onMap') }}</h2>
       <MapView :markers="[{ lat: b.location.lat, lng: b.location.lng, name: b.name }]" height="16rem" />
     </section>
+
+    <LazyTransitNear hydrate-on-visible :slug="b.slug" :lat="b.location.lat" :lng="b.location.lng" :city="b.city" />
 
     <ReviewSection :slug="b.slug" :business-name="b.name" />
 
     <p class="mt-8 text-sm text-muted">
-      Maʼlumot notöğrimi?
+      {{ t('biz.wrong') }}
       <a :href="`${config.public.repoUrl}/edit/main/data/businesses/${b.slug}.yaml`"
-         rel="noopener" class="text-accent">Tuzatiş yuboring</a>
-      <span class="text-muted">&nbsp;yoki&nbsp;</span>
+         rel="noopener" class="text-accent">{{ t('biz.fix') }}</a>
+      <span class="text-muted">&nbsp;{{ t('biz.or') }}&nbsp;</span>
       <a :href="`${config.public.repoUrl}/issues/new?template=tuzatish.yml`"
-         rel="noopener" class="text-accent">xabar bering</a>
+         rel="noopener" class="text-accent">{{ t('biz.report') }}</a>
     </p>
   </article>
 </template>

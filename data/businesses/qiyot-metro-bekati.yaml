@@ -1,0 +1,10 @@
+name: "Qiyot metro bekati"
+category: "transport/metro"
+district: sergeli
+address: "Halqa liniyasi, Sergeli tumani, Toşkent"
+location:
+  lat: 41.24442
+  lng: 69.30025
+description: "Toşkent metropolitenining Halqa liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

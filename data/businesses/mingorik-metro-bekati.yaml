@@ -1,0 +1,10 @@
+name: "Mingörik metro bekati"
+category: "transport/metro"
+district: mirobod
+address: "Yunusobod liniyasi, Mirobod tumani, Toşkent"
+location:
+  lat: 41.29943
+  lng: 69.27392
+description: "Toşkent metropolitenining Yunusobod liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

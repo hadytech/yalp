@@ -35,7 +35,9 @@
     "check:uzbek": "tsx scripts/check-uzbek.ts",
     "catalog": "tsx scripts/build-catalog.ts",
     "logos": "tsx scripts/logos.ts",
-    "themes": "tsx scripts/build-themes.ts"
+    "themes": "tsx scripts/build-themes.ts",
+    "metro": "tsx scripts/build-metro.ts",
+    "transit": "tsx scripts/build-transit.ts"
   },
   "dependencies": {
     "@protomaps/basemaps": "^5.7.2",

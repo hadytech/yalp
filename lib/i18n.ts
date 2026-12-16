@@ -40,6 +40,15 @@ const LOADERS: Record<Exclude<Locale, 'uz'>, () => Promise<Record<string, string
 }
 
 /** Make a language's text available. Resolves once it is; safe to call twice. */
+/**
+ * The Uzbek text that is not in every page (uz-more.ts). Pages that use it
+ * await this in setup, so it is in the prerendered HTML too.
+ */
+export async function loadExtras(): Promise<void> {
+  if ('yol.title' in messages.uz) return
+  Object.assign(messages.uz, (await import('./i18n/uz-more')).uzMore)
+}
+
 export async function loadLocale(locale: Locale): Promise<void> {
   if (locale === 'uz' || Object.keys(messages[locale]).length > 0) return
   messages[locale] = await LOADERS[locale]()

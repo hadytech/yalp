@@ -1,0 +1,10 @@
+name: "Tuzel metro bekati"
+category: "transport/metro"
+district: yashnobod
+address: "Halqa liniyasi, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29186
+  lng: 69.35641
+description: "Toşkent metropolitenining Halqa liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

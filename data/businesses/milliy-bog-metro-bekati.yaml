@@ -1,0 +1,10 @@
+name: "Milliy boğ metro bekati"
+category: "transport/metro"
+district: chilonzor
+address: "Çilonzor liniyasi, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30364
+  lng: 69.23598
+description: "Toşkent metropolitenining Çilonzor liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

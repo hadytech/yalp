@@ -158,6 +158,19 @@ export const districtsSchema = z.array(z.object({
   name: z.string().min(2),
   /** Slug from data/cities.yaml. */
   city: z.string().regex(/^[a-z0-9-]+$/),
+  /**
+   * People living there, and the YEAR that figure is from. Both or neither:
+   * a population with no date is a number nobody can judge. The year is
+   * shown with it, and nothing is filled in where no source has a figure.
+   */
+  population: z.number().int().positive().optional(),
+  populationYear: z.number().int().min(2000).max(2100).optional(),
+  /** Square kilometres, measured from the boundary in public/geo/districts.json. */
+  areaKm2: z.number().positive().optional(),
+  /** For a place with no boundary in the geometry file (Khiva city). */
+  center: z.object({ lat: z.number(), lng: z.number() }).optional(),
+}).refine((d) => (d.population === undefined) === (d.populationYear === undefined), {
+  message: 'population va populationYear birga bölişi kerak',
 })).min(1)
 
 /**
@@ -181,6 +194,10 @@ export const citiesSchema = z.array(z.object({
   center: z.object({ lat: z.number().min(37).max(46), lng: z.number().min(55).max(74) }),
   /** Exactly one city is the default: the one `/` shows. */
   default: z.boolean().optional(),
+  population: z.number().int().positive().optional(),
+  /** "2026-07-01" or just "2023". */
+  populationAsOf: z.string().optional(),
+  areaKm2: z.number().positive().optional(),
 })).min(1).superRefine((cities, ctx) => {
   const defaults = cities.filter((c) => c.default)
   if (defaults.length !== 1) {

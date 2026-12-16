@@ -18,12 +18,13 @@ defineProps<{
   hrefFor: (slug: string) => string
 }>()
 
+const { t, name } = useI18n()
 </script>
 
 <template>
   <nav
     class="flex border-b border-line"
-    aria-label="Şahar tanlaş"
+    :aria-label="t('city.pick')"
   >
     <NuxtLink
       v-for="c in cities"
@@ -33,7 +34,7 @@ defineProps<{
       :class="c.slug === current ? 'text-ink' : 'text-muted'"
       :aria-current="c.slug === current ? 'page' : undefined"
     >
-      {{ c.name }}
+      {{ name('city', c.slug, c.name) }}
       <span v-if="c.count" class="ms-1 text-xs text-muted tabular-nums">{{ c.count }}</span>
       <!-- The underline is the whole indicator. A filled pill would read
            as a button you press rather than the tab you are on. -->

@@ -190,6 +190,11 @@ export default defineNuxtConfig({
           ? ['/api/facets', '/api/list', ...published.map((b) => `/api/business/${b.slug}`)]
           : []),
         ...cityRoutes,
+        // Every city's districts overview: the default city's is /tumanlar.
+        '/tumanlar',
+        '/metro',
+        '/yol',
+        ...cityRoutes.map((r) => `${r}/tumanlar`),
         ...landingRoutes,
         ...districtRoutes,
         ...categoryRoutes,
