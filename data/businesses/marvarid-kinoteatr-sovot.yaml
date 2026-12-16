@@ -1,0 +1,11 @@
+name: "Marvarid kinoteatr"
+city: xorazm
+category: "diqqatga-sazovor/teatr"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66043
+  lng: 60.27647
+description: "Şovotdagi madaniyat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025784262 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

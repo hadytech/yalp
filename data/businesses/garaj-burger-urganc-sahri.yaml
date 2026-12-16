@@ -1,0 +1,12 @@
+name: "Garaj Burger"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56186
+  lng: 60.63067
+description: "Urganç şahridagi fast food."
+phones: ["+998 97 515 99 99"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6255273585 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

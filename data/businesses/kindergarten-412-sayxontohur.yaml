@@ -1,0 +1,11 @@
+name: "Kindergarten №: 412"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32662
+  lng: 69.25924
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1218026860 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

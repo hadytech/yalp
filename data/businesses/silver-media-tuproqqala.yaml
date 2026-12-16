@@ -1,0 +1,11 @@
+name: "Silver media"
+city: xorazm
+category: "savdo/texnika"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21445
+  lng: 61.31443
+description: "Tuproqqalʼadagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6295938868 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

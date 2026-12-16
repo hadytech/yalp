@@ -1,0 +1,11 @@
+name: "Coffy Doggy"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37934
+  lng: 60.35691
+description: "Xiva tumanidagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14208608307 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "COMPUTERS"
+city: xorazm
+category: "savdo/kompyuter"
+district: urganch-shahri
+address: "Tinçlik köçasi 1, Urganç şahri, Xorazm"
+location:
+  lat: 41.55872
+  lng: 60.62138
+description: "Urganç şahridagi kompyuter dökoni."
+phones: ["+998 91 277 44 66"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5240594721 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

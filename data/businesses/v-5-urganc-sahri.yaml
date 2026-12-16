@@ -1,0 +1,11 @@
+name: "V-5"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Turkiston köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53071
+  lng: 60.67769
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5648990015 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

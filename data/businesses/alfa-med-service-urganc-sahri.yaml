@@ -1,0 +1,11 @@
+name: "Alfa Med Service"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi 56, Urganç şahri, Xorazm"
+location:
+  lat: 41.55778
+  lng: 60.63159
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4362246891 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

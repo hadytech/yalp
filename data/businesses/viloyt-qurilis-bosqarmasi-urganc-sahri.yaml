@@ -1,0 +1,11 @@
+name: "Viloyt quriliş boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "30, Urganç şahri, Xorazm"
+location:
+  lat: 41.54911
+  lng: 60.63292
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1120721213 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

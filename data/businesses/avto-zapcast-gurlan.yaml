@@ -1,0 +1,11 @@
+name: "Avto Zapçast"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84393
+  lng: 60.39161
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799157439 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

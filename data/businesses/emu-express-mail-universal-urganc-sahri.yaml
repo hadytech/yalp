@@ -1,0 +1,12 @@
+name: "Emu Express Mail Universal"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55477
+  lng: 60.62874
+description: "Urganç şahridagi poçta."
+phones: ["+998 95 620 63 33"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5056224327 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

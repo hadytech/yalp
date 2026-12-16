@@ -1,0 +1,11 @@
+name: "Javohir baliq taomlari"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Termiz köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54286
+  lng: 60.62392
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6484464478 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

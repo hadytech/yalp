@@ -1,0 +1,11 @@
+name: "Al-Beruniy International School"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "3/1, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31878
+  lng: 69.22963
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/103531589 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

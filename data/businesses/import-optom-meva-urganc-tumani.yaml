@@ -1,0 +1,11 @@
+name: "Import optom meva"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.54079
+  lng: 60.60017
+description: "Urganç tumanidagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896453392 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

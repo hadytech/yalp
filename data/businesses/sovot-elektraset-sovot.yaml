@@ -1,0 +1,11 @@
+name: "Şovot Elektraset"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66118
+  lng: 60.26890
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300042 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

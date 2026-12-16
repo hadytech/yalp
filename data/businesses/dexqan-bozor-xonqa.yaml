@@ -1,0 +1,11 @@
+name: "DEXQAN BOZOR"
+city: xorazm
+category: "savdo/bozor"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47698
+  lng: 60.77594
+description: "Xonqadagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097768469 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

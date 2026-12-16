@@ -1,0 +1,11 @@
+name: "Kindergarten No. 469 Nikhol"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.30586
+  lng: 69.15795
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1395144123 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

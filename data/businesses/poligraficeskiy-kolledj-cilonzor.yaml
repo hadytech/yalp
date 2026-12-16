@@ -1,0 +1,11 @@
+name: "Poligrafiçeskiy kolledj"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27364
+  lng: 69.22094
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/191214952 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

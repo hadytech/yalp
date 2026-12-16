@@ -1,0 +1,14 @@
+name: "Ucell"
+city: xorazm
+category: "xizmat/boshqa"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32455
+  lng: 61.06896
+description: "Hazoraspdagi xizmat."
+phones: ["+998 50 800 81 23"]
+website: "https://ucell.uz"
+logo: ucell-hazorasp.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11414709736 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

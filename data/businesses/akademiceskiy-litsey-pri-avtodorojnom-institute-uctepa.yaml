@@ -1,0 +1,11 @@
+name: "Akademicheskiy litsey pri Avtodorojnom institute"
+city: toshkent
+category: "talim/kollej"
+district: uchtepa
+address: "Toşkent halqa avtomobil yöli, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.26557
+  lng: 69.15019
+description: "Uçtepadagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4320670196 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

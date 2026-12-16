@@ -1,0 +1,11 @@
+name: "Detskaya Şkola Muziki i Iskusstv №26"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36956
+  lng: 69.26831
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4599535443 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

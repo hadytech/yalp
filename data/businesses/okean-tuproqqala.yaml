@@ -1,0 +1,11 @@
+name: "Okean"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21504
+  lng: 61.31538
+description: "Tuproqqalʼadagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6295938867 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

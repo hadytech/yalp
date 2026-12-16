@@ -1,0 +1,11 @@
+name: "Fayz-Baraka"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21651
+  lng: 61.30768
+description: "Tuproqqalʼadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6295938855 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

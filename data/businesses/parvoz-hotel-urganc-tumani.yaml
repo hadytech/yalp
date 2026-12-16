@@ -1,0 +1,11 @@
+name: "Parvoz Hotel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch
+address: "Улица Замахшарий;Ургенчский район махалля Ок-Ариклар дом. 6, Urganç tumani, Xorazm"
+location:
+  lat: 41.58293
+  lng: 60.62142
+description: "Urganç tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11808939205 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

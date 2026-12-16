@@ -1,0 +1,13 @@
+name: "SpeakUp Language Center"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Farhod köçasi 2, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28281
+  lng: 69.19093
+description: "Uçtepadagi maktab."
+website: "http://www.speak-up.uz"
+logo: speakup-language-center-uctepa.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5829827485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Nasiba Tabib Urganç"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Firdavsiy köçasi 4 yulak, Urganç şahri, Xorazm"
+location:
+  lat: 41.54552
+  lng: 60.64925
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5779671754 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

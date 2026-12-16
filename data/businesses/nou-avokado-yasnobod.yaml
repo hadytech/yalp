@@ -1,0 +1,11 @@
+name: "NOU Avokado"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Qorasuv köçasi 2, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29319
+  lng: 69.34167
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5033457125 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

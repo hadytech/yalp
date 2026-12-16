@@ -1,0 +1,11 @@
+name: "RAXIMOV DOXTOR"
+city: xorazm
+category: "sogliq/klinika"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47188
+  lng: 60.78973
+description: "Xonqadagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14026240391 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

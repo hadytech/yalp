@@ -1,0 +1,11 @@
+name: "Detskiy sad \"Navruz\""
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yunus Rajabiy köçasi 8а, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.30442
+  lng: 69.26244
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/408515447 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

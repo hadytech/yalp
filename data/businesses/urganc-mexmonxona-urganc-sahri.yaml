@@ -1,0 +1,11 @@
+name: "Urganç mexmonxona"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Al-Beruniy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55354
+  lng: 60.63253
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/322447268 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Global Elite School"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Çilonzor 13-mavze, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29303
+  lng: 69.18695
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1510142939 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

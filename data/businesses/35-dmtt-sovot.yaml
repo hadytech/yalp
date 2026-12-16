@@ -1,0 +1,11 @@
+name: "35-DMTT"
+city: xorazm
+category: "talim/bogcha"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.64189
+  lng: 60.40917
+description: "Şovotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1278063220 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

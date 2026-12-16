@@ -1,0 +1,11 @@
+name: "Navruz dukoni"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Navbahor köçasi 5 yulak, Urganç şahri, Xorazm"
+location:
+  lat: 41.58754
+  lng: 60.58526
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015826625 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "MMT 558"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29235
+  lng: 69.36040
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/190544203 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

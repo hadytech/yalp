@@ -1,0 +1,11 @@
+name: "29-maktab"
+city: toshkent
+category: "talim/maktab"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.23859
+  lng: 69.25532
+description: "Sergelidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/304768344 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

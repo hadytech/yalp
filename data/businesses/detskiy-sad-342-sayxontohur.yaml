@@ -1,0 +1,12 @@
+name: "Detskiy sad №342"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Аль-Хорезми улица 16, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.34216
+  lng: 69.19738
+description: "Şayxontohurdagi boğça."
+phones: ["+998 71 246 82 77"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/706920081 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

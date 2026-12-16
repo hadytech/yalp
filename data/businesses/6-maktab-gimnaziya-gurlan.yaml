@@ -1,0 +1,11 @@
+name: "6-maktab, gimnaziya"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "M.Bobur köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.84691
+  lng: 60.39452
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198251884 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

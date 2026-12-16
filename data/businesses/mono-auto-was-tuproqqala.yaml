@@ -1,0 +1,12 @@
+name: "Mono Auto Wash"
+city: xorazm
+category: "avto/avtoservis"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21616
+  lng: 61.31530
+description: "Tuproqqalʼadagi avtoservis."
+phones: ["+998 93 708 61 02"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8208485406 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

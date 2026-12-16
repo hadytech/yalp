@@ -1,0 +1,11 @@
+name: "Dom pizza"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58033
+  lng: 60.60632
+description: "Urganç tumanidagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875632129 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

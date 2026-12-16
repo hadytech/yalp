@@ -1,0 +1,11 @@
+name: "Louren Atelye"
+city: xorazm
+category: "savdo/kiyim"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57170
+  lng: 60.61146
+description: "Urganç şahridagi kiyim dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874823165 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

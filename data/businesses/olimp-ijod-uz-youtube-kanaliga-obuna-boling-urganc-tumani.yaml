@@ -1,0 +1,12 @@
+name: "Olimp IJOD UZ YOUTUBE KANALIGA OBUNA BÖLING"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55338
+  lng: 60.59283
+description: "Urganç tumanidagi restoran."
+website: "https://youtu.be/cuLybHTSJrE"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6132659886 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "258-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37487
+  lng: 69.31495
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/334989144 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xayot"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31066
+  lng: 61.08973
+description: "Hazoraspdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5372124821 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

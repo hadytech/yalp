@@ -1,0 +1,11 @@
+name: "Sultonboy stroy sentr"
+city: xorazm
+category: "savdo/dokon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.69208
+  lng: 60.28269
+description: "Şovotdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236526 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

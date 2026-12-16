@@ -1,0 +1,11 @@
+name: "Jasur market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.77269
+  lng: 60.17995
+description: "Şovotdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739800 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Aline education"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30334
+  lng: 69.24753
+description: "Çilonzordagi maktab."
+website: "https://aline.gl.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6669943280 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Wisdom Star"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Beltepa 8-ötiş köçasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.34288
+  lng: 69.16954
+description: "Şayxontohurdagi maktab."
+phones: ["+998 97 260 66 11"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11468873559 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

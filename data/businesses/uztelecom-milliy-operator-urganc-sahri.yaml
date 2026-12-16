@@ -1,0 +1,11 @@
+name: "\"UzTeleCom\" Milliy Operator"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "улица Н. Кубро 7, Urganç şahri, Xorazm"
+location:
+  lat: 41.54222
+  lng: 60.64343
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4497088589 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

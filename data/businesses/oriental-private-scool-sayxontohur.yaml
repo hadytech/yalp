@@ -1,0 +1,11 @@
+name: "Oriental Private School"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Taxtapul köçasi 19, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33901
+  lng: 69.26494
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1196778089 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Metan"
+city: xorazm
+category: "avto/yoqilgi"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.74467
+  lng: 60.32470
+description: "Şovotdagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1327790832 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Ata Murat Matriza Kasbegi Mosque"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37971
+  lng: 60.35882
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/1958219253 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Muhayyo"
+city: xorazm
+category: "gozallik/salon"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31304
+  lng: 61.08914
+description: "Hazoraspdagi gözallik saloni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11950027220 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

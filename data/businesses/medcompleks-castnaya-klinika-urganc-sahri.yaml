@@ -1,0 +1,11 @@
+name: "\"MedCompleks\" Çastnaya Klinika"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "улица Ю.Бобожонова, Urganç şahri, Xorazm"
+location:
+  lat: 41.55753
+  lng: 60.63054
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4444157791 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

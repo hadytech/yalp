@@ -1,0 +1,11 @@
+name: "Esabiy MFY"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.89005
+  lng: 60.40177
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11871582215 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

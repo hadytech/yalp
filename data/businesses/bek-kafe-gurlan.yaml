@@ -1,0 +1,11 @@
+name: "Bek kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84050
+  lng: 60.37559
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198425703 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

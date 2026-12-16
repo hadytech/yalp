@@ -1,0 +1,11 @@
+name: "Xazorasp Mol bozori"
+city: xorazm
+category: "savdo/bozor"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31041
+  lng: 61.10590
+description: "Hazoraspdagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6289197394 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

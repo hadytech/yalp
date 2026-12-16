@@ -1,0 +1,11 @@
+name: "28  MAKTAB POBEDA"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.45989
+  lng: 60.80277
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762161828 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Sputnik apteka"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Navruz köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.58772
+  lng: 60.58415
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015826921 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

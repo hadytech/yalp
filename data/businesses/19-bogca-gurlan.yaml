@@ -1,0 +1,11 @@
+name: "19-Boğça"
+city: xorazm
+category: "talim/bogcha"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.93620
+  lng: 60.41053
+description: "Gurlandagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11870861812 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

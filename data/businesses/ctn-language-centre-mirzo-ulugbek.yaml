@@ -1,0 +1,12 @@
+name: "CTN Language Centre"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31884
+  lng: 69.35742
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 99 664 06 06"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11331050269 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

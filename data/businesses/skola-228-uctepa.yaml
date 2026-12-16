@@ -1,0 +1,11 @@
+name: "Şkola №228"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29573
+  lng: 69.18165
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/399829026 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

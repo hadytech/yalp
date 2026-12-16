@@ -1,0 +1,11 @@
+name: "Şkola-internat dlya slaboslişaşçix 102"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Muxbir köçasi 1, Olmazor tumani, Toşkent"
+location:
+  lat: 41.36391
+  lng: 69.19287
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/142232049 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

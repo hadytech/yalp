@@ -1,0 +1,13 @@
+name: "Xiva Abu Ali ibn Sino nomidagi Jamoat salomatligi texnikumi"
+city: xorazm
+category: "talim/kollej"
+district: xiva
+address: "Feruz köçasi 104, Xiva tumani, Xorazm"
+location:
+  lat: 41.38858
+  lng: 60.35409
+description: "Xiva tumanidagi kollej."
+phones: ["+998 62 337 83 75"]
+website: "https://xivatibbiyottexnikum.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1504754481 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

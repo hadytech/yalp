@@ -1,0 +1,11 @@
+name: "Tashkent College of Personnel Management and Labor Protection"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29373
+  lng: 69.19969
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/175198675 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

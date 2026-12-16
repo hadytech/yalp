@@ -1,0 +1,14 @@
+name: "NBU"
+city: xorazm
+category: "moliya/bank"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.53009
+  lng: 60.34871
+description: "Qöşköpirdagi bank."
+phones: ["+998 78 147 15 62"]
+website: "https://nbu.uz"
+logo: nbu-qoskopir.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12211156664 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Akfa stroy material"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83992
+  lng: 60.38110
+description: "Gurlandagi savdo markazi."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198637425 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

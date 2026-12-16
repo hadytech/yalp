@@ -1,0 +1,11 @@
+name: "Olmazor ixtisoslaştirilgan maktab"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33512
+  lng: 69.24813
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1312468407 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Pitnak District Medical Association"
+city: xorazm
+category: "sogliq/klinika"
+district: tuproqqala
+address: "Xorazm köçasi 15, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22863
+  lng: 61.30422
+description: "Tuproqqalʼadagi şifoxona."
+phones: ["+998 62 305 31 13"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/793126273 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

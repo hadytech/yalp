@@ -1,0 +1,14 @@
+name: "Hamkorbank"
+city: xorazm
+category: "moliya/bank"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32434
+  lng: 61.06829
+description: "Hazoraspdagi bank."
+phones: ["+998 78 150 91 25"]
+website: "https://hamkorbank.uz/"
+logo: hamkorbank-hazorasp.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6289197391 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

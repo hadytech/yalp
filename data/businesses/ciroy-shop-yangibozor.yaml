@@ -1,0 +1,11 @@
+name: "Chiroy SHOP"
+city: xorazm
+category: "savdo/kiyim"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70971
+  lng: 60.52799
+description: "Yangibozordagi kiyim dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989879693 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

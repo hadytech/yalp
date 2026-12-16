@@ -1,0 +1,12 @@
+name: "Özbegim"
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: hazorasp
+address: "улица Э. Гаязова, Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31031
+  lng: 61.08950
+description: "Hazoraspdagi qahvaxona."
+phones: ["+998 99 744 44 66"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8863874417 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

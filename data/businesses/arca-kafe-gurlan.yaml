@@ -1,0 +1,11 @@
+name: "Arça kafe"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85515
+  lng: 60.38344
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799118560 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

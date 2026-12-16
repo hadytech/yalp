@@ -1,0 +1,11 @@
+name: "Maykop kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84995
+  lng: 60.34368
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11869796775 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

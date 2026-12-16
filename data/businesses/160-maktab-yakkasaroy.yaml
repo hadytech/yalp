@@ -1,0 +1,11 @@
+name: "160-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29195
+  lng: 69.26264
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/5194462 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

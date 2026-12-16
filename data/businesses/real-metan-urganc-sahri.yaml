@@ -1,0 +1,11 @@
+name: "Real Metan"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "улица Хамид Алимджан, Urganç şahri, Xorazm"
+location:
+  lat: 41.55676
+  lng: 60.59821
+description: "Urganç şahridagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4674716393 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

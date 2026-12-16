@@ -1,0 +1,11 @@
+name: "Ugolok"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31415
+  lng: 61.08924
+description: "Hazoraspdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6289197393 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

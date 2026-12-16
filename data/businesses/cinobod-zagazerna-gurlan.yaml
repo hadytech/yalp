@@ -1,0 +1,11 @@
+name: "Çinobod Zagazerna"
+city: xorazm
+category: "savdo/dokon"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.79633
+  lng: 60.32835
+description: "Gurlandagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11868980070 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

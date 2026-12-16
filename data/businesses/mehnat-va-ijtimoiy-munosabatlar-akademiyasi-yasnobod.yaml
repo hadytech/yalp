@@ -1,0 +1,12 @@
+name: "Mehnat va ijtimoiy munosabatlar akademiyasi"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Milliy boğ şox köçasi, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.33270
+  lng: 69.41132
+description: "Yaşnoboddagi kollej."
+website: "https://www.atso.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/483203357 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "maktab"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Qadiryat köçasi 9, Gurlan tumani, Xorazm"
+location:
+  lat: 41.84726
+  lng: 60.38087
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762204937 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

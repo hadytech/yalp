@@ -1,0 +1,11 @@
+name: "Bivşiy Dom Peçati"
+city: xorazm
+category: "savdo/kompyuter"
+district: urganch-shahri
+address: "Islom Karimov köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55120
+  lng: 60.62402
+description: "Urganç şahridagi kompyuter dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450370791 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

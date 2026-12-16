@@ -1,0 +1,11 @@
+name: "Baxrom xod-dog"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54736
+  lng: 60.64406
+description: "Urganç şahridagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896722144 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

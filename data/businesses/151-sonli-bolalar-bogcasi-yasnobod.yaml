@@ -1,0 +1,11 @@
+name: "151-sonli Bolalar Boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28175
+  lng: 69.34560
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/528345143 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

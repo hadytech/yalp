@@ -1,0 +1,11 @@
+name: "Ogoxiy"
+city: xorazm
+category: "diqqatga-sazovor/teatr"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55084
+  lng: 60.63284
+description: "Urganç şahridagi madaniyat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7773092512 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

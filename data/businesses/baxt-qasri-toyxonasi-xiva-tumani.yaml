@@ -1,0 +1,12 @@
+name: "Baxt qasri töyxonasi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.34923
+  lng: 60.32425
+description: "Xiva tumanidagi restoran."
+phones: ["+998 91 430 33 30"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13306536499 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

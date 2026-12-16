@@ -1,0 +1,11 @@
+name: "Şkola №15 im. Şaydakova"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Uzbekiston ovozi köçasi 27/7, Urganç şahri, Xorazm"
+location:
+  lat: 41.55495
+  lng: 60.63889
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/455246626 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

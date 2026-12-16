@@ -1,0 +1,11 @@
+name: "Evrika"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.19061
+  lng: 69.21089
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/9743449 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

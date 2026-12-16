@@ -1,0 +1,14 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38979
+  lng: 60.34638
+description: "Xiva tumanidagi bank."
+phones: ["+998 71 210 20 02"]
+website: "https://xb.uz"
+logo: xalq-banki-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11134262813 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

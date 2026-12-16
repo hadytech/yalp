@@ -1,0 +1,11 @@
+name: "Moyka"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85159
+  lng: 60.39934
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11925394522 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

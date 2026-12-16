@@ -1,0 +1,12 @@
+name: "Şkola №129"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "1, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.30825
+  lng: 69.16901
+description: "Uçtepadagi maktab."
+phones: ["+998 71 247 78 62"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/335699712 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

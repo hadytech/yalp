@@ -1,0 +1,11 @@
+name: "Şkola №72"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Mirobod köçasi 14, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29936
+  lng: 69.26529
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2333885 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

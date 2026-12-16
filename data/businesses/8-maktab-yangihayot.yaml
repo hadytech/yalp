@@ -1,0 +1,11 @@
+name: "8-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.20724
+  lng: 69.21655
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/183817023 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Döppi"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37597
+  lng: 60.35901
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14207038205 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

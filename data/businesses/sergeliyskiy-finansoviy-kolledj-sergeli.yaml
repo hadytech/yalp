@@ -1,0 +1,11 @@
+name: "Sergeliyskiy Finansoviy kolledj"
+city: toshkent
+category: "talim/kollej"
+district: sergeli
+address: "Yangi sirğali köçasi, Sergeli tumani, Toşkent"
+location:
+  lat: 41.21154
+  lng: 69.23195
+description: "Sergelidagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/466891944 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

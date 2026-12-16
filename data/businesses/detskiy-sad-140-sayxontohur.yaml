@@ -1,0 +1,11 @@
+name: "Detskiy sad №140"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32555
+  lng: 69.22748
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/590019678 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

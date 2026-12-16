@@ -1,0 +1,11 @@
+name: "Feniks"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47980
+  lng: 60.76539
+description: "Xonqadagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5464485527 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

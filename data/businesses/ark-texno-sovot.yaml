@@ -1,0 +1,11 @@
+name: "ARK TEXNO"
+city: xorazm
+category: "savdo/texnika"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65905
+  lng: 60.28686
+description: "Şovotdagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300067 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

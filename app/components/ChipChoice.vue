@@ -79,7 +79,7 @@ const id = useId()
           :value="o.slug"
           class="sr-only"
         >
-        <span v-if="o.icon" aria-hidden="true">{{ o.icon }}</span>
+        <Icon3d v-if="o.icon" :name="o.icon" :size="18" />
         {{ o.name }}
       </label>
     </div>

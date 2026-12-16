@@ -1,0 +1,12 @@
+name: "Remont Gruzovikov"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58395
+  lng: 60.61192
+description: "Urganç tumanidagi avtoservis."
+phones: ["+998 97 513 99 97"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6598736390 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

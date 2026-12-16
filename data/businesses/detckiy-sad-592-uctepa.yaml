@@ -1,0 +1,11 @@
+name: "Detckiy sad №592"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.26576
+  lng: 69.15644
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1550636526 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "NanoTeç"
+city: xorazm
+category: "savdo/kompyuter"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55515
+  lng: 60.62901
+description: "Urganç şahridagi kompyuter dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5056224328 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

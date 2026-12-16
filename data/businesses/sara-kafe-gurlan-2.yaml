@@ -1,0 +1,11 @@
+name: "Sara kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83558
+  lng: 60.38772
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/394040144 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

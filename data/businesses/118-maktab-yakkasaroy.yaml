@@ -1,0 +1,11 @@
+name: "118-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Glinka köçasi 21, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28804
+  lng: 69.26004
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/180954707 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

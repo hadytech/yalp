@@ -1,0 +1,11 @@
+name: "Mʼaşal Dukon"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "2, Urganç şahri, Xorazm"
+location:
+  lat: 41.54452
+  lng: 60.61479
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5056239124 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Şkola N 50"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29898
+  lng: 69.39185
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5878352387 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

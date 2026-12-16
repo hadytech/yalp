@@ -1,0 +1,12 @@
+name: "Akademiçeskiy litsey pri UzGUMYa №2"
+city: toshkent
+category: "talim/kollej"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28466
+  lng: 69.25513
+description: "Yakkasaroydagi kollej."
+website: "http://www.litsey2.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/340058228 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

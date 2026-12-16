@@ -1,0 +1,11 @@
+name: "42-maktab, litsey"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "N. Kubro köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.85614
+  lng: 60.38582
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761798010 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

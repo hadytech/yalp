@@ -1,0 +1,14 @@
+name: "Biznesni Rivojlantiriş Banki"
+city: xorazm
+category: "moliya/bank"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47551
+  lng: 60.76238
+description: "Xonqadagi bank."
+phones: ["+998 78 150 00 55"]
+website: "https://brb.uz"
+logo: biznesni-rivojlantiris-banki-xonqa.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1478525962 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

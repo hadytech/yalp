@@ -1,0 +1,11 @@
+name: "DPD Post Delivery"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56209
+  lng: 60.65928
+description: "Urganç şahridagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11555916569 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

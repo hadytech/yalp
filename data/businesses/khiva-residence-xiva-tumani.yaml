@@ -1,0 +1,14 @@
+name: "Khiva Residence"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Najmiddin kubro köçasi Янги турмуш, Xiva tumani, Xorazm"
+location:
+  lat: 41.38325
+  lng: 60.36014
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 93 617 64 67"]
+website: "https://khivaresidence.uz"
+logo: khiva-residence-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/785891051 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

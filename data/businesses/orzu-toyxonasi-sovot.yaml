@@ -1,0 +1,11 @@
+name: "Orzu töyxonasi"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.75781
+  lng: 60.09160
+description: "Şovotdagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035864368 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

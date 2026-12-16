@@ -1,0 +1,11 @@
+name: "BVO Amudarʼya"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54085
+  lng: 60.60340
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827077353 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

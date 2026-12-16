@@ -1,0 +1,11 @@
+name: "Uçebniy tsentr EZZO"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Farobiy köçasi 338а, Olmazor tumani, Toşkent"
+location:
+  lat: 41.34388
+  lng: 69.21176
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4994993721 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

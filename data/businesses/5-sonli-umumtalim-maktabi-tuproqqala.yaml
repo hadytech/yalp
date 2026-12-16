@@ -1,0 +1,11 @@
+name: "5 - sonli umumtaʼlim maktabi"
+city: xorazm
+category: "talim/maktab"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22282
+  lng: 61.32201
+description: "Tuproqqalʼadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/882659399 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

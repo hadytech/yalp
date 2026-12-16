@@ -1,0 +1,12 @@
+name: "192-maktab"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Qurğonça köçasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32651
+  lng: 69.19904
+description: "Şayxontohurdagi maktab."
+phones: ["+998 71 243 36 96"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/115955556 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

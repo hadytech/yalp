@@ -1,0 +1,11 @@
+name: "\"Odomboy\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47410
+  lng: 60.77342
+description: "Xonqadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5464485341 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

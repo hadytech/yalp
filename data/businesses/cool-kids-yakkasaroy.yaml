@@ -1,0 +1,11 @@
+name: "Cool Kids"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Tafakkur köçasi 24, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29578
+  lng: 69.26166
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13799873677 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

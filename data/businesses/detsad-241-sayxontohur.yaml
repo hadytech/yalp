@@ -1,0 +1,11 @@
+name: "Detsad №241"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Humdonsoy köçasi 8, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30527
+  lng: 69.21053
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2338867 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

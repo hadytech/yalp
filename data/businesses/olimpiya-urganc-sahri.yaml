@@ -1,0 +1,11 @@
+name: "\"Olimpiya\""
+city: xorazm
+category: "sport/sport-zal"
+district: urganch-shahri
+address: "18, Urganç şahri, Xorazm"
+location:
+  lat: 41.56611
+  lng: 60.60464
+description: "Urganç şahridagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/413824163 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "40 GUJUM kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.57510
+  lng: 60.60440
+description: "Urganç tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11879222490 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

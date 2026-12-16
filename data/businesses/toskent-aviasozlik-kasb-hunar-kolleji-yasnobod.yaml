@@ -1,0 +1,12 @@
+name: "Toşkent Aviasozlik kasb-hunar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Parkent köçasi 331, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29802
+  lng: 69.35211
+description: "Yaşnoboddagi kollej."
+website: "http://aviakollej.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/179410473 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

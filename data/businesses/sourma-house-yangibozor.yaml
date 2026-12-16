@@ -1,0 +1,11 @@
+name: "Şourma house"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71708
+  lng: 60.52174
+description: "Yangibozordagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989840494 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

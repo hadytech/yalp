@@ -1,0 +1,11 @@
+name: "2-Respublika Abu Ali ibn Sino nomidagi jamoat salomatligi texnikumi"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Turkqörğon köçasi 9, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.34172
+  lng: 69.26552
+description: "Şayxontohurdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/480203533 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

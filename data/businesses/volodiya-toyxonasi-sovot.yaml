@@ -1,0 +1,11 @@
+name: "Volodiya töyxonasi"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.74200
+  lng: 60.20610
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739791 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

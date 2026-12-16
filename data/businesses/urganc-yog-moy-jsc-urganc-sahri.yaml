@@ -1,0 +1,13 @@
+name: "\"Urganç Yoğ-Moy\" JSC"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "I. Dosova köçasi 2, Urganç şahri, Xorazm"
+location:
+  lat: 41.53055
+  lng: 60.62142
+description: "Urganç şahridagi xizmat."
+phones: ["+998 62 224 57 57"]
+website: "https://www.urganchyog.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6393093185 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

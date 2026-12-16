@@ -1,0 +1,13 @@
+name: "BYD Pragramma ( Rus+ Uzbek)"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Bahtli kelajak köçasi 15 yulak 1, Urganç şahri, Xorazm"
+location:
+  lat: 41.55293
+  lng: 60.59807
+description: "Urganç şahridagi texnika dökoni."
+phones: ["+998 90 649 89 69"]
+website: "http://Carservis.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11681750870 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

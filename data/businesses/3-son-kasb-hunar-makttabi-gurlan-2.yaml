@@ -1,0 +1,11 @@
+name: "3-son kasb-hunar makttabi"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.91685
+  lng: 60.19555
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/7349087 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

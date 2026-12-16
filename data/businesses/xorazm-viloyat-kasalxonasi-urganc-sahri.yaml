@@ -1,0 +1,11 @@
+name: "Xorazm viloyat kasalxonasi"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "2, Urganç şahri, Xorazm"
+location:
+  lat: 41.55926
+  lng: 60.63456
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/322447267 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

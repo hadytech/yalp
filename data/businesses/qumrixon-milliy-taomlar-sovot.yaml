@@ -1,0 +1,11 @@
+name: "Qumrixon milliy taomlar"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65310
+  lng: 60.27256
+description: "Şovotdagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300046 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

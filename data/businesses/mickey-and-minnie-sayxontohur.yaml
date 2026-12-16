@@ -1,0 +1,11 @@
+name: "Mickey and Minnie"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32129
+  lng: 69.25804
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11306642892 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

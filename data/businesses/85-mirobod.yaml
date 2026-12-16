@@ -1,0 +1,11 @@
+name: "85"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24617
+  lng: 69.31472
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/318216606 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xorazm viloyat IIB"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Nukus köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55759
+  lng: 60.62550
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125542873 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

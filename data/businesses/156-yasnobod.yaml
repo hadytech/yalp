@@ -1,0 +1,11 @@
+name: "156"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.26650
+  lng: 69.31740
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/1807538 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

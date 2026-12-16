@@ -1,0 +1,11 @@
+name: "Favqulotta vaziyatlar boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Шерозий улица 12, Urganç şahri, Xorazm"
+location:
+  lat: 41.55441
+  lng: 60.62793
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125544101 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

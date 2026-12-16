@@ -1,0 +1,11 @@
+name: "maktab"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Buxoro köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56519
+  lng: 60.61354
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/826235456 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

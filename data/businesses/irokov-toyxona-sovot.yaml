@@ -1,0 +1,11 @@
+name: "IROKOV TÖYXONA"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66352
+  lng: 60.30371
+description: "Şovotdagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1335029996 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

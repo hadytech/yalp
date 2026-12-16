@@ -1,0 +1,14 @@
+name: "Seven School Istirohat"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32761
+  lng: 69.18475
+description: "Şayxontohurdagi maktab."
+phones: ["+998 55 555 80 80"]
+website: "https://sevenschool.uz"
+logo: seven-scool-istirohat-sayxontohur.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13926346502 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Yangibolar Tumani Hokimligi"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71638
+  lng: 60.52424
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11958964293 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

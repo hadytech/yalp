@@ -1,0 +1,11 @@
+name: "Detskiy sad №484"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32849
+  lng: 69.25179
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/673139465 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

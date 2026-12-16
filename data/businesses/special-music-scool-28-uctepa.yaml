@@ -1,0 +1,11 @@
+name: "Special music school №28"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Байрам улица, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31690
+  lng: 69.18171
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/664583689 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

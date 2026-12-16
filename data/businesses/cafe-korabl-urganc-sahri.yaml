@@ -1,0 +1,13 @@
+name: "Cafe \"Korabl\""
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55120
+  lng: 60.61499
+description: "Urganç şahridagi kafe."
+website: "https://youtu.be/X4I7ibDy7Lo"
+logo: cafe-korabl-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4609557829 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

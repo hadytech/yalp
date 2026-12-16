@@ -1,0 +1,11 @@
+name: "POKARNI"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47248
+  lng: 60.76909
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123085448 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

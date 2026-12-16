@@ -1,0 +1,12 @@
+name: "Bucheon University in Tashkent (IT kampus)"
+city: toshkent
+category: "talim/kollej"
+district: mirzo-ulugbek
+address: "Mustaqillik şoh köçasi 7, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31309
+  lng: 69.28302
+description: "Mirzo Uluğbekdagi kollej."
+website: "https://bucheon.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1323491687 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

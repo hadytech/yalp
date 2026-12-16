@@ -1,0 +1,12 @@
+name: "Kislarod balon Zaprafka"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53276
+  lng: 60.66106
+description: "Urganç şahridagi yoqilği quyiş."
+phones: ["+998 99 506 36 44"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7556869586 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

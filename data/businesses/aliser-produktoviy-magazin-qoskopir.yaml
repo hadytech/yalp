@@ -1,0 +1,11 @@
+name: "\"Alişer\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.53376
+  lng: 60.33967
+description: "Qöşköpirdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5484161522 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

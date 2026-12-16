@@ -1,0 +1,11 @@
+name: "School №181"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28281
+  lng: 69.19677
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/201954409 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

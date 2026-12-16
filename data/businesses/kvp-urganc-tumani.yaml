@@ -1,0 +1,11 @@
+name: "KVP"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.51972
+  lng: 60.52323
+description: "Urganç tumanidagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4970228226 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

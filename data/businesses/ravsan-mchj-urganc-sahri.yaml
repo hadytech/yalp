@@ -1,0 +1,12 @@
+name: "Ravşan MCHJ"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Xonqa köçasi 138A, Urganç şahri, Xorazm"
+location:
+  lat: 41.53398
+  lng: 60.66086
+description: "Urganç şahridagi avtoservis."
+phones: ["+998 62 225 57 63"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6540519737 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

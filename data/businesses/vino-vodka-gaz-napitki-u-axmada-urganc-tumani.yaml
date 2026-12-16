@@ -1,0 +1,12 @@
+name: "Vino-Vodka-Gaz.napitki u Axmada"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.57343
+  lng: 60.60178
+description: "Urganç tumanidagi oziq-ovqat dökoni."
+phones: ["+998 94 230 74 78"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6598736388 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

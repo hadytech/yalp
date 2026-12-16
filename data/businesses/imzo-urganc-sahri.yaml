@@ -1,0 +1,11 @@
+name: "IMZO"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Xonqa köçasi 36/3, Urganç şahri, Xorazm"
+location:
+  lat: 41.54366
+  lng: 60.62731
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/186295405 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

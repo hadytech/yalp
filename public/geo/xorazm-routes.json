@@ -1,5 +1,5 @@
 {
- "source": "Oʻzbekiston Respublikasi Transport vazirligi Xorazm viloyati transport boshqarmasining ochiq tender eʼlonlari (30-sentabr – 27-noyabr 2026) va foydalanuvchi taqdim etgan 1-E xaritasi va 24-yoʻnalish jadvali",
+ "source": "Oʻzbekiston Respublikasi Transport vazirligi Xorazm viloyati transport boshqarmasining ochiq tender eʼlonlari (5-iyul – 27-noyabr 2026) va foydalanuvchi taqdim etgan 1-E xaritasi va 24-yoʻnalish jadvali",
  "note": "Eʼlonlarda faqat yoʻnalish raqami, nomi va turi bor; bekatlar roʻyxati yoʻq.",
  "routes": [
   {
@@ -37,10 +37,40 @@
    "to": "Çolish (Urganç tumani)"
   },
   {
+   "ref": "SHAY-209",
+   "type": "bus",
+   "from": "Urganç dehqon bozori",
+   "to": "Xanqobod (Xonqa tumani)"
+  },
+  {
+   "ref": "SHAY-211",
+   "type": "bus",
+   "from": "Yangiariq avtostansiyasi",
+   "to": "Urganç Dehqon bozori avtostansiyasi"
+  },
+  {
+   "ref": "SHAY-216",
+   "type": "bus",
+   "from": "Urganç dehqon bozor avtostansiyasi",
+   "to": "Gurlan tuman avtostansiyasi"
+  },
+  {
+   "ref": "SHAY-221",
+   "type": "bus",
+   "from": "Katqalʼa mahallasi (Şovot tumani)",
+   "to": "Urganç Dehqon bozori avtostansiyasi"
+  },
+  {
    "ref": "SHAY-223",
    "type": "bus",
    "from": "Urganç şahri",
    "to": "Özbekiston f/u (Qöşköpir tumani)"
+  },
+  {
+   "ref": "SHAY-224",
+   "type": "bus",
+   "from": "Urganç dehqon bozor avtostansiyasi",
+   "to": "Özbekiston f/u (Şovot tumani)"
   },
   {
    "ref": "SHAY-229",
@@ -53,6 +83,12 @@
    "type": "bus",
    "from": "Gurlan",
    "to": "Soxu"
+  },
+  {
+   "ref": "SHAY-230",
+   "type": "bus",
+   "from": "Gurlan avtostansiyasi",
+   "to": "Şovot avtostansiyasi"
   },
   {
    "ref": "SHAY-233",
@@ -187,6 +223,12 @@
    "to": "Şexlar MFY"
   },
   {
+   "ref": "SHAY-285",
+   "type": "bus",
+   "from": "Şovot tuman 2-son maktab",
+   "to": "Xitoy MFY"
+  },
+  {
    "ref": "SHAY-291",
    "type": "bus",
    "from": "Gurlan dehqon bozori",
@@ -203,6 +245,12 @@
    "type": "bus",
    "from": "Hazorasp avtostansiyasi",
    "to": "22-sonli maktab (Alokali ko'l MFY)"
+  },
+  {
+   "ref": "SHAY-313",
+   "type": "bus",
+   "from": "Urganç Dehqon bozori avtostansiyasi",
+   "to": "Idali qalʼa MFY (Şovot tumani)"
   },
   {
    "ref": "SHAY-317",
@@ -345,6 +393,24 @@
    "to": "Xonqa tuman markazi"
   },
   {
+   "ref": "SHYT-201",
+   "type": "minibus",
+   "from": "Urganç dehqon bozori",
+   "to": "Çolish"
+  },
+  {
+   "ref": "SHYT-202",
+   "type": "minibus",
+   "from": "Urganç Buyum bozor bosh bekati avtostansiyasi",
+   "to": "Bördoqçilik mahallasi (Urganç tumani)"
+  },
+  {
+   "ref": "SHYT-208",
+   "type": "minibus",
+   "from": "Urganç buyum bozor avtostansiyasi",
+   "to": "Qöşköpir şifoxona (Katagʼon orqali)"
+  },
+  {
    "ref": "SHYT-209",
    "type": "minibus",
    "from": "Jayxun dehqon bozori",
@@ -361,6 +427,18 @@
    "type": "minibus",
    "from": "Qöşköpir tumani markazi",
    "to": "Urganç Buyum Bozor bosh bekati avtostansiyasi"
+  },
+  {
+   "ref": "SHYT-215",
+   "type": "minibus",
+   "from": "Urganç buyum bozori",
+   "to": "Çölobod qişloği (Urganç tumani)"
+  },
+  {
+   "ref": "SHYT-218",
+   "type": "minibus",
+   "from": "Guliston f/u (Urganç tumani)",
+   "to": "Urganç buyum bozor avtostansiyasi"
   },
   {
    "ref": "SHYT-219",
@@ -387,10 +465,22 @@
    "to": "Yangibozor tumani markaziy şifoxonasi"
   },
   {
+   "ref": "SHYT-229",
+   "type": "minibus",
+   "from": "Böyraçi mahallasi (Şovot tumani)",
+   "to": "Urganç Buyum bozor bosh bekati avtostansiyasi"
+  },
+  {
    "ref": "SHYT-230",
    "type": "minibus",
    "from": "Yangibozor tumani markaziy şifoxonasi",
    "to": "Oyoqdörman"
+  },
+  {
+   "ref": "SHYT-232",
+   "type": "minibus",
+   "from": "Begovot 26-son maktab (Yangi Şovot yöli orqali)",
+   "to": "Urganç Buyum bozor bosh bekati avtostansiyasi"
   },
   {
    "ref": "SHYT-237",
@@ -399,10 +489,22 @@
    "to": "Pitnak"
   },
   {
+   "ref": "SHYT-238",
+   "type": "minibus",
+   "from": "Qöşköpir tuman markazi",
+   "to": "O. Jumaniyazov"
+  },
+  {
    "ref": "SHYT-239",
    "type": "minibus",
    "from": "Şovot avtostansiyasi",
    "to": "Yusuf Xamadoniy ziyoratgohi"
+  },
+  {
+   "ref": "SHYT-240",
+   "type": "minibus",
+   "from": "Özbekyop qişloği",
+   "to": "Qöşköpir Jayxun bozori"
   },
   {
    "ref": "SHYT-244",
@@ -465,6 +567,30 @@
    "to": "Şovot dehqon bozori"
   },
   {
+   "ref": "SHYT-261",
+   "type": "minibus",
+   "from": "Şovot tuman kinoteatri",
+   "to": "O. Xidirov mahallasi"
+  },
+  {
+   "ref": "SHYT-262",
+   "type": "minibus",
+   "from": "Katqalʼa mahallasi (Şovot tumani)",
+   "to": "Şovot avtostansiyasi"
+  },
+  {
+   "ref": "SHYT-263",
+   "type": "minibus",
+   "from": "Qöşköpir dehqon bozori",
+   "to": "Gʼazovot qişloği"
+  },
+  {
+   "ref": "SHYT-265",
+   "type": "minibus",
+   "from": "Qöşköpir tuman markazi",
+   "to": "Oşoq Qalʼa mahallasi"
+  },
+  {
    "ref": "SHYT-267",
    "type": "minibus",
    "from": "Hazorasp buyum bozori",
@@ -477,6 +603,12 @@
    "to": "Paxlavon Maxmud MFY"
   },
   {
+   "ref": "SHYT-269",
+   "type": "minibus",
+   "from": "Urganç Buyum bozor bosh bekati avtostansiyasi",
+   "to": "Yangi Baqaylar MFY (Urganç tumani)"
+  },
+  {
    "ref": "SHYT-275",
    "type": "minibus",
    "from": "Xiva şahri",
@@ -487,6 +619,12 @@
    "type": "minibus",
    "from": "Qöşköpir kattaboğ MFY",
    "to": "Xiva dashyoq bozor"
+  },
+  {
+   "ref": "SHYT-279",
+   "type": "minibus",
+   "from": "Xiva şahar",
+   "to": "Agrobiznes kolleji"
   },
   {
    "ref": "SHYT-281",
@@ -513,10 +651,34 @@
    "to": "Jayxun F/U"
   },
   {
+   "ref": "SHYT-291",
+   "type": "minibus",
+   "from": "Urganç buyum bozori avtostansiyasi",
+   "to": "Urganç tumani Gʼalaba MFY"
+  },
+  {
    "ref": "SHYT-297",
    "type": "minibus",
    "from": "Uzumzor mahallasi",
    "to": "Hazorasp buyum bozori"
+  },
+  {
+   "ref": "SHYT-298",
+   "type": "minibus",
+   "from": "Xiva şahar",
+   "to": "Pişkanik qişloği"
+  },
+  {
+   "ref": "SHYT-301",
+   "type": "minibus",
+   "from": "Arçazor MFY",
+   "to": "Şovot avtostansiyasi"
+  },
+  {
+   "ref": "SHYT-302",
+   "type": "minibus",
+   "from": "Xiva dehqon bozori",
+   "to": "Qoraqum qişloği"
   },
   {
    "ref": "SHYT-304",
@@ -525,10 +687,40 @@
    "to": "Qöşköpir Jayxun bozori"
   },
   {
+   "ref": "SHYT-307",
+   "type": "minibus",
+   "from": "Xiva dehqon bozori",
+   "to": "Dashyoq mahallasi"
+  },
+  {
    "ref": "SHYT-314",
    "type": "minibus",
    "from": "Xiva Gulşan bozori",
    "to": "Şomoxulum"
+  },
+  {
+   "ref": "SHYT-316",
+   "type": "minibus",
+   "from": "Xonqa tuman markazi",
+   "to": "Döstlik mahallasi"
+  },
+  {
+   "ref": "SHYT-317",
+   "type": "minibus",
+   "from": "Urganç Buyum bozor avtostansiyasi",
+   "to": "Oq Oltin (Urganç tumani)"
+  },
+  {
+   "ref": "SHYT-318",
+   "type": "minibus",
+   "from": "Urganç Buyum Bozor bosh bekati avtostansiyasi",
+   "to": "K. Otaniyazov"
+  },
+  {
+   "ref": "SHYT-320",
+   "type": "minibus",
+   "from": "Gurlan tuman avtostansiyasi",
+   "to": "I. Xolmetov MFY"
   },
   {
    "ref": "SHYT-321",
@@ -543,6 +735,18 @@
    "to": "Binokor MFY"
   },
   {
+   "ref": "SHYT-324",
+   "type": "minibus",
+   "from": "Paxtakor f/u (Urganç tumani)",
+   "to": "Urganç buyum bozor avtostansiyasi"
+  },
+  {
+   "ref": "SHYT-325",
+   "type": "minibus",
+   "from": "Yangitumuş MFY 13-son maktab",
+   "to": "Xonqa tuman dehqon bozori"
+  },
+  {
    "ref": "SHYT-326",
    "type": "minibus",
    "from": "Xonqa tuman markazi",
@@ -553,6 +757,36 @@
    "type": "minibus",
    "from": "Navoiy",
    "to": "Xonqa tuman markazi"
+  },
+  {
+   "ref": "SHYT-329",
+   "type": "minibus",
+   "from": "Qoromon q (Ustalar MFY, Urganç tumani)",
+   "to": "Urganç buyum bozori"
+  },
+  {
+   "ref": "SHYT-332",
+   "type": "minibus",
+   "from": "Gʼalaba qişloği",
+   "to": "Urganç buyum bozori"
+  },
+  {
+   "ref": "SHYT-335",
+   "type": "minibus",
+   "from": "Tagan MFY",
+   "to": "Yangiariq tuman markazi"
+  },
+  {
+   "ref": "SHYT-337",
+   "type": "minibus",
+   "from": "Yangiariq avtostansiyasi",
+   "to": "Uygʼur qişloği"
+  },
+  {
+   "ref": "SHYT-339",
+   "type": "minibus",
+   "from": "Urganç buyum bozori avtostansiyasi",
+   "to": "J. Manguberdi MFY"
   },
   {
    "ref": "SHYT-340",
@@ -571,6 +805,12 @@
    "type": "minibus",
    "from": "Köktom mahallasi Iqtisod KXK",
    "to": "Xiva dashyoq bozor"
+  },
+  {
+   "ref": "SHYT-345",
+   "type": "minibus",
+   "from": "Al-Xorazmiy MFY",
+   "to": "Xonqa dehqon bozori"
   },
   {
    "ref": "SHYT-346",
@@ -603,6 +843,18 @@
    "to": "Mutböri MFY"
   },
   {
+   "ref": "SHYT-357",
+   "type": "minibus",
+   "from": "Al-Xorazmiy MFY",
+   "to": "Xiva dehqon bozori"
+  },
+  {
+   "ref": "SHYT-359",
+   "type": "minibus",
+   "from": "Parişa MFY",
+   "to": "Xiva tuman markazi"
+  },
+  {
    "ref": "SHYT-371",
    "type": "minibus",
    "from": "Qöşköpir tuman markazi",
@@ -613,6 +865,12 @@
    "type": "minibus",
    "from": "Qöşköpir tuman markazi",
    "to": "Nezaxos mahallasi"
+  },
+  {
+   "ref": "SHYT-378",
+   "type": "minibus",
+   "from": "Xiva Dashyoq bozori",
+   "to": "Ayazdönak mahallasi"
   },
   {
    "ref": "SHYT-379",
@@ -637,6 +895,18 @@
    "type": "bus",
    "from": "Tuproqqalʼa tumani markazi",
    "to": "Tuproqqalʼa massivi"
+  },
+  {
+   "ref": "VHYT-503",
+   "type": "minibus",
+   "from": "Sayopir 10-maktab",
+   "to": "Urganç Buyum bozor bosh bekati avtostansiyasi"
+  },
+  {
+   "ref": "VHYT-505",
+   "type": "minibus",
+   "from": "Xiva şahri",
+   "to": "Hazorasp tumani"
   }
  ]
 }

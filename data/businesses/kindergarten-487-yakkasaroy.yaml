@@ -1,0 +1,11 @@
+name: "Kindergarten №487"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28658
+  lng: 69.24540
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6093287828 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

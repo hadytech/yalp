@@ -1,0 +1,12 @@
+name: "Aminxon"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Qodir Yoqubov köçasi, Xiva tumani, Xorazm"
+location:
+  lat: 41.37509
+  lng: 60.35497
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 90 559 79 40"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11104965905 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

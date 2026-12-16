@@ -1,0 +1,11 @@
+name: "9-son Boğça"
+city: xorazm
+category: "talim/bogcha"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84759
+  lng: 60.37869
+description: "Gurlandagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762204935 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

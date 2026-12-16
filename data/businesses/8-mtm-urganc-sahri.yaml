@@ -1,0 +1,11 @@
+name: "8 MTM"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi 12, Urganç şahri, Xorazm"
+location:
+  lat: 41.55674
+  lng: 60.62364
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/457701899 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

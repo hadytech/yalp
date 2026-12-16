@@ -1,0 +1,11 @@
+name: "Gilam sex"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.58386
+  lng: 60.57496
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015827021 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

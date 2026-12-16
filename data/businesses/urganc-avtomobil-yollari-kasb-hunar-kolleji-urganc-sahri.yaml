@@ -1,0 +1,11 @@
+name: "Urganç avtomobil yöllari kasb-hunar kolleji"
+city: xorazm
+category: "talim/kollej"
+district: urganch-shahri
+address: "Fayazov köçasi 36, Urganç şahri, Xorazm"
+location:
+  lat: 41.56404
+  lng: 60.59948
+description: "Urganç şahridagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/316907450 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

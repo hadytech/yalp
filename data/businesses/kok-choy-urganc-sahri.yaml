@@ -1,0 +1,11 @@
+name: "KÖK CHOY"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55042
+  lng: 60.62044
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11906953690 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

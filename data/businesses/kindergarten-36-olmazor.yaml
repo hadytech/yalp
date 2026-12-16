@@ -1,0 +1,11 @@
+name: "Kindergarten №36"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.34890
+  lng: 69.26136
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10734971884 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

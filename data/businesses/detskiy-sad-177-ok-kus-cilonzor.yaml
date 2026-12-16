@@ -1,0 +1,11 @@
+name: "Detskiy sad №177 \"Ok kuş\""
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "45, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28322
+  lng: 69.22868
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/615473904 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

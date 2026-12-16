@@ -1,0 +1,11 @@
+name: "Kolledj legkoy promişlennosti"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33776
+  lng: 69.25348
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/423391856 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

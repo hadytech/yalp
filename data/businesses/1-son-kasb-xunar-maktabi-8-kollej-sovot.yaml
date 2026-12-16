@@ -1,0 +1,11 @@
+name: "1-son kasb xunar maktabi (8-kollej)"
+city: xorazm
+category: "talim/maktab"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66841
+  lng: 60.27134
+description: "Şovotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236551 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

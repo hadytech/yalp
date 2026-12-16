@@ -1,0 +1,11 @@
+name: "Genesis education"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27384
+  lng: 69.26536
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/418886540 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

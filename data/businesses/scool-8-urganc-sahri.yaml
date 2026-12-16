@@ -1,0 +1,11 @@
+name: "School #8"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56478
+  lng: 60.62196
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/724017433 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

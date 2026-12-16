@@ -1,0 +1,11 @@
+name: "Qangli bozor"
+city: xorazm
+category: "savdo/bozor"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.78366
+  lng: 60.11137
+description: "Şovotdagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1475319994 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

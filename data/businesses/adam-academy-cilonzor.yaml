@@ -1,0 +1,12 @@
+name: "Adam Academy"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "11/1, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30784
+  lng: 69.24497
+description: "Çilonzordagi maktab."
+phones: ["+998 99 855 69 69"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5410477729 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

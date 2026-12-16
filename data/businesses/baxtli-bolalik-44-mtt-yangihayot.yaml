@@ -1,0 +1,11 @@
+name: "«Baxtli bolalik» 44-MTT"
+city: toshkent
+category: "talim/bogcha"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.22147
+  lng: 69.20129
+description: "Yangihayotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/891209944 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

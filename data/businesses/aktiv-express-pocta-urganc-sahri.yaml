@@ -1,0 +1,11 @@
+name: "Aktiv Express Poçta"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55964
+  lng: 60.60643
+description: "Urganç şahridagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11878324193 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

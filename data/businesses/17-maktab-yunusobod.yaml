@@ -1,0 +1,11 @@
+name: "17-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Олой улица, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.31841
+  lng: 69.28815
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32035038 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "\"Barkamol Avlod\" bolalar ijodiyot markazi"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31039
+  lng: 69.18156
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4351398338 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "ASR media"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83809
+  lng: 60.39079
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924825038 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

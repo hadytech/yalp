@@ -1,0 +1,11 @@
+name: "Egambergan Mustafo quriliş mollari"
+city: xorazm
+category: "savdo/dokon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66315
+  lng: 60.27034
+description: "Şovotdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236554 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

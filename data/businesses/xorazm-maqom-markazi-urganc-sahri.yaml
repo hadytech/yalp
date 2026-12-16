@@ -1,0 +1,11 @@
+name: "XORAZM MAQOM MARKAZI"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "K.Ataniyazov köçasi 1, Urganç şahri, Xorazm"
+location:
+  lat: 41.54418
+  lng: 60.60317
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10703769705 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Mini market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70995
+  lng: 60.52818
+description: "Yangibozordagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989879691 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Ostona guzari tuyxonasi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.37969
+  lng: 60.55788
+description: "Yangiariqdagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6169211490 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

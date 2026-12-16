@@ -1,0 +1,11 @@
+name: "Quyoş boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "4-я улица Корхожиота, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.34782
+  lng: 69.27642
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/983835059 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

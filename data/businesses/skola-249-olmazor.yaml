@@ -1,0 +1,11 @@
+name: "Şkola №249"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35538
+  lng: 69.19116
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/8339112 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Axunboboyev poçta bölimi"
+city: xorazm
+category: "xizmat/pochta"
+district: shovot
+address: "Guliston köçasi 32, Şovot tumani, Xorazm"
+location:
+  lat: 41.78527
+  lng: 60.13075
+description: "Şovotdagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11652559000 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

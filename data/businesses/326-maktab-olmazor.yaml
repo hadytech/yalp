@@ -1,0 +1,11 @@
+name: "326-maktab"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Ziyo köçasi 3, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35562
+  lng: 69.21495
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/149389062 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "22-Böça"
+city: xorazm
+category: "talim/bogcha"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.89629
+  lng: 60.32227
+description: "Gurlandagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11870842225 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

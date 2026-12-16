@@ -1,0 +1,11 @@
+name: "Yangibozor TTB"
+city: xorazm
+category: "sogliq/klinika"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71826
+  lng: 60.54105
+description: "Yangibozordagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761773993 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

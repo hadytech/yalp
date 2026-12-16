@@ -1,0 +1,11 @@
+name: "Post"
+city: xorazm
+category: "xizmat/idora"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.63975
+  lng: 60.70398
+description: "Urganç tumanidagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4702944690 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "\"KARVON SHOPING\" savdo markazi"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: urganch-shahri
+address: "Jizzah köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55313
+  lng: 60.62333
+description: "Urganç şahridagi savdo markazi."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1121182067 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

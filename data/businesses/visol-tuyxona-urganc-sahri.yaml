@@ -1,0 +1,11 @@
+name: "Visol Tuyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56119
+  lng: 60.60279
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/450343631 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

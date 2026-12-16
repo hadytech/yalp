@@ -1,0 +1,12 @@
+name: "GRAND HOUSE SALON"
+city: xorazm
+category: "gozallik/salon"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.35282
+  lng: 60.81747
+description: "Boğotdagi gözallik saloni."
+phones: ["+998 91 435 22 24"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6554885704 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

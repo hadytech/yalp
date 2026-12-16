@@ -1,0 +1,11 @@
+name: "\"NiRa\""
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55052
+  lng: 60.61264
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4481034195 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "TEXNO-LAIN"
+city: xorazm
+category: "savdo/texnika"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71279
+  lng: 60.52263
+description: "Yangibozordagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989840501 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

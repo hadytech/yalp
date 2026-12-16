@@ -1,0 +1,11 @@
+name: "40 MAKTAB IBIN SINO"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47923
+  lng: 60.78700
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/628478476 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

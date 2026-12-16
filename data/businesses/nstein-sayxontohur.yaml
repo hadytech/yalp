@@ -1,0 +1,13 @@
+name: "Nştein"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Boğkoça  улица 23, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31627
+  lng: 69.21703
+description: "Şayxontohurdagi maktab."
+phones: ["+998 90 912 07 15"]
+website: "https://nshteinschool.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11397406244 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

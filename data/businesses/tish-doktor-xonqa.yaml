@@ -1,0 +1,11 @@
+name: "TISH DOKTOR"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46829
+  lng: 60.79312
+description: "Xonqadagi stomatologiya."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123072589 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

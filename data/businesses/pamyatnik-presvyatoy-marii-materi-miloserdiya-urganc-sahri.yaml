@@ -1,0 +1,11 @@
+name: "Pamyatnik Presvyatoy Marii, Materi Miloserdiya"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54768
+  lng: 60.64398
+description: "Urganç şahridagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4398391661 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

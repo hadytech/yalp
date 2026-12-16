@@ -1,0 +1,11 @@
+name: "Supermarket"
+city: xorazm
+category: "savdo/supermarket"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71297
+  lng: 60.50124
+description: "Yangibozordagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043429445 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Learn centre"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33492
+  lng: 69.25334
+description: "Olmazordagi maktab."
+phones: ["+998 90 733 83 38"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4491087631 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

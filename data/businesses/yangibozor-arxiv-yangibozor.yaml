@@ -1,0 +1,11 @@
+name: "Yangibozor Arxiv"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71768
+  lng: 60.51751
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11986981393 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

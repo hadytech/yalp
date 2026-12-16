@@ -1,0 +1,11 @@
+name: "D/s \"solnişko\""
+city: toshkent
+category: "talim/bogcha"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.27914
+  lng: 69.35421
+description: "Yaşnoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6277154085 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

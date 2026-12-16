@@ -1,0 +1,11 @@
+name: "Şkola №210 im. Uşinskogo"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "TTZ 1 mavzesi 48, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35892
+  lng: 69.39279
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/124176134 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "\"MAN\" Avtosalon"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55019
+  lng: 60.59746
+description: "Urganç tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3065078872 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

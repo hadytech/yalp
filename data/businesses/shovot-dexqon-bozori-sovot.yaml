@@ -1,0 +1,11 @@
+name: "SHOVOT DEXQON BOZORI"
+city: xorazm
+category: "savdo/bozor"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65968
+  lng: 60.28401
+description: "Şovotdagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1338587545 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

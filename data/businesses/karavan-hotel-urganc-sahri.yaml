@@ -1,0 +1,13 @@
+name: "Karavan hotel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54619
+  lng: 60.61904
+description: "Urganç şahridagi mehmonxona."
+phones: ["+998 91 429 97 77"]
+website: "http://www.karavanhotel.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/590975856 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

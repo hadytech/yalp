@@ -59,7 +59,7 @@ for (const file of walk(ROOT).filter((f) => f.endsWith('.html'))) {
   }
 
   for (const img of html.match(/<img[^>]*>/g) ?? []) {
-    if (!/\salt=/.test(img)) add(route, 'img-alt', img.slice(0, 70))
+    if (!/\salt(=|[\s/>])/.test(img)) add(route, 'img-alt', img.slice(0, 70))
   }
 
   for (const input of html.match(/<input[^>]*>/g) ?? []) {

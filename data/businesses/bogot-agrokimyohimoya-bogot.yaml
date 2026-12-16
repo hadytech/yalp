@@ -1,0 +1,11 @@
+name: "Boğot agrokimyohimoya"
+city: xorazm
+category: "xizmat/boshqa"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.35167
+  lng: 60.80247
+description: "Boğotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6341816248 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

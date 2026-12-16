@@ -1,0 +1,11 @@
+name: "233"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Sebzor daxasi 21/2, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33370
+  lng: 69.24733
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/121785258 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

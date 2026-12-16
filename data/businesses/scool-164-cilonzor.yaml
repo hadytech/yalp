@@ -1,0 +1,11 @@
+name: "School №164"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27435
+  lng: 69.19950
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/110862338 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

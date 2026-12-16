@@ -1,0 +1,11 @@
+name: "QVP"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.93644
+  lng: 60.41097
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11870861809 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "MIR kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84021
+  lng: 60.39534
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866507681 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

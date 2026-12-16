@@ -1,0 +1,11 @@
+name: "Raxmatjon"
+city: xorazm
+category: "gozallik/sartaroshxona"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65700
+  lng: 60.28472
+description: "Şovotdagi sartaroşxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5573353530 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

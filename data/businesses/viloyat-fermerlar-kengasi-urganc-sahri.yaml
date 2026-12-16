@@ -1,0 +1,11 @@
+name: "Viloyat fermerlar kengaşi"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54427
+  lng: 60.62762
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11891104704 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Avto Savdo"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84537
+  lng: 60.39047
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799151587 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

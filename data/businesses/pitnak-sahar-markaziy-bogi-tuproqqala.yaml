@@ -1,0 +1,11 @@
+name: "Pitnak şahar markaziy boği"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22409
+  lng: 61.31185
+description: "Tuproqqalʼadagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672311082 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

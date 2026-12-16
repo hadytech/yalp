@@ -1,0 +1,11 @@
+name: "Kolledj Kulturi"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Ziyo köçasi 1, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35492
+  lng: 69.20984
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12927934347 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Şkola №321"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27442
+  lng: 69.26259
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4107186236 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

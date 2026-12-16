@@ -1,0 +1,11 @@
+name: "Kafe \"Sazançik\""
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "Islom Karimov köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55230
+  lng: 60.63582
+description: "Urganç şahridagi qahvaxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4496708689 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

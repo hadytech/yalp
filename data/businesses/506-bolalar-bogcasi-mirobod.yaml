@@ -1,0 +1,11 @@
+name: "№506 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.29453
+  lng: 69.27974
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/389828256 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

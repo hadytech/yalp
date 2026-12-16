@@ -1,0 +1,11 @@
+name: "Meditsinskiy kolledj im. Tursunxodjaevoy"
+city: toshkent
+category: "talim/kollej"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36077
+  lng: 69.21353
+description: "Olmazordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/141318142 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

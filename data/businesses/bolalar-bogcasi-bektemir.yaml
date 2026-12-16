@@ -1,0 +1,11 @@
+name: "Bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: bektemir
+address: "Oltintopgan köçasi, Bektemir tumani, Toşkent"
+location:
+  lat: 41.21416
+  lng: 69.30428
+description: "Bektemirdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/987646473 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

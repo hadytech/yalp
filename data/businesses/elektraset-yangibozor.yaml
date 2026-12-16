@@ -1,0 +1,11 @@
+name: "Elektraset"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.69669
+  lng: 60.53457
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11982678377 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

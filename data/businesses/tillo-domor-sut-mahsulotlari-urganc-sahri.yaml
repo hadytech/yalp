@@ -1,0 +1,11 @@
+name: "Tillo Domor sut mahsulotlari"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56464
+  lng: 60.59431
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4421554390 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

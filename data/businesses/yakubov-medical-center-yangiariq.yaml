@@ -1,0 +1,11 @@
+name: "Yakubov Medical Center"
+city: xorazm
+category: "sogliq/klinika"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36527
+  lng: 60.60293
+description: "Yangiariqdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11947716915 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "227-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.27583
+  lng: 69.35505
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/95810361 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

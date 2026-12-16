@@ -1,0 +1,11 @@
+name: "AYOQSH"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52963
+  lng: 60.67534
+description: "Urganç şahridagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11893549777 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

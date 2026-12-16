@@ -1,0 +1,11 @@
+name: "Akademik litsey"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33300
+  lng: 69.25445
+description: "Şayxontohurdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/165583109 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Djalaladin"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54464
+  lng: 60.63765
+description: "Urganç şahridagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/110266762 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

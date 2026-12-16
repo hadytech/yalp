@@ -1,0 +1,11 @@
+name: "Yamgibozor DXA"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71632
+  lng: 60.52631
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11987428454 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

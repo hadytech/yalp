@@ -1,0 +1,11 @@
+name: "Turizm va Mexmonxona Xöjaligi kasb xunar kolleji"
+city: xorazm
+category: "talim/kollej"
+district: urganch-shahri
+address: "Yoşlik street 24, Urganç şahri, Xorazm"
+location:
+  lat: 41.53986
+  lng: 60.62100
+description: "Urganç şahridagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/826937621 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

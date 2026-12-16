@@ -1,0 +1,11 @@
+name: "Avaz Otar"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38439
+  lng: 60.35945
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9562694916 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

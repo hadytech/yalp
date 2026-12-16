@@ -1,0 +1,11 @@
+name: "AVTOMIR"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58366
+  lng: 60.60286
+description: "Urganç tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874232067 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

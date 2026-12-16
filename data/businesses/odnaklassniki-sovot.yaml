@@ -1,0 +1,11 @@
+name: "ODNAKLASSNIKI"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65721
+  lng: 60.28415
+description: "Şovotdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5573358286 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Heaven land"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Ohakçi köça 3Б, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33768
+  lng: 69.21434
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/639939774 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

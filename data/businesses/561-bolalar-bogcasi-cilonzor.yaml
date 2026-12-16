@@ -1,0 +1,11 @@
+name: "№561 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26642
+  lng: 69.16687
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/99982494 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

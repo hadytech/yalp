@@ -1,0 +1,11 @@
+name: "38 MTM"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "21, Urganç şahri, Xorazm"
+location:
+  lat: 41.54388
+  lng: 60.63034
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/450756958 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

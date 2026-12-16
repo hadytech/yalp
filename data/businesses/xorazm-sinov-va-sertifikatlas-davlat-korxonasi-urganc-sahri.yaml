@@ -1,0 +1,12 @@
+name: "Xorazm Sinov va Sertifikatlaş Davlat korxonasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Xonqa köçasi 107A, Urganç şahri, Xorazm"
+location:
+  lat: 41.53435
+  lng: 60.66201
+description: "Urganç şahridagi idora."
+website: "http://xorezmsert.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/375884593 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

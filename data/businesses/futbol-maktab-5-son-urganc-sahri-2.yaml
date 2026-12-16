@@ -1,0 +1,11 @@
+name: "Futbol maktab 5-son"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Namangan köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54205
+  lng: 60.63922
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1126629444 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

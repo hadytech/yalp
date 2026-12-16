@@ -1,0 +1,11 @@
+name: "Salon \"Şaxnoza\""
+city: xorazm
+category: "gozallik/salon"
+district: urganch-shahri
+address: "улица Пахлавон Махмуд 22, Urganç şahri, Xorazm"
+location:
+  lat: 41.56110
+  lng: 60.61532
+description: "Urganç şahridagi gözallik saloni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4470435091 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

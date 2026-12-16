@@ -1,0 +1,11 @@
+name: "Profi School"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Abu Sulaymon Banokatiy köçasi 17, Mirobod tumani, Toşkent"
+location:
+  lat: 41.28433
+  lng: 69.29757
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1039511418 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

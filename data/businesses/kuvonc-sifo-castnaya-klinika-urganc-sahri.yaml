@@ -1,0 +1,11 @@
+name: "\"Kuvonç Şifo\" Çastnaya klinika"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54466
+  lng: 60.62783
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8758272817 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Axborot texnologiya kolleji"
+city: xorazm
+category: "talim/kollej"
+district: urganch-shahri
+address: "улица Пахлавон Махмуд 6, Urganç şahri, Xorazm"
+location:
+  lat: 41.55840
+  lng: 60.62293
+description: "Urganç şahridagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/413824167 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

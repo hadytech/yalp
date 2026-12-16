@@ -1,0 +1,14 @@
+name: "TBC Bank"
+city: xorazm
+category: "moliya/bank"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32822
+  lng: 61.07256
+description: "Hazoraspdagi bank."
+phones: ["+998 78 777 27 27"]
+website: "https://tbcbank.uz"
+logo: tbc-bank-hazorasp.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11579014020 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

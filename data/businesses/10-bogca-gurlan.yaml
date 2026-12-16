@@ -1,0 +1,11 @@
+name: "10-Boğça"
+city: xorazm
+category: "talim/bogcha"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85465
+  lng: 60.42250
+description: "Gurlandagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1278771517 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

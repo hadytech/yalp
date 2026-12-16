@@ -1,0 +1,11 @@
+name: "Suroj quriliş mollari"
+city: xorazm
+category: "savdo/dokon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66355
+  lng: 60.27044
+description: "Şovotdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236553 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

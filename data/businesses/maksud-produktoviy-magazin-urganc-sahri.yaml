@@ -1,0 +1,11 @@
+name: "\"Maksud\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Эhgu Umid köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55592
+  lng: 60.66263
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5484142933 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

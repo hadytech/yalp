@@ -1,0 +1,11 @@
+name: "Şifo Nur"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Islom Karimov köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55126
+  lng: 60.62461
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8226748775 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

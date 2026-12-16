@@ -1,0 +1,11 @@
+name: "Moliya"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83793
+  lng: 60.38344
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270364785 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

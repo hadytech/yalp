@@ -25,7 +25,7 @@
     "todo": "tsx scripts/todo.ts",
     "brand": "tsx scripts/build-brand.ts",
     "vendor:font": "scripts/vendor-font.sh",
-    "prep": "npm run brand && npm run themes && npm run index && npm run og && npm run schema && npm run catalog",
+    "prep": "npm run brand && npm run themes && npm run index && npm run og && npm run schema && npm run catalog && npm run places",
     "db:schema": "psql -v ON_ERROR_STOP=1 \"$DATABASE_URL\" -f db/schema.sql",
     "submissions": "tsx scripts/submissions.ts",
     "canonicalise": "tsx scripts/canonicalise.ts",
@@ -37,7 +37,10 @@
     "logos": "tsx scripts/logos.ts",
     "themes": "tsx scripts/build-themes.ts",
     "metro": "tsx scripts/build-metro.ts",
-    "transit": "tsx scripts/build-transit.ts"
+    "transit": "tsx scripts/build-transit.ts",
+    "icons": "tsx scripts/vendor-icons.ts",
+    "places": "tsx scripts/build-places.ts",
+    "xorazm": "tsx scripts/build-xorazm-transit.ts"
   },
   "dependencies": {
     "@protomaps/basemaps": "^5.7.2",

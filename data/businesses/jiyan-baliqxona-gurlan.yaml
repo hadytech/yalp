@@ -1,0 +1,11 @@
+name: "Jiyan Baliqxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84601
+  lng: 60.38972
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799151581 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

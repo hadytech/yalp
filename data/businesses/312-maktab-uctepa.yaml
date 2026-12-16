@@ -1,0 +1,12 @@
+name: "312-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29155
+  lng: 69.14457
+description: "Uçtepadagi maktab."
+phones: ["+998 71 299 42 17"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/405409818 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

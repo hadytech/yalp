@@ -1,0 +1,12 @@
+name: "Hotel Pitnak Fayz-Baraka"
+city: xorazm
+category: "turizm/mehmonxona"
+district: tuproqqala
+address: "1 А, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21659
+  lng: 61.30728
+description: "Tuproqqalʼadagi mehmonxona."
+phones: ["+998 97 512 73 36"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6295938854 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

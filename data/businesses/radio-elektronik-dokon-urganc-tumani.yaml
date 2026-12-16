@@ -1,0 +1,13 @@
+name: "Radio Elektronik Dökon"
+city: xorazm
+category: "savdo/texnika"
+district: urganch
+address: "Маърифатчилар улица, Urganç tumani, Xorazm"
+location:
+  lat: 41.55307
+  lng: 60.60464
+description: "Urganç tumanidagi texnika dökoni."
+phones: ["+998 90 649 89 69"]
+website: "https://youtu.be/cuLybHTSJrE"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5916652285 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

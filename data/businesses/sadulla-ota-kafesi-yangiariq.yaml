@@ -1,0 +1,11 @@
+name: "Saʼdulla Ota kafesi"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36683
+  lng: 60.58554
+description: "Yangiariqdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1312670742 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

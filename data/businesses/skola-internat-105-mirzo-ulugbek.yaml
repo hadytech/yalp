@@ -1,0 +1,11 @@
+name: "Şkola internat №105"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "110, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34051
+  lng: 69.37183
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/464046405 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

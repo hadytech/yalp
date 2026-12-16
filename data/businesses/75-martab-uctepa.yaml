@@ -1,0 +1,11 @@
+name: "75-martab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "126B, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.32110
+  lng: 69.17407
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/395529996 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

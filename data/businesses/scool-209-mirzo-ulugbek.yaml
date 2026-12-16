@@ -1,0 +1,11 @@
+name: "School №209"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33767
+  lng: 69.37367
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/123067097 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

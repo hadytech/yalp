@@ -1,0 +1,11 @@
+name: "Master X"
+city: xorazm
+category: "gozallik/spa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84057
+  lng: 60.39638
+description: "Gurlandagi spa."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866666865 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

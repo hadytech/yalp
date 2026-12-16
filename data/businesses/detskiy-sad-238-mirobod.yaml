@@ -1,0 +1,11 @@
+name: "Detskiy sad №238"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27127
+  lng: 69.30158
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/137530963 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Twinkle Star"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Занжирбог улица 19, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29796
+  lng: 69.26348
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4750059224 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

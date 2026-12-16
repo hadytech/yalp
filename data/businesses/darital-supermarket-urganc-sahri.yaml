@@ -1,0 +1,11 @@
+name: "DARITAL SUPERMARKET"
+city: xorazm
+category: "savdo/supermarket"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55995
+  lng: 60.60747
+description: "Urganç şahridagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876702384 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

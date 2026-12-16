@@ -1,0 +1,12 @@
+name: "194-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28226
+  lng: 69.16654
+description: "Uçtepadagi maktab."
+phones: ["+998 71 272 08 05"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/164886454 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

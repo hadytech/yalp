@@ -1,0 +1,11 @@
+name: "Rözimboy Baliqxona"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.67336
+  lng: 60.23931
+description: "Şovotdagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035608411 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

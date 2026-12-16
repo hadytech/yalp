@@ -1,0 +1,11 @@
+name: "Vatanparvar MFY"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82772
+  lng: 60.39636
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1285589776 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

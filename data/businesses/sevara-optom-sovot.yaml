@@ -1,0 +1,11 @@
+name: "Sevara optom"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65819
+  lng: 60.28687
+description: "Şovotdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300068 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

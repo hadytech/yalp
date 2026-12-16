@@ -1,0 +1,11 @@
+name: "XAMZA KLINIKA"
+city: xorazm
+category: "sogliq/klinika"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.68273
+  lng: 60.52813
+description: "Yangibozordagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1328763457 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

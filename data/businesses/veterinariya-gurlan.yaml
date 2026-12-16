@@ -1,0 +1,11 @@
+name: "Veterinariya"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85259
+  lng: 60.38490
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866526546 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Ata Gamburg"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xiva
+address: "Najmiddin kubro köçasi, Xiva tumani, Xorazm"
+location:
+  lat: 41.38426
+  lng: 60.35848
+description: "Xiva tumanidagi fast food."
+phones: ["+998 91 428 44 01"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11945330730 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

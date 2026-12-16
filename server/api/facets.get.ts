@@ -29,6 +29,7 @@ export default defineEventHandler(() => ({
     default: c.default ?? false,
     // Where the weather and the sun are measured (data/cities.yaml).
     center: c.center,
+    bbox: c.bbox,
     population: c.population,
     populationAsOf: c.populationAsOf,
     areaKm2: c.areaKm2,

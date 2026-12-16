@@ -1,0 +1,11 @@
+name: "Main Post Office"
+city: xorazm
+category: "xizmat/pochta"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38714
+  lng: 60.36243
+description: "Xiva tumanidagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/178606518 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

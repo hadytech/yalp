@@ -1,0 +1,11 @@
+name: "Hotel Asia Khiva"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Qodir Yoqubov köçasi, Xiva tumani, Xorazm"
+location:
+  lat: 41.37412
+  lng: 60.35856
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/167435104 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

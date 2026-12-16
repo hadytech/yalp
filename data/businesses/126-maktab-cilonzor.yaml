@@ -1,0 +1,11 @@
+name: "126-maktab"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26046
+  lng: 69.15356
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/103268270 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

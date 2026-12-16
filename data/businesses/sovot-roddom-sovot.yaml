@@ -1,0 +1,11 @@
+name: "Şovot Roddom"
+city: xorazm
+category: "sogliq/klinika"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65689
+  lng: 60.28023
+description: "Şovotdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025843770 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

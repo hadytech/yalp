@@ -1,0 +1,11 @@
+name: "12-kollej, kasb-hunar maktabi"
+city: xorazm
+category: "talim/kollej"
+district: gurlan
+address: "Nurliyöl köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.83281
+  lng: 60.37772
+description: "Gurlandagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761800493 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

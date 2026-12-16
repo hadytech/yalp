@@ -1,0 +1,11 @@
+name: "Republican specialized boarding school of choreography"
+city: toshkent
+category: "talim/kollej"
+district: yakkasaroy
+address: "1, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29966
+  lng: 69.26187
+description: "Yakkasaroydagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/77377861 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

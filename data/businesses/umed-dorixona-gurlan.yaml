@@ -1,0 +1,11 @@
+name: "UMED DORIXONA"
+city: xorazm
+category: "sogliq/dorixona"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84294
+  lng: 60.40738
+description: "Gurlandagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11925394508 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

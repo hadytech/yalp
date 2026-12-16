@@ -1,0 +1,11 @@
+name: "UrDU akademik litsey"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "Fayazov köçasi 27, Urganç şahri, Xorazm"
+location:
+  lat: 41.56029
+  lng: 60.60439
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/413824165 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,14 @@
+name: "Biznesni Rivojlantiriş Banki"
+city: xorazm
+category: "moliya/bank"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38670
+  lng: 60.35749
+description: "Xiva tumanidagi bank."
+phones: ["+998 78 150 00 55"]
+website: "https://brb.uz"
+logo: biznesni-rivojlantiris-banki-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/785702929 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

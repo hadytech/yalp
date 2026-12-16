@@ -1,0 +1,14 @@
+name: "beauty saloon, kosmetologist"
+city: xorazm
+category: "gozallik/salon"
+district: urganch-shahri
+address: "Gurlan köçasi 45, Urganç şahri, Xorazm"
+location:
+  lat: 41.56576
+  lng: 60.60809
+description: "Urganç şahridagi gözallik saloni."
+phones: ["+998 99 250 81 00"]
+website: "https://t.me/sadoqat_kosmetolog"
+logo: beauty-saloon-kosmetologist-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11964089470 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

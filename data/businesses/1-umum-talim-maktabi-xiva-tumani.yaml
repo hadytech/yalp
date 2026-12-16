@@ -1,0 +1,11 @@
+name: "1-umum taʼlim maktabi"
+city: xorazm
+category: "talim/maktab"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.39409
+  lng: 60.35976
+description: "Xiva tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11941993508 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

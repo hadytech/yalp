@@ -1,0 +1,14 @@
+name: "NBU"
+city: xorazm
+category: "moliya/bank"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38194
+  lng: 60.35662
+description: "Xiva tumanidagi bank."
+phones: ["+998 78 147 15 62"]
+website: "https://nbu.uz"
+logo: nbu-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12273641326 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

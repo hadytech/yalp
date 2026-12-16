@@ -1,0 +1,11 @@
+name: "Dilnura şirinliklari"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65494
+  lng: 60.29025
+description: "Şovotdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300033 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

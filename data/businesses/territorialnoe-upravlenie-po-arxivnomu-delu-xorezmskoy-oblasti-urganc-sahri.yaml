@@ -1,0 +1,11 @@
+name: "Territorialnoe upravlenie po arxivnomu delu Xorezmskoy oblasti"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 207, Urganç şahri, Xorazm"
+location:
+  lat: 41.56384
+  lng: 60.61962
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/413824169 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

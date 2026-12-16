@@ -1,0 +1,11 @@
+name: "Ideal Sari"
+city: xorazm
+category: "savdo/kompyuter"
+district: urganch-shahri
+address: "улица Ю.Бобожонова, Urganç şahri, Xorazm"
+location:
+  lat: 41.56029
+  lng: 60.62279
+description: "Urganç şahridagi kompyuter dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4407938501 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

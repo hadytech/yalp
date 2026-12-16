@@ -1,0 +1,11 @@
+name: "Politexniçeskiy kolledj"
+city: toshkent
+category: "talim/kollej"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.20822
+  lng: 69.23174
+description: "Yangihayotdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/445686130 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

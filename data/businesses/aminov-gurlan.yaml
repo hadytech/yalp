@@ -1,0 +1,11 @@
+name: "Aminov"
+city: xorazm
+category: "savdo/texnika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84328
+  lng: 60.39242
+description: "Gurlandagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799157444 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

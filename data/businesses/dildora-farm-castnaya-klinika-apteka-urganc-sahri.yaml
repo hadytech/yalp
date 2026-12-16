@@ -1,0 +1,11 @@
+name: "\"Dildora Farm\" Çastnaya klinika+Apteka"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "улица Алпомыш, Urganç şahri, Xorazm"
+location:
+  lat: 41.56631
+  lng: 60.63734
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4481052192 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

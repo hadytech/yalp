@@ -1,0 +1,11 @@
+name: "Gurlan bekat"
+city: xorazm
+category: "savdo/bozor"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84541
+  lng: 60.37317
+description: "Gurlandagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198640528 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Qalajiq"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.27339
+  lng: 60.72352
+description: "Boğotdagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/640378144 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

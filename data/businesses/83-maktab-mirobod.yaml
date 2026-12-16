@@ -1,0 +1,11 @@
+name: "83-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.28231
+  lng: 69.27548
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/106872116 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

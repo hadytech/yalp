@@ -1,0 +1,12 @@
+name: "Cambridge Learning Centre"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.31059
+  lng: 69.24326
+description: "Çilonzordagi maktab."
+phones: ["+998 71 200 11 15"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8282187517 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

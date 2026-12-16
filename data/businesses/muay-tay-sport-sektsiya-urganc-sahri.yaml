@@ -1,0 +1,11 @@
+name: "Muay Tay sport.sektsiya"
+city: xorazm
+category: "sport/sport-zal"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53946
+  lng: 60.64265
+description: "Urganç şahridagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450182201 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

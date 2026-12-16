@@ -1,0 +1,11 @@
+name: "Agrobank Şovot filiali"
+city: xorazm
+category: "moliya/bank"
+district: shovot
+address: "Al Zamahşariy köçasi 19, Şovot tumani, Xorazm"
+location:
+  lat: 41.65702
+  lng: 60.29382
+description: "Şovotdagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/583254993 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

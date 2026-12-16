@@ -1,0 +1,11 @@
+name: "63-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.35235
+  lng: 69.28635
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/744561308 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

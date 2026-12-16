@@ -1,0 +1,11 @@
+name: "205-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35765
+  lng: 69.36895
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/412602136 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Mevazor MFY"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.68930
+  lng: 60.23762
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035608423 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

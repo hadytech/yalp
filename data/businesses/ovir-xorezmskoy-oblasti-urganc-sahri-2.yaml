@@ -1,0 +1,11 @@
+name: "OVIR Xorezmskoy oblasti"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Xalk sözi köçasi 2, Urganç şahri, Xorazm"
+location:
+  lat: 41.53401
+  lng: 60.66986
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/448141472 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

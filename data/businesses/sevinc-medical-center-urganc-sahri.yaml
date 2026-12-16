@@ -1,0 +1,11 @@
+name: "\"Sevinch\" Medical center"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "A.Kodiriy koçasi 2B, Urganç şahri, Xorazm"
+location:
+  lat: 41.54948
+  lng: 60.63629
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827583816 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "183"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.24659
+  lng: 69.30757
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/85382661 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Bucheon University in Tashkent"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Qatortol 2-köçasi 38a, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27055
+  lng: 69.19659
+description: "Çilonzordagi kollej."
+website: "https://bucheon.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/1850417 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "HUMO School Academy"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy köçasi 1, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.26589
+  lng: 69.23059
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1509370462 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

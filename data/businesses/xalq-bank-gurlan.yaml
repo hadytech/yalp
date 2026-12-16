@@ -1,0 +1,11 @@
+name: "Xalq Bank"
+city: xorazm
+category: "moliya/bank"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84507
+  lng: 60.39315
+description: "Gurlandagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270315063 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

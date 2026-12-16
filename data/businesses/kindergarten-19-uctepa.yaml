@@ -1,0 +1,11 @@
+name: "Kindergarten 19"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.32227
+  lng: 69.17420
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/464705471 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

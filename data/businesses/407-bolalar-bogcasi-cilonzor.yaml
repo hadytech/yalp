@@ -1,0 +1,11 @@
+name: "№407 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27314
+  lng: 69.19709
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/480983751 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "265-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37961
+  lng: 69.28471
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/103648249 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

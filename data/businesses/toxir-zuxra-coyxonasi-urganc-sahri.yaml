@@ -1,0 +1,11 @@
+name: "Toxir Zuxra çoyxonasi"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56598
+  lng: 60.61674
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4449406811 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

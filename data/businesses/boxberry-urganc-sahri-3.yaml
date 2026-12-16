@@ -1,0 +1,13 @@
+name: "Boxberry"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55377
+  lng: 60.61918
+description: "Urganç şahridagi dökon."
+phones: ["+998 71 200 00 37"]
+website: "https://boxberry.ru"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12253147064 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

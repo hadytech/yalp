@@ -1,0 +1,11 @@
+name: "TDTrU akademik litseyi"
+city: toshkent
+category: "talim/kollej"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27556
+  lng: 69.28282
+description: "Miroboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/85266765 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

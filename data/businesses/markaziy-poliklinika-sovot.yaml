@@ -1,0 +1,11 @@
+name: "Markaziy Poliklinika"
+city: xorazm
+category: "sogliq/klinika"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65735
+  lng: 60.28192
+description: "Şovotdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025843769 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,14 @@
+name: "Idea"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55984
+  lng: 60.60714
+description: "Urganç şahridagi texnika dökoni."
+phones: ["+998 71 253 77 99"]
+website: "https://idea.uz"
+logo: idea-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11397518471 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Disney city"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33918
+  lng: 69.25851
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10536405634 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "38-Maktab"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83284
+  lng: 60.23685
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761205907 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

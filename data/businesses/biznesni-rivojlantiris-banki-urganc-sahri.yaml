@@ -1,0 +1,14 @@
+name: "Biznesni Rivojlantiriş Banki"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi 25A, Urganç şahri, Xorazm"
+location:
+  lat: 41.54347
+  lng: 60.63124
+description: "Urganç şahridagi bank."
+phones: ["+998 78 150 00 55"]
+website: "https://brb.uz"
+logo: biznesni-rivojlantiris-banki-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450210891 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

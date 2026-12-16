@@ -1,0 +1,13 @@
+name: "Khorezm National House"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Al-beruniy koçasi 3 yulak 29, Urganç şahri, Xorazm"
+location:
+  lat: 41.54992
+  lng: 60.65374
+description: "Urganç şahridagi mehmonxona."
+phones: ["+998 97 790 07 70"]
+website: "https://enavigator.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5913954887 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

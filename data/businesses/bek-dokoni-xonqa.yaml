@@ -1,0 +1,11 @@
+name: "BEK DOKONI"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47821
+  lng: 60.76797
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097834889 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

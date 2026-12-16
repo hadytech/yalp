@@ -1,0 +1,11 @@
+name: "LOR doktor Jumaşev"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56223
+  lng: 60.61229
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875970713 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

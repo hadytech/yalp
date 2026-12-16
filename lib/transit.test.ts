@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { metres, near, direct, withChange, around, byRef, WALK_M, TRANSFER_M, type Network, type Route } from './transit'
+import { metres, near, direct, withChange, around, byRef, WALK_M, TRANSFER_M, type Network, type Route, walkOf } from './transit'
 
 /** 0.0027° of latitude ≈ 300 m. Stops every 300 m, so distances are easy to reason about. */
 const STEP = 0.0027
@@ -186,5 +186,33 @@ describe('around a place', () => {
 describe('ordering bus numbers', () => {
   it('2 before 17, 17 before 17A, numerically', () => {
     expect(['17A', '2', '101', '17'].sort(byRef)).toEqual(['2', '17', '17A', '101'])
+  })
+})
+
+describe('a network that maps only the two ends of each route (Khorezm)', () => {
+  // Hub H is shared: A—H and H—B. A rider is 1 km from A, not at it.
+  const net: Network = {
+    walk: 1500,
+    stops: [
+      { lat: 41.55, lng: 60.60, name: 'A' }, { lat: 41.56, lng: 60.63, name: 'Hub' }, { lat: 41.38, lng: 60.36, name: 'B' },
+    ],
+    routes: [
+      { mode: 'minibus', ref: 'M1', from: 'A', to: 'Hub', stops: [0, 1] },
+      { mode: 'bus', ref: 'B2', from: 'Hub', to: 'B', stops: [1, 2] },
+    ],
+  }
+  const nearA = { lat: 41.558, lng: 60.60 }   // ~900 m from A
+  it('finds a direct route from a point a kilometre from its end', () => {
+    const o = direct(net, nearA, { lat: 41.56, lng: 60.63 })
+    expect(o[0]?.legs[0]?.route.ref).toBe('M1')
+  })
+  it('changes at the shared hub', () => {
+    const o = withChange(net, nearA, { lat: 41.381, lng: 60.361 })
+    expect(o[0]?.legs.map((l) => l.route.ref)).toEqual(['M1', 'B2'])
+  })
+  it('a normal network keeps its short walking limits', () => {
+    expect(walkOf({ stops: [], routes: [] }, 'bus')).toBe(600)
+    expect(walkOf(net, 'subway')).toBe(1100)
+    expect(walkOf(net, 'minibus')).toBe(1500)
   })
 })

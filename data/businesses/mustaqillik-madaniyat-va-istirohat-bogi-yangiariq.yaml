@@ -1,0 +1,11 @@
+name: "Mustaqillik Madaniyat va Istirohat Boği"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36540
+  lng: 60.61377
+description: "Yangiariqdagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762666418 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

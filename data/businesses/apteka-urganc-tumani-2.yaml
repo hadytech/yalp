@@ -1,0 +1,11 @@
+name: "Apteka"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.51991
+  lng: 60.52326
+description: "Urganç tumanidagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4970245026 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

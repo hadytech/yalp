@@ -1,0 +1,11 @@
+name: "Salon krasoti"
+city: xorazm
+category: "gozallik/salon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56410
+  lng: 60.60936
+description: "Urganç şahridagi gözallik saloni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5098134221 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

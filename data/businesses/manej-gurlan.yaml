@@ -1,0 +1,11 @@
+name: "Manej"
+city: xorazm
+category: "sport/sport-zal"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82884
+  lng: 60.37929
+description: "Gurlandagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198428803 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

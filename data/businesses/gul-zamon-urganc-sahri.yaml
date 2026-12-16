@@ -1,0 +1,11 @@
+name: "GUL ZAMON"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56238
+  lng: 60.63065
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11882972408 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

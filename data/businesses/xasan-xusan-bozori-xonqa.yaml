@@ -1,0 +1,11 @@
+name: "XASAN XUSAN BOZORI"
+city: xorazm
+category: "savdo/bozor"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47660
+  lng: 60.77698
+description: "Xonqadagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097784147 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

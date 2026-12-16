@@ -6,7 +6,8 @@
 import { inCity } from '../../lib/browse'
 
 const props = defineProps<{ city?: string }>()
-const { t, locale } = useI18n()
+const { t, ensureExtras, locale } = useI18n()
+await ensureExtras()
 
 const { data: facets } = await useFetch('/api/facets')
 const cities = computed(() => facets.value?.cities ?? [])

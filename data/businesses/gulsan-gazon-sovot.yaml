@@ -1,0 +1,11 @@
+name: "Gulşan gazon"
+city: xorazm
+category: "sport/sport-zal"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.78636
+  lng: 60.12914
+description: "Şovotdagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739804 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Yoğoç bozori"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82768
+  lng: 60.37437
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270364774 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

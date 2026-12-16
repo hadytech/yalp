@@ -1,0 +1,14 @@
+name: "NBU"
+city: xorazm
+category: "moliya/bank"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84448
+  lng: 60.39079
+description: "Gurlandagi bank."
+phones: ["+998 78 147 15 62"]
+website: "https://nbu.uz"
+logo: nbu-gurlan.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270315057 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

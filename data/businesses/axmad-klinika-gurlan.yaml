@@ -1,0 +1,11 @@
+name: "AXMAD KLINIKA"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84294
+  lng: 60.40684
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13325717158 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

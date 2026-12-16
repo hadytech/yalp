@@ -1,0 +1,11 @@
+name: "263"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.25036
+  lng: 69.30871
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/81524095 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

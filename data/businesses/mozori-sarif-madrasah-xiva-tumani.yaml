@@ -1,0 +1,11 @@
+name: "Mozori Şarif Madrasah"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37689
+  lng: 60.35978
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2466496 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

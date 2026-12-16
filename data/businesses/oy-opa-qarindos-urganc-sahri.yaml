@@ -1,0 +1,11 @@
+name: "Oy opa qarindoş"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Xalk sözi köçasi 1/1 yulak, Urganç şahri, Xorazm"
+location:
+  lat: 41.53350
+  lng: 60.66762
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7028812892 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

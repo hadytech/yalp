@@ -1,0 +1,11 @@
+name: "Nice food"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84382
+  lng: 60.39165
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1276785136 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

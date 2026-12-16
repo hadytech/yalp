@@ -1,0 +1,11 @@
+name: "Alisa Farm"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "улица Алпомыш, Urganç şahri, Xorazm"
+location:
+  lat: 41.56710
+  lng: 60.63708
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4576017090 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

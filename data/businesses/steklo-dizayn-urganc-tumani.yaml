@@ -1,0 +1,12 @@
+name: "Steklo Dizayn"
+city: xorazm
+category: "savdo/dokon"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56708
+  lng: 60.65437
+description: "Urganç tumanidagi dökon."
+phones: ["+998 97 792 21 23"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7884213086 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "OFFSIDE kafe va sauna"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.68519
+  lng: 60.52938
+description: "Yangibozordagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043429452 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

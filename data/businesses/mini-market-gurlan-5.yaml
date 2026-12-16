@@ -1,0 +1,11 @@
+name: "Mini market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83863
+  lng: 60.39161
+description: "Gurlandagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11924792171 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

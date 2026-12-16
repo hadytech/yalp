@@ -1,0 +1,11 @@
+name: "Silk way road"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82769
+  lng: 60.37977
+description: "Gurlandagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198429073 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

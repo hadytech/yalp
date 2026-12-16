@@ -1,0 +1,11 @@
+name: "Baqqi ota kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.63737
+  lng: 60.46492
+description: "Yangibozordagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035134642 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

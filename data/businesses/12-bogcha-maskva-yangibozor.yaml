@@ -1,0 +1,11 @@
+name: "12-BOĞCHA (MASKVA)"
+city: xorazm
+category: "talim/bogcha"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70546
+  lng: 60.53871
+description: "Yangibozordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1324299186 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Akademik litsey (181-maktab)"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28934
+  lng: 69.19694
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/509746108 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

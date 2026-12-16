@@ -1,0 +1,11 @@
+name: "FedEx"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56228
+  lng: 60.63147
+description: "Urganç şahridagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6546146928 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

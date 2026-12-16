@@ -1,0 +1,11 @@
+name: "Restaraunt Yasavul Boşi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37888
+  lng: 60.36017
+description: "Xiva tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3837556208 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

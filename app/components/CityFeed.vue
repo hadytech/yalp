@@ -42,7 +42,9 @@ const { data } = await useFetch('/api/list', {
 const cities = computed(() => data.value?.cities ?? [])
 const cityName = computed(() => data.value?.cityName ?? '')
 /** The default city is `/`; every other city is `/<slug>`. */
-const hrefFor = (slug: string) => (slug === data.value?.defaultCity ? '/' : `/${slug}`)
+const hrefFor = (slug: string) => (slug === data.value?.defaultCity ? '/royxat' : `/${slug}/royxat`)
+const ctx = useState<string>('city-ctx', () => '')
+watchEffect(() => { if (data.value?.city) ctx.value = data.value.city })
 
 const q = ref('')
 const router = useRouter()
@@ -84,10 +86,11 @@ const categoryHref = (slug: string) =>
     <!-- The column header. Sticky under the phone bar, at the top on
          desktop where the rail carries the branding instead. -->
     <div
-      class="sticky top-14 lg:top-0 z-20 border-b border-line bg-canvas/85 px-4 py-3
-             backdrop-blur"
+      class="sticky top-14 lg:top-0 z-20 border-b border-line bg-canvas/85 backdrop-blur"
     >
-      <h1 class="text-lg font-bold">{{ t('feed.title') }}</h1>
+      <!-- The weather takes the place the title had. The heading stays for screen readers and search engines. -->
+      <h1 class="sr-only">{{ t('feed.title') }}</h1>
+      <WeatherCaption v-if="cities.length > 1" bare />
     </div>
 
     <CityTabs
@@ -96,8 +99,6 @@ const categoryHref = (slug: string) =>
       :cities="cities"
       :href-for="hrefFor"
     />
-
-    <WeatherCaption v-if="cities.length > 1" />
 
     <!-- The composer, at the top of the timeline where a composer goes.
          This used to be a link to the form, which is a sign pointing at a
@@ -138,7 +139,7 @@ const categoryHref = (slug: string) =>
           :to="categoryHref(c.slug)"
           class="rounded-pill border border-line px-3.5 py-1.5 text-sm hover:border-accent"
         >
-          <span aria-hidden="true">{{ c.icon }}</span>
+          <Icon3d v-if="c.icon" :name="c.icon" :size="20" />
           {{ name('cat', c.slug, c.name) }}
           <span class="ms-1 text-muted tabular-nums">{{ counts?.categories[c.slug] }}</span>
         </NuxtLink>

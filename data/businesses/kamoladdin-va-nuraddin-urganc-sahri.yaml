@@ -1,0 +1,11 @@
+name: "Kamoladdin va Nuraddin"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 29, Urganç şahri, Xorazm"
+location:
+  lat: 41.54191
+  lng: 60.64334
+description: "Urganç şahridagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4836820922 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

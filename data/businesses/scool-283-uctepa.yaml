@@ -1,0 +1,11 @@
+name: "School №283"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Çilonzor 12 mavzesi 65, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28010
+  lng: 69.18831
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/336037467 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

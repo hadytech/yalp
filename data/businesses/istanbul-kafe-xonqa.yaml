@@ -1,0 +1,11 @@
+name: "ISTANBUL KAFE"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47283
+  lng: 60.76827
+description: "Xonqadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13122980114 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

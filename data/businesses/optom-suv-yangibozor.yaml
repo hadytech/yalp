@@ -1,0 +1,11 @@
+name: "Optom suv"
+city: xorazm
+category: "savdo/supermarket"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70192
+  lng: 60.52879
+description: "Yangibozordagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989927535 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

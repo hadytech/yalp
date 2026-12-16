@@ -6,6 +6,7 @@
  * Every other city lives at `/<slug>` and is rendered by the same
  * component with one prop changed — see app/pages/[city]/index.vue.
  */
+definePageMeta({ wide: true })
 const config = useRuntimeConfig()
 const site = config.public.siteUrl as string
 
@@ -74,5 +75,5 @@ useHead({
 </script>
 
 <template>
-  <CityFeed />
+  <CityMap />
 </template>

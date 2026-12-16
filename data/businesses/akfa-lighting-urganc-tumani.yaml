@@ -1,0 +1,13 @@
+name: "AKFA Lighting"
+city: xorazm
+category: "savdo/dokon"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.57366
+  lng: 60.60059
+description: "Urganç tumanidagi dökon."
+phones: ["+998 78 141 00 00"]
+website: "https://www.akfalighting.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10030756258 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

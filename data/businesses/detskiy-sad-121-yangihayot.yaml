@@ -1,0 +1,11 @@
+name: "Detskiy sad № 121"
+city: toshkent
+category: "talim/bogcha"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.19448
+  lng: 69.21497
+description: "Yangihayotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/700264688 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

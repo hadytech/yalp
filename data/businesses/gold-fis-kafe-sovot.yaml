@@ -1,0 +1,11 @@
+name: "Gold fish kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65915
+  lng: 60.27952
+description: "Şovotdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025784263 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

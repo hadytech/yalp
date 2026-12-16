@@ -1,0 +1,11 @@
+name: "çastniy detskiy sad"
+city: toshkent
+category: "talim/bogcha"
+district: mirzo-ulugbek
+address: "Oqqurğon 1-ötiş köçasi, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32613
+  lng: 69.30237
+description: "Mirzo Uluğbekdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/677863781 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

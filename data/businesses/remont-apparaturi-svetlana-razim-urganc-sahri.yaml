@@ -1,0 +1,11 @@
+name: "Remont apparaturi \"Svetlana\"(Razim)"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55977
+  lng: 60.61992
+description: "Urganç şahridagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4450394089 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

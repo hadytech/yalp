@@ -1,0 +1,11 @@
+name: "Xiva Turizmi va Madaniy Meros Texnikumi"
+city: xorazm
+category: "talim/maktab"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.39300
+  lng: 60.36028
+description: "Xiva tumanidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11944240735 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

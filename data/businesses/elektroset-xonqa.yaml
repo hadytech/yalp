@@ -1,0 +1,11 @@
+name: "ELEKTROSET"
+city: xorazm
+category: "xizmat/boshqa"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47092
+  lng: 60.77683
+description: "Xonqadagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13098661866 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

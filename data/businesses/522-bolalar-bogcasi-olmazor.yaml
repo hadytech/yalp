@@ -1,0 +1,12 @@
+name: "№522 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35745
+  lng: 69.18621
+description: "Olmazordagi boğça."
+phones: ["+998 71 214 87 02"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/9684205 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

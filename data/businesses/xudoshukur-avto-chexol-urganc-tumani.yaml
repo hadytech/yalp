@@ -1,0 +1,13 @@
+name: "XUDOSHUKUR AVTO CHEXOL"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58361
+  lng: 60.61992
+description: "Urganç tumanidagi avtoservis."
+phones: ["+998 93 743 73 33"]
+website: "http://www.xudoshukur.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4944325224 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

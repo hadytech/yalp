@@ -1,0 +1,11 @@
+name: "Rasulboy - Guest House"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "P. Makhmud 47, Xiva tumani, Xorazm"
+location:
+  lat: 41.37682
+  lng: 60.35848
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6698799085 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

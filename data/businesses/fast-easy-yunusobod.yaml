@@ -1,0 +1,12 @@
+name: "Fast&Easy"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32686
+  lng: 69.28369
+description: "Yunusoboddagi maktab."
+phones: ["+998 90 976 25 50"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5024313132 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

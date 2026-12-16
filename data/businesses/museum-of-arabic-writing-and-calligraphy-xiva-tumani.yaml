@@ -1,0 +1,11 @@
+name: "Museum of Arabic Writing and Calligraphy"
+city: xorazm
+category: "diqqatga-sazovor/muzey"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37785
+  lng: 60.36020
+description: "Xiva tumanidagi muzey."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4887914521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

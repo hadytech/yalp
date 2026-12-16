@@ -1,0 +1,11 @@
+name: "Sent service"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55445
+  lng: 60.63604
+description: "Urganç şahridagi stomatologiya."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5856859485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

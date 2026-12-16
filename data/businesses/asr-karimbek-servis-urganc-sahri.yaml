@@ -1,0 +1,11 @@
+name: "Asr Karimbek Servis"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56755
+  lng: 60.60637
+description: "Urganç şahridagi savdo markazi."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11880997013 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

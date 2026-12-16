@@ -1,0 +1,11 @@
+name: "Isuzu"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56005
+  lng: 60.60976
+description: "Urganç şahridagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6451484388 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

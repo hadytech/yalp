@@ -1,0 +1,11 @@
+name: "Kolledj Svyazi"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33270
+  lng: 69.26556
+description: "Şayxontohurdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/222700903 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

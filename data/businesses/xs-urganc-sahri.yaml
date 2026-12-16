@@ -1,0 +1,11 @@
+name: "XS"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56749
+  lng: 60.63209
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6598736394 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

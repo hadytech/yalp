@@ -1,0 +1,11 @@
+name: "XUMO TOYXONA"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48214
+  lng: 60.80399
+description: "Xonqadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14026307418 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

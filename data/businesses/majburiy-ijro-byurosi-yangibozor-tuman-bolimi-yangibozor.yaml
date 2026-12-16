@@ -1,0 +1,11 @@
+name: "Majburiy ijro byurosi Yangibozor tuman bölimi"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71644
+  lng: 60.52409
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6320139685 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

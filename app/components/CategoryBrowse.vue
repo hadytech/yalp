@@ -45,7 +45,8 @@ if (data.value) {
   }
 }
 
-const { t, name, locale } = useI18n()
+const { t, ensureExtras, name, locale } = useI18n()
+await ensureExtras()
 const cityName = computed(() => name('city', data.value?.city, data.value?.cityName ?? ''))
 const cityId = computed(() => data.value?.city ?? props.city ?? '')
 const defaultCity = computed(() => data.value?.defaultCity ?? 'toshkent')

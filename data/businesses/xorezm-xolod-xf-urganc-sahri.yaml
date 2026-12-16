@@ -1,0 +1,11 @@
+name: "\" Xorezm Xolod \" XF"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Navoiy köçasi 100, Urganç şahri, Xorazm"
+location:
+  lat: 41.54807
+  lng: 60.60618
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125770149 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Registan private school"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33105
+  lng: 69.22292
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14039589005 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

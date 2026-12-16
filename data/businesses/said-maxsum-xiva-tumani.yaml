@@ -1,0 +1,12 @@
+name: "Said Maxsum"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37546
+  lng: 60.36084
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 914 30 02"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11942520344 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

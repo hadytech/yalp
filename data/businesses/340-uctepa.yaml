@@ -1,0 +1,11 @@
+name: "340"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27930
+  lng: 69.19202
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/138913308 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

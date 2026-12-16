@@ -1,0 +1,11 @@
+name: "Check Point"
+city: xorazm
+category: "xizmat/idora"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.28518
+  lng: 61.26175
+description: "Hazoraspdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/639639098 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

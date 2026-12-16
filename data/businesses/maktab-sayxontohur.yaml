@@ -1,0 +1,11 @@
+name: "maktab"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30850
+  lng: 69.23549
+description: "Şayxontohurdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/175194267 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

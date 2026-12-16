@@ -1,0 +1,11 @@
+name: "Stadium Spartak"
+city: xorazm
+category: "sport/sport-zal"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38644
+  lng: 60.35547
+description: "Xiva tumanidagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/167449144 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

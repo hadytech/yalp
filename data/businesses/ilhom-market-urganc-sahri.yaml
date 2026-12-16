@@ -1,0 +1,11 @@
+name: "Ilhom market"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55694
+  lng: 60.64227
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896722140 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

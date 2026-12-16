@@ -1,0 +1,12 @@
+name: "Spetsializirovannaya şkola №130"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.30847
+  lng: 69.33958
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 71 269 76 17"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/581603405 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

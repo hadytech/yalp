@@ -1,0 +1,12 @@
+name: "Just Robotics"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Kiçik Halqa yöli, Olmazor tumani, Toşkent"
+location:
+  lat: 41.35115
+  lng: 69.22212
+description: "Olmazordagi maktab."
+phones: ["+998 97 796 44 44"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7128077385 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

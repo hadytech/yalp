@@ -1,0 +1,11 @@
+name: "Xorazm viloyat Adliya boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Tarakkiyot köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55945
+  lng: 60.62546
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/826142793 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

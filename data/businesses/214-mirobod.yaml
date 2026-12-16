@@ -1,0 +1,11 @@
+name: "214"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.25701
+  lng: 69.31804
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/308020720 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

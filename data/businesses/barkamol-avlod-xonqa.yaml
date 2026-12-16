@@ -1,0 +1,11 @@
+name: "BARKAMOL AVLOD"
+city: xorazm
+category: "talim/maktab"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47199
+  lng: 60.77613
+description: "Xonqadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13105358421 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

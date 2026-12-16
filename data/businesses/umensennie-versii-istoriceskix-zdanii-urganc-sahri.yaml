@@ -1,0 +1,11 @@
+name: "Umenşennie versii istoriçeskix zdanii"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55268
+  lng: 60.61365
+description: "Urganç şahridagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6241544985 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

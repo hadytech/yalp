@@ -1,0 +1,14 @@
+name: "Gross"
+city: xorazm
+category: "xizmat/boshqa"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47238
+  lng: 60.77755
+description: "Xonqadagi xizmat."
+phones: ["+998 97 211 59 69"]
+website: "https://gross.uz"
+logo: gross-xonqa.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9850638118 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

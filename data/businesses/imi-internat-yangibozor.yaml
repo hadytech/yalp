@@ -1,0 +1,11 @@
+name: "IMI Internat"
+city: xorazm
+category: "talim/maktab"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71490
+  lng: 60.51900
+description: "Yangibozordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989840506 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

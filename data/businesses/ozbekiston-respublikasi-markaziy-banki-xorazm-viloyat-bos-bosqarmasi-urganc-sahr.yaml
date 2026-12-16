@@ -1,0 +1,11 @@
+name: "Özbekiston Respublikasi Markaziy banki Xorazm viloyat Boş boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 20, Urganç şahri, Xorazm"
+location:
+  lat: 41.56094
+  lng: 60.62586
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/452197880 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Detskiy sad №1"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Bahli Oylalar köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56108
+  lng: 60.62029
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/593795067 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

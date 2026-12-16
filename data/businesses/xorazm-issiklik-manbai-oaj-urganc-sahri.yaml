@@ -1,0 +1,11 @@
+name: "\"Xorazm issiklik manbai\" OAJ"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Yoşllik köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53711
+  lng: 60.63432
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1130837367 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Urganç Olimpiya kolleji"
+city: xorazm
+category: "talim/kollej"
+district: urganch-shahri
+address: "улица Ал-Хорезмий, Urganç şahri, Xorazm"
+location:
+  lat: 41.57404
+  lng: 60.63345
+description: "Urganç şahridagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/322447265 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

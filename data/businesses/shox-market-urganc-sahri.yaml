@@ -1,0 +1,11 @@
+name: "SHOX MARKET"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "улица Н.Кубро, Urganç şahri, Xorazm"
+location:
+  lat: 41.54231
+  lng: 60.66441
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5365475326 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

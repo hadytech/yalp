@@ -1,0 +1,11 @@
+name: "Motam saro ona haykali"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82985
+  lng: 60.37754
+description: "Gurlandagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/3970780679 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

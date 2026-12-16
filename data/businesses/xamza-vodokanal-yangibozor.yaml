@@ -1,0 +1,11 @@
+name: "XAMZA VODOKANAL"
+city: xorazm
+category: "xizmat/boshqa"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.69106
+  lng: 60.51904
+description: "Yangibozordagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1328763456 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

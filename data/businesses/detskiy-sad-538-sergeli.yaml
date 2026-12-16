@@ -1,0 +1,11 @@
+name: "Detskiy sad №538"
+city: toshkent
+category: "talim/bogcha"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.21711
+  lng: 69.24144
+description: "Sergelidagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/410457104 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

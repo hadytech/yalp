@@ -1,0 +1,11 @@
+name: "APEX şaşlik"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56958
+  lng: 60.60338
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11880997009 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

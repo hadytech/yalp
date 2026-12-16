@@ -1,0 +1,11 @@
+name: "Delmar Restarant"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Tinçlik köçasi 17, Urganç şahri, Xorazm"
+location:
+  lat: 41.56363
+  lng: 60.62673
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/986956677 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

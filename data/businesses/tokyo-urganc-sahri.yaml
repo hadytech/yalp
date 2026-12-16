@@ -1,0 +1,11 @@
+name: "TOKYO"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56765
+  lng: 60.61156
+description: "Urganç şahridagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876537585 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

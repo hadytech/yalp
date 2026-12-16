@@ -1,0 +1,11 @@
+name: "SISTO LYUKS UBORKA URGANCH"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55007
+  lng: 60.61651
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11890799663 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

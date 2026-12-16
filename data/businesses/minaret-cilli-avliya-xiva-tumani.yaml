@@ -1,0 +1,11 @@
+name: "Minaret Çilli-Avliya"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37637
+  lng: 60.34945
+description: "Xiva tumanidagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6621629165 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

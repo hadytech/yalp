@@ -1,0 +1,11 @@
+name: "Mega lord"
+city: xorazm
+category: "savdo/dokon"
+district: gurlan
+address: "Sohibkor köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.84527
+  lng: 60.39066
+description: "Gurlandagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11116155733 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

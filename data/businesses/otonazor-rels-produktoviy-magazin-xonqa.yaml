@@ -1,0 +1,11 @@
+name: "\"Otonazor Rels\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46538
+  lng: 60.77916
+description: "Xonqadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5464485331 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

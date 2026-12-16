@@ -1,0 +1,13 @@
+name: "The Turkish High School of Tashkent Campus"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Yassi köçasi 15, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33477
+  lng: 69.32621
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 71 217 61 64"]
+website: "https://www.taskentturkortaokulu.meb.k12.tr/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4201939211 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

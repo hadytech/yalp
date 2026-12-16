@@ -1,0 +1,11 @@
+name: "Tamarqa"
+city: xorazm
+category: "talim/bogcha"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.39491
+  lng: 60.53888
+description: "Yangiariqdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6786089485 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

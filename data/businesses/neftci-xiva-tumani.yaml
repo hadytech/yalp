@@ -1,0 +1,11 @@
+name: "Neftçi"
+city: xorazm
+category: "avto/yoqilgi"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.40119
+  lng: 60.37982
+description: "Xiva tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7084017987 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

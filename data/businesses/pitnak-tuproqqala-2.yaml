@@ -1,0 +1,11 @@
+name: "Pitnak"
+city: xorazm
+category: "xizmat/pochta"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21732
+  lng: 61.30944
+description: "Tuproqqalʼadagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8208546303 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

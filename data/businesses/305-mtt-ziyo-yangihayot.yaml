@@ -1,0 +1,11 @@
+name: "305-MTT «Ziyo»"
+city: toshkent
+category: "talim/bogcha"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.20844
+  lng: 69.21653
+description: "Yangihayotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/586326407 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Detskiy sad №537"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "7/1, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.26899
+  lng: 69.17571
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/137373084 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

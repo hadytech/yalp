@@ -1,0 +1,11 @@
+name: "Qöşköpir agrokimyohimoya"
+city: xorazm
+category: "xizmat/boshqa"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.52073
+  lng: 60.35082
+description: "Qöşköpirdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6338346607 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

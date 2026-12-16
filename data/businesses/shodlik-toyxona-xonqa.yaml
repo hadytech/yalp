@@ -1,0 +1,11 @@
+name: "SHODLIK TOYXONA"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47351
+  lng: 60.79015
+description: "Xonqadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123043610 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Doniyor stomaservis"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: urganch-shahri
+address: "Проектная 168, Urganç şahri, Xorazm"
+location:
+  lat: 41.55522
+  lng: 60.59964
+description: "Urganç şahridagi stomatologiya."
+phones: ["+998 91 570 07 00"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7248342386 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

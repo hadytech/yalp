@@ -1,0 +1,11 @@
+name: "1-çi sonli bolalar va ösmirlar sport maktabi"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.34405
+  lng: 69.22540
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10593514111 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

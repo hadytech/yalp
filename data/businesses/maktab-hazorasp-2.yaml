@@ -1,0 +1,11 @@
+name: "maktab"
+city: xorazm
+category: "talim/maktab"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.29192
+  lng: 61.13975
+description: "Hazoraspdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/400724538 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

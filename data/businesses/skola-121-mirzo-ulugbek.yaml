@@ -1,0 +1,11 @@
+name: "Şkola № 121"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Карасу 3 массив, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33141
+  lng: 69.37228
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/341698682 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

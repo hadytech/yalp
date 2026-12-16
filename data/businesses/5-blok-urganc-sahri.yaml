@@ -1,0 +1,11 @@
+name: "5 BLOK"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55288
+  lng: 60.62069
+description: "Urganç şahridagi savdo markazi."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1280172756 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

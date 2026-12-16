@@ -1,0 +1,11 @@
+name: "CNG station"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.52440
+  lng: 60.69416
+description: "Urganç tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5856835687 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

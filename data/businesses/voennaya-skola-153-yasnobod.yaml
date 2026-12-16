@@ -1,0 +1,11 @@
+name: "Voennaya şkola №153"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Alimkent 1-ötiş köçasi 62, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29248
+  lng: 69.32990
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/110772069 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

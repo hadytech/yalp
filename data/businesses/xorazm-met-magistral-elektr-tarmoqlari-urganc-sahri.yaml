@@ -1,0 +1,11 @@
+name: "Xorazm MET (Magistral elektr tarmoqlari)"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Xonqa köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54401
+  lng: 60.62556
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/628196471 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

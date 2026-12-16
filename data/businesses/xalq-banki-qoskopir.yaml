@@ -1,0 +1,14 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.53253
+  lng: 60.35078
+description: "Qöşköpirdagi bank."
+phones: ["+998 71 210 20 02"]
+website: "https://xb.uz"
+logo: xalq-banki-qoskopir.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7354170911 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Şovot tuman Irrigatsiya bölimi"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65524
+  lng: 60.29309
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300036 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

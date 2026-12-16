@@ -1,0 +1,11 @@
+name: "580"
+city: toshkent
+category: "talim/bogcha"
+district: bektemir
+address: "Bektemir tumani, Toşkent"
+location:
+  lat: 41.25424
+  lng: 69.37830
+description: "Bektemirdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/417204019 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

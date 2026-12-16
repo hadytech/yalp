@@ -1,0 +1,11 @@
+name: "Oqşom kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66345
+  lng: 60.26656
+description: "Şovotdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300060 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

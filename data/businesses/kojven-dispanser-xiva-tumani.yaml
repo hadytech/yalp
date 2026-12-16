@@ -1,0 +1,11 @@
+name: "KojVen Dispanser"
+city: xorazm
+category: "sogliq/klinika"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.45269
+  lng: 60.57858
+description: "Xiva tumanidagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4408154291 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

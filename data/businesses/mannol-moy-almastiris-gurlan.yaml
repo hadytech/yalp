@@ -1,0 +1,11 @@
+name: "Mannol moy almaştiriş"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84942
+  lng: 60.40472
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11868202351 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

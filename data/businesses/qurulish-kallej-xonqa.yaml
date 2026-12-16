@@ -1,0 +1,11 @@
+name: "QURULISH KALLEJ"
+city: xorazm
+category: "talim/kollej"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47044
+  lng: 60.79172
+description: "Xonqadagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097099300 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

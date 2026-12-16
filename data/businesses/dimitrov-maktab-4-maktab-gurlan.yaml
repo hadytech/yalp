@@ -1,0 +1,11 @@
+name: "Dimitrov maktab, 4-maktab"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Alpomiş köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.83281
+  lng: 60.39882
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762204903 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

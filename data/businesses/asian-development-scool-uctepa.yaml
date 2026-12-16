@@ -1,0 +1,11 @@
+name: "Asian Development School"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "11A, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.26455
+  lng: 69.15287
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1509658140 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

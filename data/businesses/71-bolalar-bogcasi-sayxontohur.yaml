@@ -1,0 +1,12 @@
+name: "71-Bolalar Boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Qurğonça köçasi 7, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32549
+  lng: 69.20074
+description: "Şayxontohurdagi boğça."
+phones: ["+998 71 243 46 80"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/717038594 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

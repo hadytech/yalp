@@ -1,0 +1,11 @@
+name: "№343"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32531
+  lng: 69.22341
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/102397064 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

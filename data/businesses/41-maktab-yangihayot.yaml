@@ -1,0 +1,11 @@
+name: "41-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.20797
+  lng: 69.18540
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1084068824 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "School №195"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27419
+  lng: 69.19804
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/373407522 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

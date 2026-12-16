@@ -1,0 +1,11 @@
+name: "Şkola №33"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "улица Зарбулок, Urganç şahri, Xorazm"
+location:
+  lat: 41.57087
+  lng: 60.60757
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827802350 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

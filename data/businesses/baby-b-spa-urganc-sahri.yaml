@@ -1,0 +1,11 @@
+name: "Baby B Spa"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55495
+  lng: 60.63169
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11891546853 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

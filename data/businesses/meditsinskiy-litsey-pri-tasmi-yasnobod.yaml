@@ -1,0 +1,11 @@
+name: "Meditsinskiy Litsey pri TAŞMI"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Maxtumquli köçasi 103/4, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30994
+  lng: 69.29965
+description: "Yaşnoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/105820875 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

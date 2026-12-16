@@ -1,0 +1,11 @@
+name: "Ilxomboy çoyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83617
+  lng: 60.38866
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270364766 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

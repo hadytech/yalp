@@ -1,0 +1,12 @@
+name: "Xorazm AgroKimyoHimoya"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Xonqa köçasi 148, Urganç şahri, Xorazm"
+location:
+  lat: 41.53202
+  lng: 60.66698
+description: "Urganç şahridagi xizmat."
+phones: ["+998 62 225 23 27"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6426815190 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

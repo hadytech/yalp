@@ -1,0 +1,11 @@
+name: "Sanam kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Xonqa köçasi 36/2, Urganç şahri, Xorazm"
+location:
+  lat: 41.54372
+  lng: 60.62693
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1126663365 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Toşkent axborot texnologiyalari universiteti (TATU) qoşidagi 1-akademik litsey"
+city: toshkent
+category: "talim/kollej"
+district: mirzo-ulugbek
+address: "7, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34762
+  lng: 69.35260
+description: "Mirzo Uluğbekdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/473265990 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

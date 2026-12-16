@@ -1,0 +1,11 @@
+name: "Xorezmskiy RTPTs"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "улица И.Досова, Urganç şahri, Xorazm"
+location:
+  lat: 41.52752
+  lng: 60.61886
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/449665403 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

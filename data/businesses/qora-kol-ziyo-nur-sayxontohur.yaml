@@ -1,0 +1,12 @@
+name: "Qora köl ziyo nur"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32332
+  lng: 69.23791
+description: "Şayxontohurdagi maktab."
+website: "http://bloktest.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5604957121 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

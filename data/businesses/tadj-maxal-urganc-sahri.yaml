@@ -1,0 +1,11 @@
+name: "Tadj Maxal"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Байнанминалчилар, Urganç şahri, Xorazm"
+location:
+  lat: 41.56665
+  lng: 60.60980
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4340167996 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Real Metan Xiva krug"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53701
+  lng: 60.60311
+description: "Urganç şahridagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/666031170 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

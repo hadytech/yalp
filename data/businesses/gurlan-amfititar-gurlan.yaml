@@ -1,0 +1,11 @@
+name: "Gurlan amfititar"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83391
+  lng: 60.39055
+description: "Gurlandagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198632910 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

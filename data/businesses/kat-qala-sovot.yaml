@@ -1,0 +1,11 @@
+name: "Kat qalʼa"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.70135
+  lng: 60.35396
+description: "Şovotdagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12033428798 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

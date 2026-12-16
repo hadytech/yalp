@@ -1,0 +1,11 @@
+name: "SOS Bolalar uyi"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi 2 yulak 31/1А, Urganç şahri, Xorazm"
+location:
+  lat: 41.55518
+  lng: 60.62632
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/826142775 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

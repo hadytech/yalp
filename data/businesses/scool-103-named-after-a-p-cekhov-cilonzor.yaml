@@ -1,0 +1,11 @@
+name: "School №103 named after. A. P. Chekhov"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "53, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.28272
+  lng: 69.22676
+description: "Çilonzordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/409253975 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "\"Premuim Project\" proektnaya organizatsiya"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Шерозий улица, Urganç şahri, Xorazm"
+location:
+  lat: 41.55431
+  lng: 60.62695
+description: "Urganç şahridagi texnika dökoni."
+phones: ["+998 62 228 43 33"]
+website: "http://www.prepro.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4393103490 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

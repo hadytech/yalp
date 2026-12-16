@@ -1,0 +1,12 @@
+name: "pharmacy apteka OOO “IQBOL”"
+city: xorazm
+category: "sogliq/dorixona"
+district: qoshkopir
+address: "beruniy 32-A, Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.52857
+  lng: 60.36279
+description: "Qöşköpirdagi dorixona."
+phones: ["+998 97 526 00 03"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6858935487 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

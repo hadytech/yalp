@@ -1,0 +1,12 @@
+name: "Cafe \"Anna German\""
+city: xorazm
+category: "ovqatlanish/qahvaxona"
+district: urganch-shahri
+address: "Uluğbek köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55106
+  lng: 60.62017
+description: "Urganç şahridagi qahvaxona."
+phones: ["+998 90 719 30 00"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4401081591 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xorazm ETM"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54781
+  lng: 60.61535
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11890799662 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Kindergarden #461"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32568
+  lng: 69.24970
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/565458832 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

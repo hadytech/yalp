@@ -1,0 +1,11 @@
+name: "Secondary general education school number 298"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.33285
+  lng: 69.22354
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/322633832 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

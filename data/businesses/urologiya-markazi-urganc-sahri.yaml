@@ -1,0 +1,11 @@
+name: "Urologiya markazi"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Tinçlik köçasi 29, Urganç şahri, Xorazm"
+location:
+  lat: 41.56161
+  lng: 60.62395
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4361575309 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

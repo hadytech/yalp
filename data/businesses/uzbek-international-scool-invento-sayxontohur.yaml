@@ -1,0 +1,14 @@
+name: "Uzbek International School \"Invento\""
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31968
+  lng: 69.24362
+description: "Şayxontohurdagi maktab."
+phones: ["+998 71 210 99 99"]
+website: "https://invento.uz/"
+logo: uzbek-international-scool-invento-sayxontohur.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1056268205 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

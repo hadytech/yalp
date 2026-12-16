@@ -1,0 +1,11 @@
+name: "Dukon Bekzod"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Ташкент улица, Urganç şahri, Xorazm"
+location:
+  lat: 41.53853
+  lng: 60.65039
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4792326022 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

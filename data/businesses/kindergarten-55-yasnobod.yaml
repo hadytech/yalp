@@ -1,0 +1,11 @@
+name: "Kindergarten №55"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Farğona Yöli 1, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28662
+  lng: 69.30467
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/107072971 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

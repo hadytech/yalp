@@ -1,0 +1,11 @@
+name: "133-maktab"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35419
+  lng: 69.23786
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/182260896 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

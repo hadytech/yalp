@@ -1,0 +1,11 @@
+name: "Detsad №249"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Bobur köçasi 71a, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27443
+  lng: 69.26169
+description: "Yakkasaroydagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/35031659 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

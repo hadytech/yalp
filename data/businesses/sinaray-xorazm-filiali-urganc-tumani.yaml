@@ -1,0 +1,11 @@
+name: "Şinaray Xorazm filiali"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.58033
+  lng: 60.60474
+description: "Urganç tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874287480 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

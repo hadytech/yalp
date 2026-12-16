@@ -1,0 +1,11 @@
+name: "Elmakon Urganç"
+city: xorazm
+category: "savdo/supermarket"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56503
+  lng: 60.60781
+description: "Urganç şahridagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876185713 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

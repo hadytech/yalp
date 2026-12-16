@@ -1,0 +1,11 @@
+name: "38-maktab \"Orom\""
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31520
+  lng: 69.17477
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/437402507 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

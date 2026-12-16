@@ -1,0 +1,13 @@
+name: "Al-Qalʼa"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Şixlar,Porloq 55A, Xiva tumani, Xorazm"
+location:
+  lat: 41.37494
+  lng: 60.34897
+description: "Xiva tumanidagi mehmonxona."
+website: "https://booking.com/"
+logo: al-qala-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12258305901 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

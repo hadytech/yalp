@@ -1,0 +1,11 @@
+name: "Nilyufar"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Minor S-6 mavzesi 2/119, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.33039
+  lng: 69.28047
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/102248019 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

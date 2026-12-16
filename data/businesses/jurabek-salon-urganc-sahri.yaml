@@ -1,0 +1,11 @@
+name: "\"Jurabek\" Salon"
+city: xorazm
+category: "gozallik/salon"
+district: urganch-shahri
+address: "Байналминалчилар улица, Urganç şahri, Xorazm"
+location:
+  lat: 41.56777
+  lng: 60.61180
+description: "Urganç şahridagi gözallik saloni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4470406692 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Metan yoqilği quyiş şaxobçasi"
+city: xorazm
+category: "avto/yoqilgi"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32644
+  lng: 61.09181
+description: "Hazoraspdagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1229501359 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

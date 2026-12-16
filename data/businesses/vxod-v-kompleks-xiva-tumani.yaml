@@ -1,0 +1,11 @@
+name: "Vxod v kompleks"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37913
+  lng: 60.36619
+description: "Xiva tumanidagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10709017012 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

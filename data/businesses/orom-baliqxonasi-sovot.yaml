@@ -1,0 +1,11 @@
+name: "OROM baliqxonasi"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66022
+  lng: 60.27023
+description: "Şovotdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5573274924 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

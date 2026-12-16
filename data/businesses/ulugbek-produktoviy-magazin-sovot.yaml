@@ -1,0 +1,11 @@
+name: "\"Ulugbek\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65976
+  lng: 60.28455
+description: "Şovotdagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5430792821 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

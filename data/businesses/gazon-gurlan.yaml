@@ -1,0 +1,11 @@
+name: "Gazon"
+city: xorazm
+category: "sport/sport-zal"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85489
+  lng: 60.17824
+description: "Gurlandagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11869741959 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

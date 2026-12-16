@@ -1,0 +1,11 @@
+name: "Şovot tuman ixtisoslaştirilgan maktab internati"
+city: xorazm
+category: "talim/maktab"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65918
+  lng: 60.27578
+description: "Şovotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762777048 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

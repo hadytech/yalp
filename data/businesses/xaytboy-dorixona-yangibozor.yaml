@@ -1,0 +1,11 @@
+name: "Xaytboy dorixona"
+city: xorazm
+category: "sogliq/dorixona"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71743
+  lng: 60.53937
+description: "Yangibozordagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11989879686 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

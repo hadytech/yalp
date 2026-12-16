@@ -1,0 +1,12 @@
+name: "Loçin Media"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Binokor 72, Urganç şahri, Xorazm"
+location:
+  lat: 41.55885
+  lng: 60.66332
+description: "Urganç şahridagi dökon."
+phones: ["+998 97 792 29 29"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5810814253 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

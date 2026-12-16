@@ -1,0 +1,12 @@
+name: "pharmacy apteka OOO ”IQBOL”"
+city: xorazm
+category: "sogliq/dorixona"
+district: qoshkopir
+address: "mustaqillik 60A, Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.53294
+  lng: 60.34713
+description: "Qöşköpirdagi dorixona."
+phones: ["+998 62 329 40 56"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6858935585 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

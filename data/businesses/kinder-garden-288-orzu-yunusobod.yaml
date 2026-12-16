@@ -1,0 +1,11 @@
+name: "Kinder garden 288 \"Orzu\""
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.38115
+  lng: 69.28511
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/194453081 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

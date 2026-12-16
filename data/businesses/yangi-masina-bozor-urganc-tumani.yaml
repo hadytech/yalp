@@ -1,0 +1,11 @@
+name: "Yangi Maşina Bozor"
+city: xorazm
+category: "savdo/bozor"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.60225
+  lng: 60.61391
+description: "Urganç tumanidagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/699628241 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

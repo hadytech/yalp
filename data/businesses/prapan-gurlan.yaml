@@ -1,0 +1,11 @@
+name: "Prapan"
+city: xorazm
+category: "avto/yoqilgi"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84500
+  lng: 60.41701
+description: "Gurlandagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11871636879 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

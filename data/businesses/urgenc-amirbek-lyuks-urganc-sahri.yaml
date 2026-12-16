@@ -1,0 +1,11 @@
+name: "\"Urgenç Amirbek Lyuks\""
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Tarakkiyot köçasi 1 yulak, Urganç şahri, Xorazm"
+location:
+  lat: 41.56053
+  lng: 60.63262
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4508743801 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

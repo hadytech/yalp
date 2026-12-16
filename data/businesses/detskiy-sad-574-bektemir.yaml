@@ -1,0 +1,11 @@
+name: "Detskiy sad №574"
+city: toshkent
+category: "talim/bogcha"
+district: bektemir
+address: "Qöqon darvoza köçasi 13a, Bektemir tumani, Toşkent"
+location:
+  lat: 41.24801
+  lng: 69.37199
+description: "Bektemirdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/142349783 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

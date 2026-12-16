@@ -1,0 +1,13 @@
+name: "Cambridge Learning Centre"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.32036
+  lng: 69.29993
+description: "Mirzo Uluğbekdagi maktab."
+phones: ["+998 71 200 11 15"]
+website: "http://www.cambridge-lc.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5872431241 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

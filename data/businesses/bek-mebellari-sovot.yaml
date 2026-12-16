@@ -1,0 +1,11 @@
+name: "BEK MEBELLARI"
+city: xorazm
+category: "savdo/dokon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65517
+  lng: 60.29340
+description: "Şovotdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300037 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

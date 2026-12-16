@@ -1,0 +1,11 @@
+name: "25-maktab, şagallar"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Gulğunça köçasi, Gurlan tumani, Xorazm"
+location:
+  lat: 41.81535
+  lng: 60.43385
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761160720 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

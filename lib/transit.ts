@@ -16,7 +16,7 @@
  * "about" and never promise a walking route.
  */
 
-export type Mode = 'subway' | 'bus'
+export type Mode = 'subway' | 'bus' | 'trolleybus' | 'minibus'
 
 export interface Stop { lat: number; lng: number; name: string }
 export interface Route {
@@ -30,7 +30,16 @@ export interface Route {
   /** Indices into `Network.stops`, in travel order. */
   stops: number[]
 }
-export interface Network { stops: Stop[]; routes: Route[] }
+export interface Network {
+  stops: Stop[]
+  routes: Route[]
+  /**
+   * A network that maps only each route's two ends (Khorezm) sets this: a
+   * rider lives along the route, not at its terminus, so the walk to the
+   * nearest end that counts is longer. Subway keeps its own limit.
+   */
+  walk?: number
+}
 export interface Point { lat: number; lng: number }
 
 /** Great-circle distance in metres. */
@@ -42,7 +51,8 @@ export function metres(a: Point, b: Point): number {
 }
 
 /** How far a person will walk to a stop, by mode. A metro is worth a longer walk. */
-export const WALK_M: Record<Mode, number> = { bus: 600, subway: 1100 }
+export const WALK_M: Record<Mode, number> = { bus: 600, subway: 1100, trolleybus: 700, minibus: 700 }
+export const walkOf = (net: Network, mode: Mode) => (mode === 'subway' ? WALK_M.subway : net.walk ?? WALK_M[mode])
 /** Between two routes of a change, how far the walk between the stops may be. */
 export const TRANSFER_M = 250
 
@@ -119,10 +129,10 @@ const nearMap = (n: Nearby[]) => new Map(n.map((x) => [x.stop, x.dist]))
 export function direct(net: Network, a: Point, b: Point, limit = 8): Option[] {
   const out: Option[] = []
   const seen = new Set<string>()
-  const modes: Mode[] = ['subway', 'bus']
+  const modes = [...new Set(net.routes.map((r) => r.mode))]
   const cands: { r: Route; n1: Map<number, number>; n2: Map<number, number> }[] = []
   for (const mode of modes) {
-    const n1 = nearMap(near(net, a, WALK_M[mode])), n2 = nearMap(near(net, b, WALK_M[mode]))
+    const n1 = nearMap(near(net, a, walkOf(net, mode))), n2 = nearMap(near(net, b, walkOf(net, mode)))
     if (!n1.size || !n2.size) continue
     for (const r of net.routes) if (r.mode === mode) cands.push({ r, n1, n2 })
   }
@@ -151,16 +161,17 @@ export function direct(net: Network, a: Point, b: Point, limit = 8): Option[] {
  * the first is within a short walk of some LATER stop on the second.
  */
 export function withChange(net: Network, a: Point, b: Point, limit = 6): Option[] {
-  const A = nearMap(near(net, a, WALK_M.bus)), B = nearMap(near(net, b, WALK_M.bus))
-  const subA = nearMap(near(net, a, WALK_M.subway)), subB = nearMap(near(net, b, WALK_M.subway))
-  const firsts = net.routes.filter((r) => r.stops.some((s) => (r.mode === 'bus' ? A : subA).has(s)))
-  const lasts = net.routes.filter((r) => r.stops.some((s) => (r.mode === 'bus' ? B : subB).has(s)))
+  const cacheA = new Map<Mode, Map<number, number>>(), cacheB = new Map<Mode, Map<number, number>>()
+  const mapA = (m: Mode) => cacheA.get(m) ?? (cacheA.set(m, nearMap(near(net, a, walkOf(net, m)))), cacheA.get(m)!)
+  const mapB = (m: Mode) => cacheB.get(m) ?? (cacheB.set(m, nearMap(near(net, b, walkOf(net, m)))), cacheB.get(m)!)
+  const firsts = net.routes.filter((r) => r.stops.some((s) => mapA(r.mode).has(s)))
+  const lasts = net.routes.filter((r) => r.stops.some((s) => mapB(r.mode).has(s)))
   const out: Option[] = []
   for (const r1 of firsts) {
-    const n1 = r1.mode === 'bus' ? A : subA
+    const n1 = mapA(r1.mode)
     for (const r2 of lasts) {
       if (r1 === r2 || (r1.mode === r2.mode && r1.ref === r2.ref)) continue
-      const n2 = r2.mode === 'bus' ? B : subB
+      const n2 = mapB(r2.mode)
       let best: { i: number; j: number; k: number; l: number; cost: number; wc: number } | null = null
       for (let i = 0; i < r1.stops.length; i++) {
         const wi = n1.get(r1.stops[i]!)
@@ -201,18 +212,18 @@ export function withChange(net: Network, a: Point, b: Point, limit = 6): Option[
  */
 export function around(net: Network, p: Point) {
   const metroStops = near(net, p, WALK_M.subway).filter((n) => net.routes.some((r) => r.mode === 'subway' && r.stops.includes(n.stop)))
-  const busNear = near(net, p, WALK_M.bus)
-  const refs = new Map<string, { ref: string; dist: number; stop: Stop }>()
+  const busNear = near(net, p, net.walk ?? WALK_M.bus)
+  const refs = new Map<string, { ref: string; mode: Mode; dist: number; stop: Stop }>()
   const busStopSet = new Set(busNear.map((n) => n.stop))
   for (const r of net.routes) {
-    if (r.mode !== 'bus') continue
+    if (r.mode === 'subway') continue
     let best: { dist: number; stop: number } | null = null
     for (const s of r.stops) {
       if (!busStopSet.has(s)) continue
       const d = busNear.find((n) => n.stop === s)!.dist
       if (!best || d < best.dist) best = { dist: d, stop: s }
     }
-    if (best && (!refs.has(r.ref) || refs.get(r.ref)!.dist > best.dist)) refs.set(r.ref, { ref: r.ref, dist: best.dist, stop: net.stops[best.stop]! })
+    if (best && (!refs.has(r.ref) || refs.get(r.ref)!.dist > best.dist)) refs.set(r.ref, { ref: r.ref, mode: r.mode, dist: best.dist, stop: net.stops[best.stop]! })
   }
   return {
     metro: metroStops[0] ? { stop: net.stops[metroStops[0].stop]!, dist: metroStops[0].dist } : null,

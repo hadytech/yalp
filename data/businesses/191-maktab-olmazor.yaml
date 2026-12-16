@@ -1,0 +1,11 @@
+name: "191 maktab"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35962
+  lng: 69.22073
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/662915882 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

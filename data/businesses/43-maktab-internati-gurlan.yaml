@@ -1,0 +1,11 @@
+name: "43-maktab internati"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Bobur köçasi, Gurlan tumani, Xorazm"
+location:
+  lat: 41.85088
+  lng: 60.39889
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/736718064 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

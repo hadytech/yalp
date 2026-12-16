@@ -1,0 +1,11 @@
+name: "Momoköpir post"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.95919
+  lng: 60.26553
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11870861776 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

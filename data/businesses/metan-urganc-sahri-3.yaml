@@ -1,0 +1,11 @@
+name: "METAN"
+city: xorazm
+category: "avto/yoqilgi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.52857
+  lng: 60.62492
+description: "Urganç şahridagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/464708771 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

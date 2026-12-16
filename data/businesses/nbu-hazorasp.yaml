@@ -1,0 +1,14 @@
+name: "NBU"
+city: xorazm
+category: "moliya/bank"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.31809
+  lng: 61.08223
+description: "Hazoraspdagi bank."
+phones: ["+998 78 148 00 10"]
+website: "https://nbu.uz"
+logo: nbu-hazorasp.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12211156672 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Rayxon bozor"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56622
+  lng: 60.61743
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/345533811 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "ELYOR-DIYOR AVTO SALON"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.59475
+  lng: 60.59702
+description: "Urganç tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11874232042 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

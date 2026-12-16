@@ -1,0 +1,11 @@
+name: "№299 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.36907
+  lng: 69.20015
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/432724538 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Apteka"
+city: xorazm
+category: "sogliq/dorixona"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85249
+  lng: 60.38614
+description: "Gurlandagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866507713 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

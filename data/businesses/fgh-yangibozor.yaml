@@ -1,0 +1,11 @@
+name: "Fgh"
+city: xorazm
+category: "avto/avtoservis"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70408
+  lng: 60.54138
+description: "Yangibozordagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8285412917 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

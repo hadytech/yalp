@@ -1,0 +1,11 @@
+name: "Muso Akfa"
+city: xorazm
+category: "savdo/dokon"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66072
+  lng: 60.28428
+description: "Şovotdagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300065 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

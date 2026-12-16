@@ -1,0 +1,11 @@
+name: "Dr.Uluğbek köz jarroxligi klinikasi"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55982
+  lng: 60.62238
+description: "Urganç şahridagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875891472 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

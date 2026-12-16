@@ -1,0 +1,11 @@
+name: "11 maktab"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "N.Kubro köçasi 1, Urganç şahri, Xorazm"
+location:
+  lat: 41.54248
+  lng: 60.64080
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/826557688 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

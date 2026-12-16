@@ -1,0 +1,11 @@
+name: "Mevazor"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch-shahri
+address: "Navbahor köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.58624
+  lng: 60.59046
+description: "Urganç şahridagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5015826422 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

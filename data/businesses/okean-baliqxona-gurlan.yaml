@@ -1,0 +1,11 @@
+name: "Okean baliqxona"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83650
+  lng: 60.38743
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1269012743 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

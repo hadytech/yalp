@@ -1,0 +1,11 @@
+name: "OBOY № 1"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56479
+  lng: 60.63045
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11907130986 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

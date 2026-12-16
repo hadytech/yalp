@@ -1,0 +1,11 @@
+name: "Stomotologiya"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56038
+  lng: 60.61701
+description: "Urganç şahridagi stomatologiya."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875956792 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

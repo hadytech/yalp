@@ -1,0 +1,11 @@
+name: "RUXSHONA TORT"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47706
+  lng: 60.77008
+description: "Xonqadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13105314170 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

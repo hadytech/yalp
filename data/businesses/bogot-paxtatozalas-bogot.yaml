@@ -1,0 +1,11 @@
+name: "Boğot paxtatozalaş"
+city: xorazm
+category: "xizmat/boshqa"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.35538
+  lng: 60.82407
+description: "Boğotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6341816233 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

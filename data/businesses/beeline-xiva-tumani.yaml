@@ -1,0 +1,11 @@
+name: "Beeline"
+city: xorazm
+category: "xizmat/boshqa"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38649
+  lng: 60.36097
+description: "Xiva tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11945330766 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

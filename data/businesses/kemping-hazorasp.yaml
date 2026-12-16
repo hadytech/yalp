@@ -1,0 +1,11 @@
+name: "Kemping"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: hazorasp
+address: "Hazorasp tumani, Xorazm"
+location:
+  lat: 41.32905
+  lng: 61.07329
+description: "Hazoraspdagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/671571014 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

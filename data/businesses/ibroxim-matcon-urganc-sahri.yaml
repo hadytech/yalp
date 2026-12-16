@@ -1,0 +1,11 @@
+name: "\"Ibroxim Matçon\""
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53824
+  lng: 60.63676
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4481034294 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

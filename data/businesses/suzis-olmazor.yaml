@@ -1,0 +1,11 @@
+name: "Suziş"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "Sebzor S 17/18 mavzesi 32/3, Olmazor tumani, Toşkent"
+location:
+  lat: 41.33616
+  lng: 69.24934
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32722863 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "SABEZ"
+city: xorazm
+category: "xizmat/idora"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47666
+  lng: 60.78110
+description: "Xonqadagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123068864 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

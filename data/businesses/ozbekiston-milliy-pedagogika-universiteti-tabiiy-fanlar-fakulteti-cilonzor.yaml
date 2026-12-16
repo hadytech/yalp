@@ -1,0 +1,11 @@
+name: "Özbekiston milliy pedagogika universiteti Tabiiy fanlar fakulteti"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27086
+  lng: 69.18880
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/443750599 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

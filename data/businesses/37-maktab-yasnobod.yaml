@@ -1,0 +1,11 @@
+name: "37-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28964
+  lng: 69.39082
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1085858593 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

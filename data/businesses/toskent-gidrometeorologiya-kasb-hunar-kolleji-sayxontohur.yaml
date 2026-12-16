@@ -1,0 +1,13 @@
+name: "Toşkent gidrometeorologiya kasb-hunar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: shayxontohur
+address: "Тахтапуль улица 45, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33787
+  lng: 69.26076
+description: "Şayxontohurdagi kollej."
+phones: ["+998 71 241 40 13"]
+website: "https://tgmk.meteo.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/457847399 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

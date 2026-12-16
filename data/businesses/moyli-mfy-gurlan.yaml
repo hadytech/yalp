@@ -1,0 +1,11 @@
+name: "Moyli Mfy"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85884
+  lng: 60.42445
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11871628862 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

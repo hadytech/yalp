@@ -1,0 +1,11 @@
+name: "KÖK SUV BALIQXONA"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.89351
+  lng: 60.43518
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12531564553 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

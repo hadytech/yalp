@@ -1,0 +1,11 @@
+name: "DUZ ZAVOD"
+city: xorazm
+category: "xizmat/boshqa"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.44691
+  lng: 60.75709
+description: "Xonqadagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1484025703 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "190-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35107
+  lng: 69.34511
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/272981553 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

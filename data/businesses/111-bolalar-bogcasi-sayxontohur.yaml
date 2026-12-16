@@ -1,0 +1,11 @@
+name: "111-Bolalar Boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Qurğonça köçasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32604
+  lng: 69.20006
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/717038593 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

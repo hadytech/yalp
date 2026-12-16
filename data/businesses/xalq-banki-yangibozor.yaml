@@ -1,0 +1,13 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71747
+  lng: 60.52166
+description: "Yangibozordagi bank."
+website: "https://xb.uz"
+logo: xalq-banki-yangibozor.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7354132834 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

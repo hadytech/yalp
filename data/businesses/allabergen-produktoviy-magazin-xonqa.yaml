@@ -1,0 +1,11 @@
+name: "\"Allabergen\" produktoviy magazin"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.50683
+  lng: 60.72623
+description: "Xonqadagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5463735931 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

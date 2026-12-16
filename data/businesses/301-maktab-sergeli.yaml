@@ -1,0 +1,11 @@
+name: "301-maktab"
+city: toshkent
+category: "talim/maktab"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.22248
+  lng: 69.21675
+description: "Sergelidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/1729150 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

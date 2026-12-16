@@ -1,0 +1,12 @@
+name: "Veterenarnaya Klinika"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56402
+  lng: 60.65101
+description: "Urganç şahridagi xizmat."
+phones: ["+998 90 559 60 03"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6598736386 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

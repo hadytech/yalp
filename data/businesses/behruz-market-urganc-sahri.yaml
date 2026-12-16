@@ -1,0 +1,11 @@
+name: "BEHRUZ MARKET"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55979
+  lng: 60.63067
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5360316422 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

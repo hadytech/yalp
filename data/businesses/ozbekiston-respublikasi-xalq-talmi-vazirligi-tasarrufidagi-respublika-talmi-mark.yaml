@@ -1,0 +1,11 @@
+name: "Özbekiston respublikasi xalq taʼlmi vazirligi tasarrufidagi respublika taʼlmi markazi"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29736
+  lng: 69.25043
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10693308304 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

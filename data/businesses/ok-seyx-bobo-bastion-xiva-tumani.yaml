@@ -1,0 +1,11 @@
+name: "Ok Şeyx Bobo bastion"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37940
+  lng: 60.35776
+description: "Xiva tumanidagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/2466553 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

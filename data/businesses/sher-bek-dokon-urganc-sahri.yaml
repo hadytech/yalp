@@ -1,0 +1,11 @@
+name: "SHER & BEK dökon"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55183
+  lng: 60.65501
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11906953695 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

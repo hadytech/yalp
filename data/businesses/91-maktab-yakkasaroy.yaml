@@ -1,0 +1,11 @@
+name: "91-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yusuf Xos Hojib köçasi 40Б, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29879
+  lng: 69.25781
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/132726111 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Xiva Pedagogika Kolleji"
+city: xorazm
+category: "talim/kollej"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38450
+  lng: 60.36531
+description: "Xiva tumanidagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1039284529 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

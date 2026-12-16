@@ -1,0 +1,11 @@
+name: "Skorbyaşçaya mat"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38215
+  lng: 60.35879
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9569246471 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

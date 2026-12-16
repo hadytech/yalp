@@ -1,0 +1,11 @@
+name: "Oxbridge International School"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Oyimariq köçasi 10, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.35651
+  lng: 69.37348
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1509364258 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

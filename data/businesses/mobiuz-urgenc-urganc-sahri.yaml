@@ -1,0 +1,11 @@
+name: "MobiUZ Urgenç"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56930
+  lng: 60.63013
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11881239499 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Khiva Khan"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Palvon Qori köçasi 84 A, Xiva tumani, Xorazm"
+location:
+  lat: 41.37999
+  lng: 60.35507
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 999 11 18"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10914505905 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

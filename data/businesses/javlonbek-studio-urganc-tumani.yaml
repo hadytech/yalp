@@ -1,0 +1,11 @@
+name: "Javlonbek studio"
+city: xorazm
+category: "savdo/dokon"
+district: urganch
+address: "Yuldoş Saidov Turkistan 20, Urganç tumani, Xorazm"
+location:
+  lat: 41.55189
+  lng: 60.60337
+description: "Urganç tumanidagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4832769121 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

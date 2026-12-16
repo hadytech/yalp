@@ -1,0 +1,12 @@
+name: "Academy of success"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.27143
+  lng: 69.26051
+description: "Yakkasaroydagi maktab."
+phones: ["+998 90 931 42 90"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4568572890 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

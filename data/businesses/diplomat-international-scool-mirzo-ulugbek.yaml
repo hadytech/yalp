@@ -1,0 +1,11 @@
+name: "Diplomat International School"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33276
+  lng: 69.32244
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12995784756 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

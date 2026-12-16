@@ -1,0 +1,12 @@
+name: "ARTEL Servis tsentr"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56033
+  lng: 60.63146
+description: "Urganç şahridagi texnika dökoni."
+phones: ["+998 71 148 88 88"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4473185389 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Kema"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83602
+  lng: 60.38987
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1270364767 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

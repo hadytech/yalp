@@ -1,0 +1,11 @@
+name: "Bandlik (birja)"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83707
+  lng: 60.38421
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11865439785 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

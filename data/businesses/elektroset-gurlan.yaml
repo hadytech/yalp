@@ -1,0 +1,11 @@
+name: "Elektroset"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Mustaqillik köç., Gurlan tumani, Xorazm"
+location:
+  lat: 41.83296
+  lng: 60.38192
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761800496 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

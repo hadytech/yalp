@@ -1,0 +1,11 @@
+name: "Xayvat Savdo MCHJ"
+city: xorazm
+category: "savdo/supermarket"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.68513
+  lng: 60.52843
+description: "Yangibozordagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1300231077 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

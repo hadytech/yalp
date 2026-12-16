@@ -1,0 +1,11 @@
+name: "Sputnik bogça №7"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Navruz köçasi 1/1, Urganç şahri, Xorazm"
+location:
+  lat: 41.58891
+  lng: 60.58013
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/513502476 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

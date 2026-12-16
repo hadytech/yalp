@@ -1,0 +1,11 @@
+name: "38-Maktab"
+city: xorazm
+category: "talim/maktab"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66401
+  lng: 60.41329
+description: "Şovotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/734827299 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

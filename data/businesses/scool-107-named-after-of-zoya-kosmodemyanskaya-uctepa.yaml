@@ -1,0 +1,12 @@
+name: "School №107 named after. of Zoya Kosmodemyanskaya"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27700
+  lng: 69.17715
+description: "Uçtepadagi maktab."
+phones: ["+998 71 272 88 03"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/5298029 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

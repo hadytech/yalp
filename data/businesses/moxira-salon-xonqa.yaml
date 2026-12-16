@@ -1,0 +1,11 @@
+name: "MOXIRA SALON"
+city: xorazm
+category: "gozallik/salon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47525
+  lng: 60.78020
+description: "Xonqadagi gözallik saloni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13105353082 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "Tok Bor"
+city: xorazm
+category: "avto/yoqilgi"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.40027
+  lng: 60.37508
+description: "Xiva tumanidagi yoqilği quyiş."
+website: "https://tokbor.uz/"
+logo: tok-bor-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12082623333 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

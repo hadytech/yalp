@@ -1,0 +1,13 @@
+name: "Xalq banki"
+city: xorazm
+category: "moliya/bank"
+district: tuproqqala
+address: "улица Навруз 1, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22132
+  lng: 61.30638
+description: "Tuproqqalʼadagi bank."
+website: "https://xb.uz"
+logo: xalq-banki-tuproqqala.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6295938866 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Qadriyat MFY"
+city: xorazm
+category: "xizmat/idora"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.75025
+  lng: 60.39641
+description: "Yangibozordagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043429434 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

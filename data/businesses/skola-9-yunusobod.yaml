@@ -1,0 +1,11 @@
+name: "Şkola №9"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Minor S-6 mavzesi 65/2, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.33036
+  lng: 69.27860
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/7720490 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

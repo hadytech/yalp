@@ -1,0 +1,11 @@
+name: "SENTRALNI BALNISA"
+city: xorazm
+category: "sogliq/klinika"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46820
+  lng: 60.78004
+description: "Xonqadagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762060708 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

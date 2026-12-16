@@ -1,0 +1,11 @@
+name: "Rayonnaya poliklinika"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84392
+  lng: 60.41003
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7968271387 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

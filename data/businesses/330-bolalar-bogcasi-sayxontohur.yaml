@@ -1,0 +1,11 @@
+name: "330 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30261
+  lng: 69.21493
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/448812491 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

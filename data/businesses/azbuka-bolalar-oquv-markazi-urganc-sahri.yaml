@@ -1,0 +1,11 @@
+name: "Azbuka bolalar öquv markazi"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53873
+  lng: 60.62623
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11892937084 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

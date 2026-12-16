@@ -1,0 +1,11 @@
+name: "49-maktab"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.34797
+  lng: 69.35194
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/147038001 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Uluğbek töyxonasi"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.69430
+  lng: 60.28257
+description: "Şovotdagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236525 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

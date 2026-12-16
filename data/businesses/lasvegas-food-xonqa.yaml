@@ -1,0 +1,11 @@
+name: "LASVEGAS FOOD"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48652
+  lng: 60.75685
+description: "Xonqadagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/14401556204 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

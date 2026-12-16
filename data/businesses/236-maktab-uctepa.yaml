@@ -1,0 +1,11 @@
+name: "236-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "6, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.32214
+  lng: 69.16243
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/219010422 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

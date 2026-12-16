@@ -1,0 +1,11 @@
+name: "XATP"
+city: xorazm
+category: "savdo/dokon"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84263
+  lng: 60.40363
+description: "Gurlandagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866685274 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

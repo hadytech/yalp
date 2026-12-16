@@ -1,0 +1,12 @@
+name: "5-Maktab"
+city: xorazm
+category: "talim/maktab"
+district: shovot
+address: "Lutfiy 1, Şovot tumani, Xorazm"
+location:
+  lat: 41.69551
+  lng: 60.35529
+description: "Şovotdagi maktab."
+website: "https://schools.kundalik.com/school.aspx?school=1000003854544&view=members&group=staff&ysclid=ll3nj2pvb4257887796"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5571985006 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

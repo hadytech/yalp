@@ -1,0 +1,11 @@
+name: "ISHONCH DOKON"
+city: xorazm
+category: "savdo/dokon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47147
+  lng: 60.77500
+description: "Xonqadagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/762163249 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Khiva Abdulla Guest House"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Boyaqçilar köçasi 13, Xiva tumani, Xorazm"
+location:
+  lat: 41.37939
+  lng: 60.35979
+description: "Xiva tumanidagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12542120206 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

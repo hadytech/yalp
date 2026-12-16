@@ -1,0 +1,11 @@
+name: "Apteka"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55843
+  lng: 60.64092
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6614912186 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

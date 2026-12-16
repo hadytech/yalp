@@ -1,0 +1,11 @@
+name: "Detsad №516"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Samarqand Darvoza köçasi 202, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30577
+  lng: 69.21434
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/141046200 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

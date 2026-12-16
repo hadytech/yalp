@@ -1,0 +1,11 @@
+name: "Stomatalogiya"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84570
+  lng: 60.39012
+description: "Gurlandagi stomatologiya."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799151584 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

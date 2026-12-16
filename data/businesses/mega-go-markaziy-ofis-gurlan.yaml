@@ -1,0 +1,11 @@
+name: "MEGA GO MARKAZIY OFIS"
+city: xorazm
+category: "xizmat/boshqa"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83303
+  lng: 60.38490
+description: "Gurlandagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1388752931 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

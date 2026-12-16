@@ -1,0 +1,12 @@
+name: "Ximçistka avto i proşivka antiradarov"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch-shahri
+address: "Bobur street, Urganç şahri, Xorazm"
+location:
+  lat: 41.54911
+  lng: 60.64666
+description: "Urganç şahridagi avtoservis."
+phones: ["+998 93 741 17 77"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8586217217 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

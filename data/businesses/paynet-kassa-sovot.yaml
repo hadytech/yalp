@@ -1,0 +1,11 @@
+name: "Paynet kassa"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66144
+  lng: 60.28264
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12026300064 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "TECHNO BOZOR Toj maxal"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56670
+  lng: 60.60976
+description: "Urganç şahridagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11876588940 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

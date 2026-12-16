@@ -1,0 +1,11 @@
+name: "Munis NON"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.54005
+  lng: 60.59911
+description: "Urganç tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896453394 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "\"RIVOJLANISH SARI QADAM\" XK"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55908
+  lng: 60.58412
+description: "Urganç tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11889202108 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

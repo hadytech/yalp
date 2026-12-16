@@ -1,0 +1,11 @@
+name: "BEKBERGAN kafe"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55713
+  lng: 60.63191
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5504668621 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

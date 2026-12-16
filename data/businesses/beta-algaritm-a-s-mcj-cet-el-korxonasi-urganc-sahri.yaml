@@ -1,0 +1,11 @@
+name: "\" Beta Algaritm A.S \" MÇJ çet el korxonasi"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "100А, Urganç şahri, Xorazm"
+location:
+  lat: 41.54855
+  lng: 60.60417
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125770147 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

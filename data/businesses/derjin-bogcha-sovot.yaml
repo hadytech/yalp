@@ -1,0 +1,11 @@
+name: "DERJIN BOĞCHA"
+city: xorazm
+category: "talim/bogcha"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.63515
+  lng: 60.24937
+description: "Şovotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1335048384 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

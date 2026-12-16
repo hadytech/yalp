@@ -1,0 +1,11 @@
+name: "Akbar oş"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55067
+  lng: 60.60582
+description: "Urganç tumanidagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11878436354 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,13 @@
+name: "TTYeSI akademik litseyi"
+city: toshkent
+category: "talim/kollej"
+district: yakkasaroy
+address: "Şohjahon köçasi 5/4, Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.28461
+  lng: 69.24929
+description: "Yakkasaroydagi kollej."
+website: "https://altitli.uz/"
+logo: ttyesi-akademik-litseyi-yakkasaroy.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/175199940 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

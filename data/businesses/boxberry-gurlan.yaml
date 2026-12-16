@@ -1,0 +1,12 @@
+name: "Boxberry"
+city: xorazm
+category: "savdo/dokon"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83787
+  lng: 60.39054
+description: "Gurlandagi dökon."
+phones: ["+998 93 381 41 30"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12253130677 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

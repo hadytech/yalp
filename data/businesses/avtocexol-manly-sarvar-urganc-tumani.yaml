@@ -1,0 +1,12 @@
+name: "Avtoçexol Manly Sarvar"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56739
+  lng: 60.58956
+description: "Urganç tumanidagi avtoservis."
+phones: ["+998 99 968 88 22"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/8300113617 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

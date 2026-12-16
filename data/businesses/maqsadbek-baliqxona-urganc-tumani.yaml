@@ -1,0 +1,11 @@
+name: "Maqsadbek baliqxona"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.57398
+  lng: 60.64035
+description: "Urganç tumanidagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/964243273 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

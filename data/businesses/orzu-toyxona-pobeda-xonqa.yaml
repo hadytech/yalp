@@ -1,0 +1,11 @@
+name: "ORZU TOYXONA POBEDA"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46167
+  lng: 60.80403
+description: "Xonqadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13098506288 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

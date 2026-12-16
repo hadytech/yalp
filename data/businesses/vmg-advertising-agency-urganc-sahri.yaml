@@ -1,0 +1,13 @@
+name: "\"VMG\" advertising agency"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "улица Ал-Хорезмий 54, Urganç şahri, Xorazm"
+location:
+  lat: 41.55716
+  lng: 60.63172
+description: "Urganç şahridagi xizmat."
+phones: ["+998 62 223 07 07"]
+website: "http://vectormg.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5053547121 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

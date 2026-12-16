@@ -1,0 +1,11 @@
+name: "Wunderkind"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.31110
+  lng: 69.31160
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1106554753 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

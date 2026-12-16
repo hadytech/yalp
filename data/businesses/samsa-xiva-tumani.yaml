@@ -1,0 +1,11 @@
+name: "Samsa"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37895
+  lng: 60.35883
+description: "Xiva tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13157558356 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

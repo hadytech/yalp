@@ -1,0 +1,11 @@
+name: "Detskiy sad 297"
+city: toshkent
+category: "talim/bogcha"
+district: sergeli
+address: "Sergeli tumani, Toşkent"
+location:
+  lat: 41.24883
+  lng: 69.29961
+description: "Sergelidagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/220476924 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

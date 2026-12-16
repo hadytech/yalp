@@ -1,0 +1,11 @@
+name: "Detsad №162"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Katta Mirobod 4-ötiş köçasi 1, Mirobod tumani, Toşkent"
+location:
+  lat: 41.28938
+  lng: 69.26945
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/182238436 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

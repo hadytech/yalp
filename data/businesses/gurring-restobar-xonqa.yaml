@@ -1,0 +1,11 @@
+name: "GURRING RESTOBAR"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47167
+  lng: 60.77551
+description: "Xonqadagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13090598408 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

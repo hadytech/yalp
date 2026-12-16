@@ -1,0 +1,11 @@
+name: "Şovot tuman IIB"
+city: xorazm
+category: "xizmat/idora"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.67924
+  lng: 60.27815
+description: "Şovotdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12025236547 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

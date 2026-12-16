@@ -1,0 +1,11 @@
+name: "\"Soginç Media\""
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55979
+  lng: 60.63150
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4508724493 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

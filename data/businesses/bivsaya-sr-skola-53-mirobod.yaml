@@ -1,0 +1,11 @@
+name: "Bivşaya sr. şkola 53"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Danğara köçasi, Mirobod tumani, Toşkent"
+location:
+  lat: 41.26959
+  lng: 69.27191
+description: "Miroboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4250502089 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Qalajik Qala"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: bogot
+address: "Boğot tumani, Xorazm"
+location:
+  lat: 41.27611
+  lng: 60.72589
+description: "Boğotdagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4032508584 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Versal töyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83771
+  lng: 60.38139
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198636250 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

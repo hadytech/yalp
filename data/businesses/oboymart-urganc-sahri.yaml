@@ -1,0 +1,11 @@
+name: "Oboymart"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53123
+  lng: 60.60657
+description: "Urganç şahridagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1281896236 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Matovila ftulka xova"
+city: xorazm
+category: "avto/avtoservis"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.39060
+  lng: 60.34355
+description: "Xiva tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6642748886 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

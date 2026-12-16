@@ -1,0 +1,11 @@
+name: "EMU Express poçta Maşʼal"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54424
+  lng: 60.61487
+description: "Urganç şahridagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11890799660 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

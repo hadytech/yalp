@@ -1,0 +1,11 @@
+name: "ARTEL Diler"
+city: xorazm
+category: "savdo/texnika"
+district: urganch-shahri
+address: "Pahlavon Maxmud köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.56183
+  lng: 60.61201
+description: "Urganç şahridagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4470463890 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

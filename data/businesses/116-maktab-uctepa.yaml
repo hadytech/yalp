@@ -1,0 +1,11 @@
+name: "116-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.31452
+  lng: 69.16401
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/335699711 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

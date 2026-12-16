@@ -1,0 +1,11 @@
+name: "Ayoqş Fuel Station"
+city: xorazm
+category: "avto/yoqilgi"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.35538
+  lng: 60.62709
+description: "Yangiariqdagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4283684378 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

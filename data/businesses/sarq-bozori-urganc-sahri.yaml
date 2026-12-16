@@ -1,0 +1,11 @@
+name: "Şarq bozori"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: urganch-shahri
+address: "Xonqa köçasi 45, Urganç şahri, Xorazm"
+location:
+  lat: 41.54116
+  lng: 60.63700
+description: "Urganç şahridagi savdo markazi."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/345533808 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

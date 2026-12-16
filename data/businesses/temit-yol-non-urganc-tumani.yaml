@@ -1,0 +1,11 @@
+name: "Temit yöl non"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.53988
+  lng: 60.60078
+description: "Urganç tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11896453391 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Şarşara"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Шаватская улица 6, Urganç tumani, Xorazm"
+location:
+  lat: 41.58100
+  lng: 60.57030
+description: "Urganç tumanidagi kafe."
+phones: ["+998 97 510 30 40"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4798461521 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

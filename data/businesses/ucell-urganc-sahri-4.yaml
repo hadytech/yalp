@@ -1,0 +1,14 @@
+name: "Ucell"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55992
+  lng: 60.60729
+description: "Urganç şahridagi xizmat."
+phones: ["+998 50 800 81 23"]
+website: "https://ucell.uz"
+logo: ucell-urganc-sahri-4.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12211210691 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

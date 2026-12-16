@@ -1,0 +1,11 @@
+name: "12-maktab"
+city: xorazm
+category: "talim/maktab"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.73930
+  lng: 60.21179
+description: "Şovotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739789 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

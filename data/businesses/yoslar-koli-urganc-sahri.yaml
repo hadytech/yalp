@@ -1,0 +1,11 @@
+name: "Yoşlar köli"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55279
+  lng: 60.61310
+description: "Urganç şahridagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/825811101 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

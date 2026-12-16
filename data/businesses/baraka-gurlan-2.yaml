@@ -1,0 +1,11 @@
+name: "Baraka"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84247
+  lng: 60.39325
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1278188063 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

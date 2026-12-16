@@ -1,0 +1,11 @@
+name: "UPRAVLENIE PO ÇREZVIÇAYNIM SITUATsIYaM XOREZMSKOY OBLASTI"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Шерозий улица 12, Urganç şahri, Xorazm"
+location:
+  lat: 41.55437
+  lng: 60.62767
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/187008118 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

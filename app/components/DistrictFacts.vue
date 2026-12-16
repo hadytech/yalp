@@ -7,7 +7,8 @@
 const props = defineProps<{
   district: { name: string; population?: number; populationYear?: number; areaKm2?: number }
 }>()
-const { t, locale } = useI18n()
+const { t, ensureExtras, locale } = useI18n()
+await ensureExtras()
 
 const nf = computed(() => new Intl.NumberFormat(locale.value === 'ar' ? 'ar' : locale.value === 'en' ? 'en' : 'uz'))
 const km2 = computed(() => props.district.areaKm2 !== undefined

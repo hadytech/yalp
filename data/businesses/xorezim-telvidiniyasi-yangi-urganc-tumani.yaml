@@ -1,0 +1,11 @@
+name: "Xorezim telvidiniyasi yangi"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.54667
+  lng: 60.59794
+description: "Urganç tumanidagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/809996780 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Kindergarten № 76"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32838
+  lng: 69.25997
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12801324450 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

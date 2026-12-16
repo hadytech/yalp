@@ -1,0 +1,11 @@
+name: "Gril"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82802
+  lng: 60.37948
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866443317 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

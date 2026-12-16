@@ -1,0 +1,14 @@
+name: "Özsanoatqurilişbank"
+city: xorazm
+category: "moliya/bank"
+district: tuproqqala
+address: "Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.21631
+  lng: 61.30901
+description: "Tuproqqalʼadagi bank."
+phones: ["+998 71 200 43 43"]
+website: "https://sqb.uz"
+logo: ozsanoatqurilisbank-tuproqqala.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11233551816 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

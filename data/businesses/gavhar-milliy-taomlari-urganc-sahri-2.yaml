@@ -1,0 +1,11 @@
+name: "Gavhar milliy taomlari"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.54565
+  lng: 60.62271
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/676094368 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

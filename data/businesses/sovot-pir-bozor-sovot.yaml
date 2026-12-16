@@ -1,0 +1,11 @@
+name: "Şovot pir bozor"
+city: xorazm
+category: "savdo/bozor"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66170
+  lng: 60.38873
+description: "Şovotdagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1299044257 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Ştrafnaya stoyanka"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53370
+  lng: 60.66015
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/9786762 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

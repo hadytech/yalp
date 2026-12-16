@@ -1,0 +1,11 @@
+name: "489"
+city: toshkent
+category: "talim/bogcha"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.25168
+  lng: 69.30463
+description: "Miroboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/220476926 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

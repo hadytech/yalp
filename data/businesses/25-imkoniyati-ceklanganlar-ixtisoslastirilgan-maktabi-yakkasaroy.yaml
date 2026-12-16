@@ -1,0 +1,11 @@
+name: "25 imkoniyati çeklanganlar ixtisoslaştirilgan maktabi"
+city: toshkent
+category: "talim/maktab"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.29291
+  lng: 69.26500
+description: "Yakkasaroydagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6541814786 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

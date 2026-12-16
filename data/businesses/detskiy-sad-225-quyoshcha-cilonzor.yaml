@@ -1,0 +1,11 @@
+name: "Detskiy sad №225 \"Quyoshcha\""
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "43, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27748
+  lng: 69.22258
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/514336973 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

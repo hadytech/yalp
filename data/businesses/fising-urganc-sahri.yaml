@@ -1,0 +1,11 @@
+name: "Fişing"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "Istiqlol köçasi 1 yulak, Urganç şahri, Xorazm"
+location:
+  lat: 41.55078
+  lng: 60.62374
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5248325134 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

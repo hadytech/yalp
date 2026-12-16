@@ -1,0 +1,11 @@
+name: "Amirbek Lyuks"
+city: xorazm
+category: "sogliq/dorixona"
+district: urganch-shahri
+address: "J.Manguberdi koçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.54824
+  lng: 60.64683
+description: "Urganç şahridagi dorixona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4393129290 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,12 @@
+name: "Central Park Hostel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38267
+  lng: 60.35786
+description: "Xiva tumanidagi mehmonxona."
+phones: ["+998 91 572 50 02"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12925443455 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

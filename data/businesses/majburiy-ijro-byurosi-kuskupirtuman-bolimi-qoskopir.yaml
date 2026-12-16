@@ -1,0 +1,11 @@
+name: "Majburiy ijro byurosi Kuşkupirtuman bölimi"
+city: xorazm
+category: "xizmat/idora"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.52786
+  lng: 60.36010
+description: "Qöşköpirdagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6293614686 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

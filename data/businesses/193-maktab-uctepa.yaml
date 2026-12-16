@@ -1,0 +1,12 @@
+name: "193-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "27А, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.29832
+  lng: 69.16779
+description: "Uçtepadagi maktab."
+phones: ["+998 71 275 75 43"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/395495454 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

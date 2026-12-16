@@ -1,0 +1,11 @@
+name: "\"CAR.MASTER\" avtogiagnostika"
+city: xorazm
+category: "avto/avtoservis"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.55034
+  lng: 60.59663
+description: "Urganç tumanidagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11890743096 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

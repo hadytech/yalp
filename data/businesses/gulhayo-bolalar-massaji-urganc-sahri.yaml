@@ -1,0 +1,11 @@
+name: "Gulhayo bolalar massaji"
+city: xorazm
+category: "gozallik/spa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.57123
+  lng: 60.61192
+description: "Urganç şahridagi spa."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11875865551 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

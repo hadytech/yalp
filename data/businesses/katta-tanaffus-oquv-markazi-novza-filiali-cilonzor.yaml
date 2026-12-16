@@ -1,0 +1,12 @@
+name: "Katta Tanaffus öquv markazi - Novza filiali"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Bunyodkor şoh köçasi 2, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29489
+  lng: 69.22553
+description: "Çilonzordagi maktab."
+website: "https://www.katta-tanaffus.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4736555530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

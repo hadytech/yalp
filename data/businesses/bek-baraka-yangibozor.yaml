@@ -1,0 +1,11 @@
+name: "BEK BARAKA"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.69771
+  lng: 60.53630
+description: "Yangibozordagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1328373687 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

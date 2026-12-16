@@ -1,0 +1,13 @@
+name: "\"Get Club\" Innovation language school"
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32090
+  lng: 69.25323
+description: "Şayxontohurdagi maktab."
+phones: ["+998 71 200 21 11"]
+website: "http://getclub.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5542757921 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

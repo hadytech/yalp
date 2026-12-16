@@ -1,0 +1,14 @@
+name: "InfinBank"
+city: xorazm
+category: "moliya/bank"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55488
+  lng: 60.62320
+description: "Urganç şahridagi bank."
+phones: ["+998 71 202 50 60"]
+website: "https://www.infinbank.com"
+logo: infinbank-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11883561337 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

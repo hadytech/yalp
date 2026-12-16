@@ -1,0 +1,11 @@
+name: "Oltin qalʼa töyxonasi"
+city: xorazm
+category: "xizmat/boshqa"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.68508
+  lng: 60.38364
+description: "Şovotdagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1329807029 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

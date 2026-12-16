@@ -1,0 +1,11 @@
+name: "Xöja bobojon MCHJ"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84045
+  lng: 60.38066
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198638060 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

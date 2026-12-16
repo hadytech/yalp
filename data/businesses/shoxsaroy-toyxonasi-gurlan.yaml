@@ -1,0 +1,11 @@
+name: "SHOXSAROY TÖYXONASI"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.87731
+  lng: 60.35494
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198648874 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

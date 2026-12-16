@@ -1,0 +1,11 @@
+name: "Oilaviy poliklinika"
+city: xorazm
+category: "sogliq/klinika"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.75200
+  lng: 60.18749
+description: "Şovotdagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12032739796 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

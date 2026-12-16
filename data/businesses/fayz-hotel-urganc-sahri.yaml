@@ -1,0 +1,11 @@
+name: "Fayz hotel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "улица Ал-Хорезмий, Urganç şahri, Xorazm"
+location:
+  lat: 41.56230
+  lng: 60.63159
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4340168293 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

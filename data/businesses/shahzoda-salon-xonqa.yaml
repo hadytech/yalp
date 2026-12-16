@@ -1,0 +1,11 @@
+name: "SHAHZODA SALON"
+city: xorazm
+category: "gozallik/salon"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47505
+  lng: 60.78057
+description: "Xonqadagi gözallik saloni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13105387332 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

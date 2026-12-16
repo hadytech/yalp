@@ -1,0 +1,14 @@
+name: "Fargo parcel service poçta"
+city: xorazm
+category: "xizmat/pochta"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi 77, Urganç şahri, Xorazm"
+location:
+  lat: 41.56341
+  lng: 60.63058
+description: "Urganç şahridagi poçta."
+phones: ["+998 93 922 48 47"]
+website: "https://www.fargo.uz/"
+logo: fargo-parcel-service-pocta-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6457485785 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

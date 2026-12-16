@@ -1,0 +1,11 @@
+name: "50-bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.22576
+  lng: 69.20212
+description: "Yangihayotdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1391082975 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Şkola №204"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "56, Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.29497
+  lng: 69.34470
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/88815398 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

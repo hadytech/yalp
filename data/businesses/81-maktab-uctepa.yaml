@@ -1,0 +1,11 @@
+name: "81-maktab"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "3, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.30684
+  lng: 69.18915
+description: "Uçtepadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/172152974 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

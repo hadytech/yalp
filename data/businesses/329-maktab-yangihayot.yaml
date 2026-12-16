@@ -1,0 +1,11 @@
+name: "329-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.22282
+  lng: 69.20368
+description: "Yangihayotdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/890008492 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

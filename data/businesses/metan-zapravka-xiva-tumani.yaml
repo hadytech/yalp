@@ -1,0 +1,11 @@
+name: "Metan zapravka"
+city: xorazm
+category: "avto/yoqilgi"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.41028
+  lng: 60.37265
+description: "Xiva tumanidagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/577059035 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "29-Maktab"
+city: xorazm
+category: "talim/maktab"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.62483
+  lng: 60.48477
+description: "Yangibozordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035134643 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

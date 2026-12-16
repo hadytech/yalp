@@ -1,0 +1,12 @@
+name: "CLAAS zapçast magazin"
+city: xorazm
+category: "xizmat/boshqa"
+district: yangibozor
+address: "Quruvçi köçasi 4, Yangibozor tumani, Xorazm"
+location:
+  lat: 41.70164
+  lng: 60.52838
+description: "Yangibozordagi xizmat."
+phones: ["+998 97 791 08 80"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7900259785 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

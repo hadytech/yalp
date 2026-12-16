@@ -1,0 +1,12 @@
+name: "Detskiy sad №116 Lola"
+city: toshkent
+category: "talim/bogcha"
+district: yakkasaroy
+address: "Yakkasaroy tumani, Toşkent"
+location:
+  lat: 41.26811
+  lng: 69.24830
+description: "Yakkasaroydagi boğça."
+phones: ["+998 71 250 55 20"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/104291176 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

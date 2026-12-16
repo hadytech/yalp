@@ -1,0 +1,11 @@
+name: "Yormiş MFY"
+city: xorazm
+category: "xizmat/idora"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85105
+  lng: 60.41349
+description: "Gurlandagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11871636880 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

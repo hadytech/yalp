@@ -1,0 +1,11 @@
+name: "Viloyat Soğliqni saqlaş boşqarmasi"
+city: xorazm
+category: "xizmat/idora"
+district: urganch-shahri
+address: "Ğafur Ğulom köçasi 16, Urganç şahri, Xorazm"
+location:
+  lat: 41.54863
+  lng: 60.63713
+description: "Urganç şahridagi idora."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/453660377 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

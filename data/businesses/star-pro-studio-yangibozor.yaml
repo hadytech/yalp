@@ -1,0 +1,11 @@
+name: "Star Pro studio"
+city: xorazm
+category: "xizmat/boshqa"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71284
+  lng: 60.52334
+description: "Yangibozordagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11941993502 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

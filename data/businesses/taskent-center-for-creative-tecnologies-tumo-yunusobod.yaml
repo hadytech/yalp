@@ -1,0 +1,11 @@
+name: "Tashkent Center for Creative Technologies Tumo"
+city: toshkent
+category: "talim/kollej"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.37207
+  lng: 69.30232
+description: "Yunusoboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/334989138 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

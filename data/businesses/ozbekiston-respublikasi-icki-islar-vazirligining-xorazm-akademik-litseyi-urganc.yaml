@@ -1,0 +1,11 @@
+name: "Özbekiston Respublikasi Içki işlar vazirligining Xorazm akademik litseyi"
+city: xorazm
+category: "talim/kollej"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.56329
+  lng: 60.64301
+description: "Urganç şahridagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/167429864 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

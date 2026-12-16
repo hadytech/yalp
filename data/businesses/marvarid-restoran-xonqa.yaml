@@ -1,0 +1,11 @@
+name: "MARVARID RESTORAN"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.48238
+  lng: 60.77174
+description: "Xonqadagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13123085353 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

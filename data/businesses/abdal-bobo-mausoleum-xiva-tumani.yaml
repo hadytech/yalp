@@ -1,0 +1,11 @@
+name: "Abdal Bobo Mausoleum"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37659
+  lng: 60.36529
+description: "Xiva tumanidagi tarixiy joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/188098186 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

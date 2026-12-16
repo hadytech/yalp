@@ -1,0 +1,11 @@
+name: "Setka Tovuk"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.60475
+  lng: 60.61885
+description: "Urganç tumanidagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5807081553 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

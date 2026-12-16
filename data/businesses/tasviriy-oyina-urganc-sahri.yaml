@@ -1,0 +1,12 @@
+name: "Tasviriy oyina"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Xonqa köçasi 62A, Urganç şahri, Xorazm"
+location:
+  lat: 41.53620
+  lng: 60.65218
+description: "Urganç şahridagi xizmat."
+phones: ["+998 62 225 23 53"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5221567323 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

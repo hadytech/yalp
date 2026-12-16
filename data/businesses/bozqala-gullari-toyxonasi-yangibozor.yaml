@@ -1,0 +1,11 @@
+name: "Bözqalʼa gullari töyxonasi"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.72584
+  lng: 60.43279
+description: "Yangibozordagi fast food."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043429436 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

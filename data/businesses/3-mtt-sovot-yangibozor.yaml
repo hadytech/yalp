@@ -1,0 +1,11 @@
+name: "3-MTT Şovot"
+city: xorazm
+category: "talim/bogcha"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.64449
+  lng: 60.45726
+description: "Yangibozordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12035134641 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

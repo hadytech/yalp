@@ -1,0 +1,11 @@
+name: "19 - maktab"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.86812
+  lng: 60.35137
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198647746 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

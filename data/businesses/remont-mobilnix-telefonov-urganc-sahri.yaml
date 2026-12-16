@@ -1,0 +1,12 @@
+name: "Remont mobilnix telefonov"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "улица Гурленская, Urganç şahri, Xorazm"
+location:
+  lat: 41.56572
+  lng: 60.60808
+description: "Urganç şahridagi xizmat."
+phones: ["+998 91 987 68 68"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11964118904 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

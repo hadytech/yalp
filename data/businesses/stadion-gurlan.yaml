@@ -1,0 +1,11 @@
+name: "Stadion"
+city: xorazm
+category: "sport/sport-zal"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.82999
+  lng: 60.38078
+description: "Gurlandagi sport maskani."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/394040105 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,14 @@
+name: "Tashkent International School"
+city: toshkent
+category: "talim/maktab"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27037
+  lng: 69.29447
+description: "Miroboddagi maktab."
+phones: ["+998 71 291 96 70"]
+website: "https://www.tashschool.org/"
+logo: taskent-international-scool-mirobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/98666999 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

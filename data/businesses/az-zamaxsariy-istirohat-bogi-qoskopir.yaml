@@ -1,0 +1,11 @@
+name: "Az-Zamaxşariy istirohat boği"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: qoshkopir
+address: "Qöşköpir tumani, Xorazm"
+location:
+  lat: 41.52543
+  lng: 60.35442
+description: "Qöşköpirdagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/698179032 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

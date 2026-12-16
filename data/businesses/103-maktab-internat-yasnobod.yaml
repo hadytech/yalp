@@ -1,0 +1,11 @@
+name: "103-maktab-internat"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28487
+  lng: 69.34029
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/108435302 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

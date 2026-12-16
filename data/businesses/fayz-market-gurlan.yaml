@@ -1,0 +1,11 @@
+name: "Fayz market"
+city: xorazm
+category: "savdo/supermarket"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84391
+  lng: 60.39131
+description: "Gurlandagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11866601890 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Obodonlaştiriş maydoni"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55326
+  lng: 60.62993
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125544099 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

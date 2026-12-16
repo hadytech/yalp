@@ -1,0 +1,11 @@
+name: "ASR METAN"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "улица Гурлан, Urganç şahri, Xorazm"
+location:
+  lat: 41.57354
+  lng: 60.60958
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1124951897 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

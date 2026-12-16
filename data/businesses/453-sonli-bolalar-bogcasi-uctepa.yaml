@@ -1,0 +1,11 @@
+name: "453-sonli Bolalar Boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27832
+  lng: 69.16973
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/164886496 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

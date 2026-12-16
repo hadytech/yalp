@@ -1,0 +1,13 @@
+name: "Avtoşkola \"Avtotest\" (Integro)"
+city: toshkent
+category: "talim/maktab"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.27655
+  lng: 69.20515
+description: "Çilonzordagi maktab."
+phones: ["+998 71 120 60 00"]
+website: "https://avtotest.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4660450836 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

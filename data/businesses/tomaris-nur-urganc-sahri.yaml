@@ -1,0 +1,12 @@
+name: "Tomaris Nur"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: urganch-shahri
+address: "Islom Karimov köçasi 57, Urganç şahri, Xorazm"
+location:
+  lat: 41.55243
+  lng: 60.62541
+description: "Urganç şahridagi savdo markazi."
+website: "https://youtu.be/X4I7ibDy7Lo"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/345533810 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

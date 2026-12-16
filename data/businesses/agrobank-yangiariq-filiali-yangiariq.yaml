@@ -1,0 +1,11 @@
+name: "Agrobank Yangiariq Filiali"
+city: xorazm
+category: "moliya/bank"
+district: yangiariq
+address: "Urganç köça, Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36819
+  lng: 60.59796
+description: "Yangiariqdagi bank."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1316385195 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

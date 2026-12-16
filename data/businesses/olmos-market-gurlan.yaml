@@ -1,0 +1,11 @@
+name: "Olmos market"
+city: xorazm
+category: "savdo/bozor"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.83415
+  lng: 60.38559
+description: "Gurlandagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198266197 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Samira hotel plus"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Xonqa köçasi 42, Urganç şahri, Xorazm"
+location:
+  lat: 41.54297
+  lng: 60.62969
+description: "Urganç şahridagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/964981558 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

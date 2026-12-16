@@ -1,0 +1,11 @@
+name: "Square of remembrance and honour"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38633
+  lng: 60.36257
+description: "Xiva tumanidagi bog."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/9568655818 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

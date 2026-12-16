@@ -1,0 +1,11 @@
+name: "DIADENT XK Stomotologiya"
+city: xorazm
+category: "sogliq/stomatologiya"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55173
+  lng: 60.62252
+description: "Urganç şahridagi stomatologiya."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11883661314 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "School No:55"
+city: toshkent
+category: "talim/maktab"
+district: sergeli
+address: "Sirğali 6A daxasi, Sergeli tumani, Toşkent"
+location:
+  lat: 41.22868
+  lng: 69.20921
+description: "Sergelidagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/696154495 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

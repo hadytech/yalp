@@ -1,0 +1,11 @@
+name: "OSIYO töyxona"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84546
+  lng: 60.38958
+description: "Gurlandagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11799151585 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

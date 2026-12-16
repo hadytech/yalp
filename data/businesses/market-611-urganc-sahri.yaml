@@ -1,0 +1,11 @@
+name: "MARKET 611"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Xonka köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.53166
+  lng: 60.67071
+description: "Urganç şahridagi oziq-ovqat dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5365524022 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

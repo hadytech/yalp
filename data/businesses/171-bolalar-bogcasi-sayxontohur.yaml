@@ -1,0 +1,12 @@
+name: "171 bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.30285
+  lng: 69.21837
+description: "Şayxontohurdagi boğça."
+phones: ["+998 71 245 04 50"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/102782204 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

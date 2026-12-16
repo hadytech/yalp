@@ -1,0 +1,11 @@
+name: "Xorazm Kuçmas Mulk Savdo Servis"
+city: xorazm
+category: "talim/bogcha"
+district: urganch-shahri
+address: "10, Urganç şahri, Xorazm"
+location:
+  lat: 41.55547
+  lng: 60.62842
+description: "Urganç şahridagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125542195 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

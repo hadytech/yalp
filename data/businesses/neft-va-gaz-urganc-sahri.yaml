@@ -1,0 +1,11 @@
+name: "Neft va Gaz"
+city: xorazm
+category: "talim/maktab"
+district: urganch-shahri
+address: "2, Urganç şahri, Xorazm"
+location:
+  lat: 41.54844
+  lng: 60.63544
+description: "Urganç şahridagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/827583798 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

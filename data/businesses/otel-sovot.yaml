@@ -1,0 +1,11 @@
+name: "Otel"
+city: xorazm
+category: "turizm/mehmonxona"
+district: shovot
+address: "Al Zamahşariy köçasi, Şovot tumani, Xorazm"
+location:
+  lat: 41.65644
+  lng: 60.29473
+description: "Şovotdagi mehmonxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6570771985 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

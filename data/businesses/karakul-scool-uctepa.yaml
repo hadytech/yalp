@@ -1,0 +1,13 @@
+name: "Karakul school"
+city: toshkent
+category: "talim/maktab"
+district: uchtepa
+address: "Lutfiy köçasi 24A, Uçtepa tumani, Toşkent"
+location:
+  lat: 41.28371
+  lng: 69.18348
+description: "Uçtepadagi xususiy maktab."
+phones: ["+998 99 707 33 66"]
+website: "https://www.karakul-school.uz"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/7462709515 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

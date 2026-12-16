@@ -1,0 +1,11 @@
+name: "Vulkanizatsiya"
+city: xorazm
+category: "avto/avtoservis"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84208
+  lng: 60.37912
+description: "Gurlandagi avtoservis."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11118988950 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

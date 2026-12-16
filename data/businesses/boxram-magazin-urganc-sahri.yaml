@@ -1,0 +1,11 @@
+name: "Boxram Magazin"
+city: xorazm
+category: "savdo/supermarket"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55819
+  lng: 60.66207
+description: "Urganç şahridagi supermarket."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5810748814 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

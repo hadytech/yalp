@@ -1,0 +1,12 @@
+name: "2-y akademiçeskiy litsey pri TaşPMI"
+city: toshkent
+category: "talim/kollej"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.30823
+  lng: 69.32990
+description: "Yaşnoboddagi kollej."
+phones: ["+998 71 269 39 90"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4690268802 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

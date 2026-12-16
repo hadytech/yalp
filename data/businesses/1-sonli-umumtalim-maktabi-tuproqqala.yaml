@@ -1,0 +1,11 @@
+name: "1 - sonli umumtaʼlim maktabi"
+city: xorazm
+category: "talim/maktab"
+district: tuproqqala
+address: "Muqumiy köçasi 24, Tuproqqalʼa tumani, Xorazm"
+location:
+  lat: 41.22647
+  lng: 61.31722
+description: "Tuproqqalʼadagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/672316009 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

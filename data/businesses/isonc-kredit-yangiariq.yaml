@@ -1,0 +1,11 @@
+name: "Işonç kredit"
+city: xorazm
+category: "savdo/texnika"
+district: yangiariq
+address: "Yangiariq tumani, Xorazm"
+location:
+  lat: 41.36596
+  lng: 60.60243
+description: "Yangiariqdagi texnika dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1301047554 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

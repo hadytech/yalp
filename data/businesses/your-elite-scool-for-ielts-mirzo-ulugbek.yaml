@@ -1,0 +1,11 @@
+name: "Your Elite School for IELTS"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31800
+  lng: 69.29623
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5472013226 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

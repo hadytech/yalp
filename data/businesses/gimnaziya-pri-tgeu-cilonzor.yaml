@@ -1,0 +1,11 @@
+name: "gimnaziya pri TGEU"
+city: toshkent
+category: "talim/kollej"
+district: chilonzor
+address: "M. Ğofurov köçasi 183в, Çilonzor tumani, Toşkent"
+location:
+  lat: 41.30798
+  lng: 69.24953
+description: "Çilonzordagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/181413037 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

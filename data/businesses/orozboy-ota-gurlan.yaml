@@ -1,0 +1,11 @@
+name: "Örozboy ota"
+city: xorazm
+category: "savdo/bozor"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84367
+  lng: 60.37754
+description: "Gurlandagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1198263815 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

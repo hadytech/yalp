@@ -1,0 +1,11 @@
+name: "Yunusabadskiy akademicheskiy litsey pri Tashkentskom institute irrigatsii i melioratsii"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32943
+  lng: 69.28939
+description: "Yunusoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/418253279 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

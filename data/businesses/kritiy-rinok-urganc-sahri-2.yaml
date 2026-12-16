@@ -1,0 +1,11 @@
+name: "kritiy rinok"
+city: xorazm
+category: "savdo/bozor"
+district: urganch-shahri
+address: "Jizzah köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55281
+  lng: 60.62184
+description: "Urganç şahridagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/187012898 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

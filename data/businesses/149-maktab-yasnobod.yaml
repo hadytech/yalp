@@ -1,0 +1,11 @@
+name: "149-maktab"
+city: toshkent
+category: "talim/maktab"
+district: yashnobod
+address: "Yaşnobod tumani, Toşkent"
+location:
+  lat: 41.28298
+  lng: 69.34457
+description: "Yaşnoboddagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/327403377 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

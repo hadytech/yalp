@@ -1,0 +1,11 @@
+name: "The British School of Tashkent - Kalandar campus"
+city: toshkent
+category: "talim/maktab"
+district: mirzo-ulugbek
+address: "Kalandar köçasi 3, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.33377
+  lng: 69.32736
+description: "Mirzo Uluğbekdagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/133036633 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

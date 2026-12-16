@@ -1,0 +1,11 @@
+name: "Göştli patir"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.91231
+  lng: 60.37537
+description: "Gurlandagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11871582204 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

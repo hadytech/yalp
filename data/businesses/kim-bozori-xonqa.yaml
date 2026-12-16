@@ -1,0 +1,11 @@
+name: "KIM BOZORI"
+city: xorazm
+category: "savdo/bozor"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47725
+  lng: 60.77623
+description: "Xonqadagi bozor."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097766373 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Poçta"
+city: xorazm
+category: "xizmat/pochta"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.71638
+  lng: 60.52316
+description: "Yangibozordagi poçta."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11987428450 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

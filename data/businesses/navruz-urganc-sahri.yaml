@@ -1,0 +1,12 @@
+name: "NAVRUZ"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Şeroziy koçasi 13, Urganç şahri, Xorazm"
+location:
+  lat: 41.55484
+  lng: 60.62726
+description: "Urganç şahridagi mehmonxona."
+phones: ["+998 62 228 49 11"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10877471031 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

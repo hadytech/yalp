@@ -1,0 +1,11 @@
+name: "Sehriyo Kids"
+city: toshkent
+category: "talim/bogcha"
+district: olmazor
+address: "Olmazor tumani, Toşkent"
+location:
+  lat: 41.35363
+  lng: 69.21531
+description: "Olmazordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4510738990 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

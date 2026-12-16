@@ -1,0 +1,11 @@
+name: "Feruz Foto"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55512
+  lng: 60.62515
+description: "Urganç şahridagi xizmat."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11883465441 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

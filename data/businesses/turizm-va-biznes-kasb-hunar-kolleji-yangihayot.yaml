@@ -1,0 +1,11 @@
+name: "Turizm va biznes kasb-hunar kolleji"
+city: toshkent
+category: "talim/kollej"
+district: yangihayot
+address: "Yangihayot tumani, Toşkent"
+location:
+  lat: 41.19146
+  lng: 69.21145
+description: "Yangihayotdagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/160319698 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

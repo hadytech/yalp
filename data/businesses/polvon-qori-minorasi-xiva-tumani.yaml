@@ -1,0 +1,11 @@
+name: "Polvon qori minorasi"
+city: xorazm
+category: "diqqatga-sazovor/manzara"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.37640
+  lng: 60.36441
+description: "Xiva tumanidagi diqqatga sazovor joy."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/496550869 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

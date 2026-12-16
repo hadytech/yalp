@@ -1,0 +1,11 @@
+name: "Sano"
+city: xorazm
+category: "savdo/dokon"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.38611
+  lng: 60.35950
+description: "Xiva tumanidagi dökon."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11945331778 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

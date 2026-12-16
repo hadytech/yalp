@@ -1,0 +1,11 @@
+name: "şkola №323"
+city: toshkent
+category: "talim/maktab"
+district: olmazor
+address: "69Г, Olmazor tumani, Toşkent"
+location:
+  lat: 41.36451
+  lng: 69.23207
+description: "Olmazordagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/91896164 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,14 @@
+name: "Dendy Food"
+city: xorazm
+category: "ovqatlanish/fast-food"
+district: xonqa
+address: "Халклар Дустлиги улица, Xonqa tumani, Xorazm"
+location:
+  lat: 41.47391
+  lng: 60.77840
+description: "Xonqadagi fast food."
+phones: ["+998 33 119 14 15"]
+website: "https://t.me/DenDyFoodbot"
+logo: dendy-food-xonqa.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13198524075 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

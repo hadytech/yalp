@@ -1,0 +1,14 @@
+name: "Mediapark"
+city: xorazm
+category: "savdo/texnika"
+district: xiva
+address: "Xiva tumani, Xorazm"
+location:
+  lat: 41.40216
+  lng: 60.34655
+description: "Xiva tumanidagi texnika dökoni."
+phones: ["+998 71 203 33 33"]
+website: "https://mediapark.uz"
+logo: mediapark-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11991835257 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "341-bolalar boğçasi"
+city: toshkent
+category: "talim/bogcha"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27955
+  lng: 69.18444
+description: "Uçtepadagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/132751124 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

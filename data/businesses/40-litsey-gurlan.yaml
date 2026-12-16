@@ -1,0 +1,11 @@
+name: "40-Litsey"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.93848
+  lng: 60.31238
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/486006541 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

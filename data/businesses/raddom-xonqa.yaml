@@ -1,0 +1,11 @@
+name: "RADDOM"
+city: xorazm
+category: "sogliq/klinika"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.46939
+  lng: 60.79266
+description: "Xonqadagi sogliqni saqlaş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13098399470 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "2-son kasb-xunar maktabi"
+city: xorazm
+category: "talim/maktab"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.85114
+  lng: 60.41686
+description: "Gurlandagi maktab."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/761154910 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

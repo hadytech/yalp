@@ -1,0 +1,13 @@
+name: "SAG"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "Fidokorlar köçasi 7, Urganç şahri, Xorazm"
+location:
+  lat: 41.56806
+  lng: 60.59268
+description: "Urganç şahridagi dökon."
+phones: ["+998 33 405 57 50"]
+website: "https://www.sag.uz/ru"
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/1125375166 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

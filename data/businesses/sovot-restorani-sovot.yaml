@@ -1,0 +1,11 @@
+name: "Şovot restorani"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.65995
+  lng: 60.27819
+description: "Şovotdagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/582878288 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

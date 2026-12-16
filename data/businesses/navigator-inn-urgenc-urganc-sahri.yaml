@@ -1,0 +1,12 @@
+name: "Navigator inn urgenç"
+city: xorazm
+category: "turizm/mehmonxona"
+district: urganch-shahri
+address: "Al-Xorazmiy street 105A, Urganç şahri, Xorazm"
+location:
+  lat: 41.57023
+  lng: 60.63013
+description: "Urganç şahridagi mehmonxona."
+phones: ["+998 97 790 07 70"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6569919219 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

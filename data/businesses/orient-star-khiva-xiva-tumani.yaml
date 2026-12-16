@@ -1,0 +1,13 @@
+name: "Orient Star Khiva"
+city: xorazm
+category: "turizm/mehmonxona"
+district: xiva
+address: "Palvon Qori köçasi, Xiva tumani, Xorazm"
+location:
+  lat: 41.37831
+  lng: 60.35775
+description: "Xiva tumanidagi mehmonxona."
+website: "https://globalconnect.uz/uzbekistan/hotels/khiva/orient-star"
+logo: orient-star-khiva-xiva-tumani.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/803686534 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

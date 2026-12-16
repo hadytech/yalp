@@ -1,0 +1,12 @@
+name: "Education Centre \"Rema\""
+city: toshkent
+category: "talim/maktab"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.32526
+  lng: 69.25836
+description: "Şayxontohurdagi maktab."
+website: "https://www.rema.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5010791321 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

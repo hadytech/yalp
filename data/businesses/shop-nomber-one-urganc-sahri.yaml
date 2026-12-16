@@ -1,0 +1,11 @@
+name: "SHOP NOMBER ONE"
+city: xorazm
+category: "savdo/kiyim"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55923
+  lng: 60.60628
+description: "Urganç şahridagi kiyim dökoni."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11878324195 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

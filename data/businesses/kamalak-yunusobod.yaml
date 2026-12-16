@@ -1,0 +1,11 @@
+name: "Kamalak"
+city: toshkent
+category: "talim/bogcha"
+district: yunusobod
+address: "Yunusobod tumani, Toşkent"
+location:
+  lat: 41.36232
+  lng: 69.29336
+description: "Yunusoboddagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/461346113 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

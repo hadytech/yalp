@@ -1,0 +1,11 @@
+name: "Bolalar kasalliklari klinikasi"
+city: xorazm
+category: "sogliq/klinika"
+district: gurlan
+address: "Gurlan tumani, Xorazm"
+location:
+  lat: 41.84243
+  lng: 60.40887
+description: "Gurlandagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/473771400 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

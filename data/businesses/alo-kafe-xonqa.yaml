@@ -1,0 +1,11 @@
+name: "ALO KAFE"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: xonqa
+address: "Xonqa tumani, Xorazm"
+location:
+  lat: 41.47061
+  lng: 60.77420
+description: "Xonqadagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/13097856629 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

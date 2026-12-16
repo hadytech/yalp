@@ -1,0 +1,11 @@
+name: "Harbiy litsey"
+city: toshkent
+category: "talim/kollej"
+district: mirobod
+address: "Mirobod tumani, Toşkent"
+location:
+  lat: 41.27930
+  lng: 69.30214
+description: "Miroboddagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/98809133 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

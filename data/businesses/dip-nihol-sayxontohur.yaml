@@ -1,0 +1,11 @@
+name: "Dip-Nihol"
+city: toshkent
+category: "talim/bogcha"
+district: shayxontohur
+address: "Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.33075
+  lng: 69.21836
+description: "Şayxontohurdagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/420245073 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

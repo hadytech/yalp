@@ -1,0 +1,11 @@
+name: "IZZAT salon"
+city: xorazm
+category: "gozallik/sartaroshxona"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.56281
+  lng: 60.58926
+description: "Urganç tumanidagi sartaroşxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11831341530 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

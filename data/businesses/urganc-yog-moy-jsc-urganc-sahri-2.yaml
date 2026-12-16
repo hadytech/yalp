@@ -1,0 +1,13 @@
+name: "\"Urganç Yoğ-Moy\" JSC"
+city: xorazm
+category: "xizmat/boshqa"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.53307
+  lng: 60.62274
+description: "Urganç şahridagi xizmat."
+phones: ["+998 62 224 57 57"]
+website: "https://www.urganchyog.uz/"
+status: published
+note: "generated: osm. Manba: OpenStreetMap relation/9478091 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Urganç Sanitoriyasi"
+city: xorazm
+category: "sogliq/klinika"
+district: urganch
+address: "Urganç tumani, Xorazm"
+location:
+  lat: 41.57043
+  lng: 60.57401
+description: "Urganç tumanidagi şifoxona."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/409253888 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

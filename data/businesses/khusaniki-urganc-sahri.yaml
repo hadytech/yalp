@@ -1,0 +1,14 @@
+name: "Khuşaniki"
+city: xorazm
+category: "savdo/dokon"
+district: urganch-shahri
+address: "улица Гурленская 45, Urganç şahri, Xorazm"
+location:
+  lat: 41.56574
+  lng: 60.60818
+description: "Urganç şahridagi dökon."
+phones: ["+998 91 434 00 25"]
+website: "https://t.me/xushaniki"
+logo: khusaniki-urganc-sahri.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/11964082971 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

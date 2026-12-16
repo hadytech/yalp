@@ -1,0 +1,11 @@
+name: "METAN KURUG"
+city: xorazm
+category: "avto/yoqilgi"
+district: shovot
+address: "Şovot tumani, Xorazm"
+location:
+  lat: 41.66350
+  lng: 60.26966
+description: "Şovotdagi yoqilği quyiş."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12311192780 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

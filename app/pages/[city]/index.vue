@@ -7,6 +7,7 @@
  * also matches `/anything-else`, which is why an unknown slug 404s here
  * rather than rendering an empty feed that looks like a real page.
  */
+definePageMeta({ wide: true })
 const route = useRoute()
 const slug = computed(() => String(route.params.city))
 
@@ -34,5 +35,5 @@ useHead({
 </script>
 
 <template>
-  <CityFeed :city="slug" />
+  <CityMap :city="slug" />
 </template>

@@ -1,0 +1,12 @@
+name: "7ya SEMYa MAGAZIN"
+city: xorazm
+category: "savdo/oziq-ovqat"
+district: urganch-shahri
+address: "Xalk sözi köçasi 5 yulak пр 6 дом 1, Urganç şahri, Xorazm"
+location:
+  lat: 41.53570
+  lng: 60.66990
+description: "Urganç şahridagi oziq-ovqat dökoni."
+phones: ["+998 91 424 04 44"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/5365494621 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Tajigul ona kafe"
+city: xorazm
+category: "ovqatlanish/kafe"
+district: yangibozor
+address: "Yangibozor tumani, Xorazm"
+location:
+  lat: 41.72754
+  lng: 60.43335
+description: "Yangibozordagi kafe."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/12043288638 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

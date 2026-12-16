@@ -1,0 +1,12 @@
+name: "Akfa diller Xorazm 1"
+city: xorazm
+category: "savdo/savdo-markazi"
+district: urganch-shahri
+address: "Urganç şahri, Xorazm"
+location:
+  lat: 41.55331
+  lng: 60.60524
+description: "Urganç şahridagi savdo markazi."
+phones: ["+998 62 228 89 89"]
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/4401074791 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

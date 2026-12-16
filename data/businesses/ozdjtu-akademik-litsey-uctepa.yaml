@@ -1,0 +1,11 @@
+name: "ÖzDJTU akademik litsey"
+city: toshkent
+category: "talim/kollej"
+district: uchtepa
+address: "Uçtepa tumani, Toşkent"
+location:
+  lat: 41.27793
+  lng: 69.18797
+description: "Uçtepadagi kollej."
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/139089552 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

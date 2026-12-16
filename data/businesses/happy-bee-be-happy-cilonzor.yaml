@@ -1,0 +1,11 @@
+name: "Happy bee be Happy"
+city: toshkent
+category: "talim/bogcha"
+district: chilonzor
+address: "Çilonzor tumani, Toşkent"
+location:
+  lat: 41.29826
+  lng: 69.20139
+description: "Çilonzordagi boğça."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/10770890215 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

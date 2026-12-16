@@ -1,0 +1,11 @@
+name: "Sevinç"
+city: xorazm
+category: "ovqatlanish/restoran"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi, Urganç şahri, Xorazm"
+location:
+  lat: 41.55849
+  lng: 60.63159
+description: "Urganç şahridagi restoran."
+status: published
+note: "generated: osm. Manba: OpenStreetMap node/6457485786 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."

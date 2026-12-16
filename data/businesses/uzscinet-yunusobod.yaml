@@ -1,0 +1,14 @@
+name: "Uzscinet"
+city: toshkent
+category: "talim/maktab"
+district: yunusobod
+address: "Çingiz Aytmatov köçasi 2, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32824
+  lng: 69.29181
+description: "Yunusoboddagi maktab."
+phones: ["+998 71 235 67 45"]
+website: "https://uzscinet.uz/"
+logo: uzscinet-yunusobod.webp
+status: published
+note: "generated: osm. Manba: OpenStreetMap way/32814872 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."
