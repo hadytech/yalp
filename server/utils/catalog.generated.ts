@@ -1603,28 +1603,6 @@ export const CATALOG: {
       "categorySub": "muzey"
     },
     {
-      "name": "Tasviriy Sanʼat Muzeyi (Xorazm)",
-      "city": "xorazm",
-      "category": "diqqatga-sazovor/muzey",
-      "district": "xiva-shahri",
-      "address": "Palvon Qori köçasi, Xiva",
-      "location": {
-        "lat": 41.37768,
-        "lng": 60.36134
-      },
-      "description": "Xivadagi tasviriy sanʼat muzeyi.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "Manba: OpenStreetMap node/4886626622. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan.",
-      "slug": "tasviriy-sanat-muzeyi-xorazm",
-      "nameStandard": "Tasviriy Sanʼat Muzeyi (Xorazm)",
-      "nameAscii": "Tasviriy Sanat Muzeyi (Xorazm)",
-      "searchKey": "tasviriy sanat muzeyi xorazm palvon qori kochasi xiva xiva shahri muzey",
-      "categoryTop": "diqqatga-sazovor",
-      "categorySub": "muzey"
-    },
-    {
       "name": "Tashkent Land",
       "city": "toshkent",
       "category": "diqqatga-sazovor/maydon",
@@ -1645,6 +1623,28 @@ export const CATALOG: {
       "searchKey": "tashkent land amir temur shoh kochasi toshkent yunusobod maydon",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "maydon"
+    },
+    {
+      "name": "Tasviriy Sanʼat Muzeyi (Xorazm)",
+      "city": "xorazm",
+      "category": "diqqatga-sazovor/muzey",
+      "district": "xiva-shahri",
+      "address": "Palvon Qori köçasi, Xiva",
+      "location": {
+        "lat": 41.37768,
+        "lng": 60.36134
+      },
+      "description": "Xivadagi tasviriy sanʼat muzeyi.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap node/4886626622. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan.",
+      "slug": "tasviriy-sanat-muzeyi-xorazm",
+      "nameStandard": "Tasviriy Sanʼat Muzeyi (Xorazm)",
+      "nameAscii": "Tasviriy Sanat Muzeyi (Xorazm)",
+      "searchKey": "tasviriy sanat muzeyi xorazm palvon qori kochasi xiva xiva shahri muzey",
+      "categoryTop": "diqqatga-sazovor",
+      "categorySub": "muzey"
     },
     {
       "name": "Temir Yöl Texnikasi Muzeyi",
