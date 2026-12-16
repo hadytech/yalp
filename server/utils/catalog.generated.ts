@@ -19251,28 +19251,6 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
-      "name": "Almas metro bekati",
-      "city": "toshkent",
-      "category": "transport/metro",
-      "district": "yashnobod",
-      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
-      "location": {
-        "lat": 41.28207,
-        "lng": 69.36032
-      },
-      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
-      "slug": "almas-metro-bekati",
-      "nameStandard": "Almas metro bekati",
-      "nameAscii": "Almas metro bekati",
-      "searchKey": "almas metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
-      "categoryTop": "transport",
-      "categorySub": "metro"
-    },
-    {
       "name": "ALO KAFE",
       "city": "xorazm",
       "category": "ovqatlanish/kafe",
@@ -44864,7 +44842,7 @@ export const CATALOG: {
       "categorySub": "maktab"
     },
     {
-      "name": "Gafur Ğulom metro bekati",
+      "name": "Ğafur Ğulom metro bekati",
       "city": "toshkent",
       "category": "transport/metro",
       "district": "olmazor",
@@ -44879,7 +44857,7 @@ export const CATALOG: {
       "status": "published",
       "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
       "slug": "gafur-gulom-metro-bekati",
-      "nameStandard": "Gafur Gʻulom metro bekati",
+      "nameStandard": "Gʻafur Gʻulom metro bekati",
       "nameAscii": "Gafur Gulom metro bekati",
       "searchKey": "gafur gulom metro bekati ozbekiston liniyasi olmazor tumani toshkent olmazor metro",
       "categoryTop": "transport",
@@ -70344,7 +70322,7 @@ export const CATALOG: {
       "categorySub": "manzara"
     },
     {
-      "name": "Mingörik metro bekati",
+      "name": "Ming Örik metro bekati",
       "city": "toshkent",
       "category": "transport/metro",
       "district": "mirobod",
@@ -70358,10 +70336,10 @@ export const CATALOG: {
       "photos": [],
       "status": "published",
       "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
-      "slug": "mingorik-metro-bekati",
-      "nameStandard": "Mingoʻrik metro bekati",
-      "nameAscii": "Mingorik metro bekati",
-      "searchKey": "mingorik metro bekati yunusobod liniyasi mirobod tumani toshkent mirobod metro",
+      "slug": "ming-orik-metro-bekati",
+      "nameStandard": "Ming Oʻrik metro bekati",
+      "nameAscii": "Ming Orik metro bekati",
+      "searchKey": "ming orik metro bekati yunusobod liniyasi mirobod tumani toshkent mirobod metro",
       "categoryTop": "transport",
       "categorySub": "metro"
     },
@@ -77600,6 +77578,28 @@ export const CATALOG: {
       "searchKey": "olmos market gurlan tumani xorazm gurlan bozor",
       "categoryTop": "savdo",
       "categorySub": "bozor"
+    },
+    {
+      "name": "Olmos metro bekati",
+      "city": "toshkent",
+      "category": "transport/metro",
+      "district": "yashnobod",
+      "address": "Halqa liniyasi, Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.28207,
+        "lng": 69.36032
+      },
+      "description": "Toşkent metropolitenining Halqa liniyasidagi bekat.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
+      "slug": "olmos-metro-bekati",
+      "nameStandard": "Olmos metro bekati",
+      "nameAscii": "Olmos metro bekati",
+      "searchKey": "olmos metro bekati halqa liniyasi yashnobod tumani toshkent yashnobod metro",
+      "categoryTop": "transport",
+      "categorySub": "metro"
     },
     {
       "name": "Olmos töyxona",
@@ -85359,7 +85359,7 @@ export const CATALOG: {
       "categorySub": "mehmonxona"
     },
     {
-      "name": "Qipçok metro bekati",
+      "name": "Qipçoq metro bekati",
       "city": "toshkent",
       "category": "transport/metro",
       "district": "yangihayot",
@@ -85373,10 +85373,10 @@ export const CATALOG: {
       "photos": [],
       "status": "published",
       "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
-      "slug": "qipchok-metro-bekati",
-      "nameStandard": "Qipchok metro bekati",
-      "nameAscii": "Qipchok metro bekati",
-      "searchKey": "qipchok metro bekati halqa liniyasi yangihayot tumani toshkent yangihayot metro",
+      "slug": "qipchoq-metro-bekati",
+      "nameStandard": "Qipchoq metro bekati",
+      "nameAscii": "Qipchoq metro bekati",
+      "searchKey": "qipchoq metro bekati halqa liniyasi yangihayot tumani toshkent yangihayot metro",
       "categoryTop": "transport",
       "categorySub": "metro"
     },
@@ -101727,7 +101727,7 @@ export const CATALOG: {
       "categorySub": "fast-food"
     },
     {
-      "name": "Tolarik metro bekati",
+      "name": "Tolariq metro bekati",
       "city": "toshkent",
       "category": "transport/metro",
       "district": "sergeli",
@@ -101741,10 +101741,10 @@ export const CATALOG: {
       "photos": [],
       "status": "published",
       "note": "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan.",
-      "slug": "tolarik-metro-bekati",
-      "nameStandard": "Tolarik metro bekati",
-      "nameAscii": "Tolarik metro bekati",
-      "searchKey": "tolarik metro bekati halqa liniyasi sergeli tumani toshkent sergeli metro",
+      "slug": "tolariq-metro-bekati",
+      "nameStandard": "Tolariq metro bekati",
+      "nameAscii": "Tolariq metro bekati",
+      "searchKey": "tolariq metro bekati halqa liniyasi sergeli tumani toshkent sergeli metro",
       "categoryTop": "transport",
       "categorySub": "metro"
     },

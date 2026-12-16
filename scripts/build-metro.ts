@@ -13,9 +13,10 @@
  * site's alphabet; the few that OpenStreetMap writes in Cyrillic or
  * without the Uzbek apostrophe are corrected in NAME_FIXES.
  */
-import { readFileSync, writeFileSync, existsSync } from 'node:fs'
+import { readFileSync, writeFileSync, existsSync, readdirSync, unlinkSync } from 'node:fs'
 import { join } from 'node:path'
 import { districtAt, type BoundaryFeature } from '../lib/geomap'
+import { officialName, fold, ascii } from '../lib/metronames'
 
 const ROOT = process.cwd()
 const raw = JSON.parse(readFileSync(join(ROOT, 'data/osm/tashkent-subway.json'), 'utf8')) as {
@@ -35,21 +36,6 @@ const LINES: Record<string, { name: string; short: string; colour: string }> = {
   '4': { name: 'Halqa liniyasi', short: 'Halqa', colour: '#9933FF' },
 }
 
-const NAME_FIXES: Record<string, string> = {
-  'Алмас': 'Almas',
-  'Ozbekiston': "O'zbekiston",
-  'Mustaqillik maydoni (metro bekati)': 'Mustaqillik maydoni',
-}
-
-/** Old official spelling → the site's alphabet (ö ğ ç ş). */
-const fold = (s: string) => s
-  .replace(/([oOgG])['’ʻʼ‘`´]/g, (_, c: string) => ({ o: 'ö', O: 'Ö', g: 'ğ', G: 'Ğ' } as Record<string, string>)[c]!)
-  .replace(/sh/g, 'ş').replace(/Sh/g, 'Ş').replace(/ch/g, 'ç').replace(/Ch/g, 'Ç')
-  .replace(/['’ʻʼ‘`´]/g, 'ʼ')
-
-const ascii = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/['’ʻʼ‘`´]/g, '')
-  .toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
-
 const tash = geo.features.filter((f) => f.properties.city === 'toshkent')
 const q = (s: string) => JSON.stringify(s)
 
@@ -68,10 +54,10 @@ for (const ref of Object.keys(LINES)) {
     const n = raw.nodes[String(m.ref)]
     if (!n) continue
     const [lat, lng, rawName] = n
-    const name = fold(NAME_FIXES[rawName] ?? rawName)
+    const name = fold(officialName(rawName))
     const d = districtAt(lng, lat, tash)
     if (!d) throw new Error(`${name} (${lat}, ${lng}) is outside every Tashkent district`)
-    const st: Station = { slug: `${ascii(NAME_FIXES[rawName] ?? rawName)}-metro-bekati`, name, lat, lng, line: ref, district: d }
+    const st: Station = { slug: `${ascii(officialName(rawName))}-metro-bekati`, name, lat, lng, line: ref, district: d }
     lineStations[ref]!.push(st)
     if (!seen.has(m.ref)) { seen.add(m.ref); stations.push(st) }
   }
@@ -106,4 +92,12 @@ for (const s of stations) {
   writeFileSync(file, body)
   wrote++
 }
-console.log(`metro: ${lines.length} liniya, ${stations.length} bekat (${wrote} fayl yozildi)`)
+// A station that was renamed leaves its old file behind; remove generated files this run did not write.
+
+const keep = new Set(stations.map((x) => `${x.slug}.yaml`))
+let removed = 0
+for (const f of readdirSync(join(ROOT, 'data/businesses')).filter((x) => x.endsWith('-metro-bekati.yaml') && !keep.has(x))) {
+  const p = join(ROOT, 'data/businesses', f)
+  if (readFileSync(p, 'utf8').includes('generated: metro')) { unlinkSync(p); removed++ }
+}
+console.log(`metro: ${lines.length} liniya, ${stations.length} bekat (${wrote} fayl yozildi, ${removed} eskisi öçirildi)`)

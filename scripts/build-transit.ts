@@ -15,6 +15,7 @@
  */
 import { readFileSync, writeFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
+import { officialName, fold } from '../lib/metronames'
 
 const ROOT = process.cwd()
 type Raw = {
@@ -56,7 +57,8 @@ for (const src of SOURCES) {
     // A stop listed twice in a row (a stop position and its platform) is one stop.
     const ids: number[] = []
     for (const [lat, lng, name] of nodes) {
-      const id = stopId(lat, lng, name || '')
+      // Subway stops carry the operator's current name; bus stops keep what the map says.
+      const id = stopId(lat, lng, src.mode === 's' ? fold(officialName(name || '')) : name || '')
       if (ids[ids.length - 1] !== id) ids.push(id)
     }
     if (ids.length < 2) continue
