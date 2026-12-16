@@ -122,7 +122,10 @@ check('the button does not promise a send it cannot make',
   !/yuboriş/i.test(label) || /telegram|github/i.test(label), `label: "${label}"`)
 
 await btn.click()
-await page.waitForTimeout(1200)
+// Wait for the destination rather than for a fixed time: a slow runner
+// must not read as a broken button.
+for (let i = 0; i < 80 && !opened; i++) await page.waitForTimeout(100)
+await page.waitForTimeout(200)
 check('submitting opens a real destination', Boolean(opened), opened?.slice(0, 60) ?? 'nothing opened')
 check('a confirmation is shown', await page.getByText('Matn nusxalandi').count() > 0)
 
