@@ -26,6 +26,19 @@ export interface ReviewRow {
   myVote: number
   /** True when this visitor wrote it — the UI offers edit and delete. */
   mine: boolean
+  /** True when this visitor has already flagged it. */
+  reported: boolean
+  /** The owner's answer, while its author still holds an approved claim. */
+  reply: { body: string; createdAt: string; editedAt: string | null; role: string | null } | null
+}
+
+/** What the reader may do for this place as an owner. */
+export interface Viewer {
+  signedIn: boolean
+  /** Approved: may answer reviews. */
+  isOwner: boolean
+  /** The reader's most recent claim for this place, if any. */
+  claim: 'pending' | 'approved' | 'rejected' | 'revoked' | null
 }
 
 /**
@@ -51,14 +64,17 @@ export default defineEventHandler(async (event) => {
   }
 
   if (!dbConfigured()) {
-    return { enabled: false, reviews: [], count: 0, average: null, histogram: [0, 0, 0, 0, 0] }
+    return {
+      enabled: false, reviews: [], count: 0, average: null, histogram: [0, 0, 0, 0, 0],
+      viewer: { signedIn: false, isOwner: false, claim: null } as Viewer,
+    }
   }
   await ensureSchema()
 
   const sql = db()
   const me = await readerIdentity(event)
 
-  type Raw = Omit<ReviewRow, 'myVote' | 'mine'> & { mine: boolean | null; myVote: number }
+  type Raw = Omit<ReviewRow, 'myVote' | 'mine' | 'reply' | 'reported'> & { mine: boolean | null; myVote: number }
   const rows = await sql<Raw[]>`
     select r.id,
            r.rating,
@@ -103,18 +119,72 @@ export default defineEventHandler(async (event) => {
       : 0,
   }
 
+  const ids = rows.map((r) => r.id)
+
+  /**
+   * Owner replies, and which reviews this reader has already flagged.
+   *
+   * Separate queries rather than more joins on the one above: that query
+   * groups by review to count votes, and every extra one-to-many join
+   * multiplies the vote rows it counts. A reply is shown only while its
+   * author still holds an approved claim for this place, so revoking a
+   * claim silences their replies at once, with nothing deleted.
+   */
+  const replies = ids.length
+    ? await sql<{ id: string; body: string; createdAt: string; editedAt: string | null; role: string | null }[]>`
+        select rp.review_id as id, rp.body, rp.created_at as "createdAt",
+               rp.edited_at as "editedAt", oc.role
+          from review_replies rp
+          join owner_claims oc
+            on oc.user_id = rp.user_id
+           and oc.business_slug = ${slug}
+           and oc.status = 'approved'
+         where rp.review_id in ${sql(ids)} and rp.hidden_at is null
+      `
+    : []
+  const replyOf = new Map(replies.map((r) => [r.id, r]))
+
+  const flagged = new Set(
+    me && ids.length
+      ? (await sql<{ id: string }[]>`
+          select review_id as id from review_reports
+           where reporter = ${me.voter} and review_id in ${sql(ids)}
+        `).map((r) => r.id)
+      : [],
+  )
+
+  let viewer: Viewer = { signedIn: Boolean(me?.user), isOwner: false, claim: null }
+  if (me?.user) {
+    const [c] = await sql<{ status: Viewer['claim'] }[]>`
+      select status from owner_claims
+       where business_slug = ${slug} and user_id = ${me.user.id}
+    order by created_at desc limit 1
+    `
+    viewer = { signedIn: true, isOwner: c?.status === 'approved', claim: c?.status ?? null }
+  }
+
   const histogram = [0, 0, 0, 0, 0]
   for (const r of rows) histogram[r.rating - 1]! += 1
 
   const reviews: ReviewRow[] = rows
     // `mine` arrives as null when neither comparison applied — SQL's
     // three-valued logic, not an error.
-    .map((r) => ({ ...r, mine: r.mine === true }))
+    .map((r) => {
+      const rep = replyOf.get(r.id)
+      return {
+        ...r,
+        mine: r.mine === true,
+        reported: flagged.has(r.id),
+        reply: rep
+          ? { body: rep.body, createdAt: rep.createdAt, editedAt: rep.editedAt, role: rep.role }
+          : null,
+      }
+    })
     // Most useful first, not most recent: a thorough review that people
     // found helpful outlives the one posted an hour ago.
     .sort((a, b) =>
       wilson(b.up, b.down) - wilson(a.up, a.down)
       || +new Date(b.createdAt) - +new Date(a.createdAt))
 
-  return { enabled: true, reviews, histogram, ...display(agg) }
+  return { enabled: true, reviews, histogram, viewer, ...display(agg) }
 })

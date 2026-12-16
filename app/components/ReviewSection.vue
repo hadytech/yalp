@@ -26,7 +26,10 @@ const { user, refresh } = useAuth()
  */
 const { data, pending } = await useFetch(`/api/reviews/${props.slug}`, {
   lazy: true,
-  default: () => ({ enabled: false, reviews: [], histogram: [0, 0, 0, 0, 0], average: null, count: 0 }),
+  default: () => ({
+    enabled: false, reviews: [], histogram: [0, 0, 0, 0, 0], average: null, count: 0,
+    viewer: { signedIn: false, isOwner: false, claim: null },
+  }),
 })
 
 /**
@@ -146,6 +149,103 @@ async function vote(review: (typeof data.value.reviews)[number], value: number) 
   }
 }
 
+/**
+ * Flagging a review.
+ *
+ * A flag asks a person to look; it never hides anything by itself, and
+ * the page says so — a reader should not think a click removed a review,
+ * and a writer should not think three clicks would.
+ */
+const REASONS = [
+  { slug: 'spam', name: 'Spam yoki reklama' },
+  { slug: 'offensive', name: 'Haqoratli yoki nomaqbul' },
+  { slug: 'fake', name: 'Soxta yoki bu joyga aloqasi yöq' },
+  { slug: 'personal', name: 'Şaxsiy maʼlumot bor' },
+  { slug: 'other', name: 'Boşqa' },
+]
+const report = reactive({ id: '', reason: '', note: '', busy: false, error: '', thanks: false })
+
+function startReport(id: string) {
+  Object.assign(report, { id, reason: '', note: '', error: '', thanks: false })
+}
+
+async function sendReport(review: { reported: boolean }) {
+  if (!report.reason) { report.error = 'Sababini tanlang'; return }
+  report.busy = true
+  report.error = ''
+  try {
+    await $fetch('/api/reviews/report', {
+      method: 'POST',
+      body: { reviewId: report.id, reason: report.reason, note: report.note.trim() || undefined },
+    })
+    review.reported = true
+    report.id = ''
+    report.thanks = true
+  } catch (e: unknown) {
+    report.error = (e as { data?: { statusMessage?: string } })?.data?.statusMessage
+      || 'Yuborib bölmadi. Qayta urinib köring.'
+  } finally {
+    report.busy = false
+  }
+}
+
+/**
+ * Owners.
+ *
+ * Anyone signed in may ask to be recognised as a place's owner; a
+ * maintainer decides. Only an approved owner is offered the reply box,
+ * and the server checks the same thing again — this is presentation, not
+ * permission.
+ */
+const viewer = computed(() => data.value.viewer ?? { signedIn: false, isOwner: false, claim: null })
+const claim = reactive({ open: false, role: '', proof: '', busy: false, error: '', sent: false })
+
+async function sendClaim() {
+  claim.busy = true
+  claim.error = ''
+  try {
+    await $fetch('/api/owner/claim', {
+      method: 'POST',
+      body: { slug: props.slug, role: claim.role.trim() || undefined, proof: claim.proof },
+    })
+    claim.sent = true
+    claim.open = false
+    await reload()
+  } catch (e: unknown) {
+    claim.error = (e as { data?: { statusMessage?: string } })?.data?.statusMessage
+      || 'Yuborib bölmadi. Qayta urinib köring.'
+  } finally {
+    claim.busy = false
+  }
+}
+
+const reply = reactive({ id: '', body: '', busy: false, error: '' })
+
+function startReply(r: { id: string; reply: { body: string } | null }) {
+  Object.assign(reply, { id: r.id, body: r.reply?.body ?? '', error: '' })
+}
+
+async function sendReply() {
+  reply.busy = true
+  reply.error = ''
+  try {
+    await $fetch('/api/owner/reply', { method: 'POST', body: { reviewId: reply.id, body: reply.body } })
+    reply.id = ''
+    await reload()
+  } catch (e: unknown) {
+    reply.error = (e as { data?: { statusMessage?: string } })?.data?.statusMessage
+      || 'Saqlanmadi. Qayta urinib köring.'
+  } finally {
+    reply.busy = false
+  }
+}
+
+async function removeReply(id: string) {
+  if (!confirm('Javobingiz öçirilsinmi?')) return
+  await $fetch('/api/owner/reply', { method: 'DELETE', query: { reviewId: id } }).catch(() => {})
+  await reload()
+}
+
 const fmt = new Intl.DateTimeFormat('uz-UZ', { day: 'numeric', month: 'long', year: 'numeric' })
 const when = (iso: string) => fmt.format(new Date(iso))
 
@@ -246,6 +346,63 @@ useHead(() => {
         Örtaça baho {{ MIN_REVIEWS_FOR_AVERAGE }} ta şarhdan keyin körsatiladi.
       </p>
 
+      <!-- Owners. Quiet by default: most visitors are not one. -->
+      <div class="mt-4 text-sm">
+        <p v-if="viewer.isOwner" class="rounded-soft bg-accent-soft/40 px-3 py-2">
+          Siz bu joyning egasi sifatida tasdiqlangansiz. Şarhlarga javob yozişingiz mumkin.
+        </p>
+        <p v-else-if="viewer.claim === 'pending' || claim.sent" class="text-muted">
+          Egalik sörovingiz körib çiqilmoqda.
+        </p>
+        <template v-else>
+          <p v-if="viewer.claim === 'rejected' || viewer.claim === 'revoked'" class="mb-1 text-muted">
+            Egalik sörovingiz qabul qilinmadi. Boşqa maʼlumot bilan qayta yuborişingiz mumkin.
+          </p>
+          <button v-if="!claim.open" class="text-muted underline hover:text-accent" @click="claim.open = true">
+            Bu sizning biznesingizmi?
+          </button>
+          <p v-else-if="!viewer.signedIn" class="text-muted">
+            Egalik sörovi uçun avval
+            <NuxtLink to="/kirish" class="underline hover:text-accent">kiriş</NuxtLink> kerak.
+          </p>
+          <form v-else class="rounded-soft border border-line bg-surface p-4 space-y-3" @submit.prevent="sendClaim">
+            <div>
+              <label :for="`role-${slug}`" class="block text-muted mb-1">Lavozimingiz</label>
+              <input
+                :id="`role-${slug}`"
+                v-model="claim.role"
+                maxlength="40"
+                placeholder="Ega, menejer…"
+                class="w-full max-w-xs rounded-soft border border-line bg-canvas px-3 py-2"
+              >
+            </div>
+            <div>
+              <label :for="`proof-${slug}`" class="block text-muted mb-1">Qanday tasdiqlaymiz?</label>
+              <textarea
+                :id="`proof-${slug}`"
+                v-model="claim.proof"
+                rows="3"
+                maxlength="500"
+                placeholder="Telefon, Telegram yoki saytingiz — joy sahifasidagi maʼlumot bilan solişturamiz."
+                class="w-full rounded-soft border border-line bg-canvas px-3 py-2"
+              />
+              <p class="mt-1 text-xs text-muted">Bu maʼlumot boşqalarga körsatilmaydi.</p>
+            </div>
+            <p v-if="claim.error" class="text-accent">{{ claim.error }}</p>
+            <div class="flex gap-2">
+              <button
+                type="submit"
+                :disabled="claim.busy || claim.proof.trim().length < 5"
+                class="rounded-pill bg-accent px-4 py-2 font-medium text-accent-ink disabled:opacity-60"
+              >{{ claim.busy ? 'Yuborilyapti…' : 'Sörov yuboriş' }}</button>
+              <button type="button" class="rounded-pill border border-line px-4 py-2" @click="claim.open = false">
+                Bekor qiliş
+              </button>
+            </div>
+          </form>
+        </template>
+      </div>
+
       <!-- Write / edit. No account, no login wall: a star and a sentence
            is the whole cost of leaving an opinion. -->
       <div class="mt-5">
@@ -336,6 +493,10 @@ useHead(() => {
         </form>
       </div>
 
+      <p v-if="report.thanks" class="mt-4 rounded-soft bg-accent-soft/40 px-3 py-2 text-sm" role="status">
+        Rahmat! Şikoyatingiz körib çiqiladi.
+      </p>
+
       <!-- The reviews themselves -->
       <p v-if="pending || busy" class="mt-6 text-sm text-muted">Yuklanyapti…</p>
 
@@ -395,7 +556,86 @@ useHead(() => {
               <span aria-hidden="true">▼</span>
               <span class="tabular-nums">{{ r.down }}</span>
             </button>
+
+            <!-- Flagging. Not offered on your own review: that is what
+                 delete is for. -->
+            <span v-if="r.reported" class="ml-auto px-2.5 py-1 text-xs text-muted">Şikoyat yuborilgan</span>
+            <button
+              v-else-if="!r.mine"
+              class="ml-auto rounded-pill px-2.5 py-1 text-xs text-muted hover:text-accent"
+              @click="report.id === r.id ? (report.id = '') : startReport(r.id)"
+            >Şikoyat</button>
           </div>
+
+          <form
+            v-if="report.id === r.id"
+            class="mt-2 rounded-soft border border-line bg-surface p-3 space-y-3"
+            @submit.prevent="sendReport(r)"
+          >
+            <ChipChoice v-model="report.reason" :name="`report-${r.id}`" label="Nima uçun?" :options="REASONS" />
+            <input
+              v-model="report.note"
+              maxlength="300"
+              placeholder="Qöşimça (majburiy emas)"
+              class="w-full rounded-soft border border-line bg-canvas px-3 py-2 text-sm"
+            >
+            <p class="text-xs text-muted">
+              Şikoyat şarhni öçirmaydi — uni odam körib çiqadi.
+            </p>
+            <p v-if="report.error" class="text-sm text-accent">{{ report.error }}</p>
+            <div class="flex gap-2">
+              <button
+                type="submit"
+                :disabled="report.busy"
+                class="rounded-pill bg-accent px-4 py-1.5 text-sm font-medium text-accent-ink disabled:opacity-60"
+              >{{ report.busy ? 'Yuborilyapti…' : 'Yuboriş' }}</button>
+              <button type="button" class="rounded-pill border border-line px-4 py-1.5 text-sm" @click="report.id = ''">
+                Bekor qiliş
+              </button>
+            </div>
+          </form>
+
+          <!-- The owner's answer -->
+          <div v-if="r.reply" class="mt-3 border-l-2 border-accent pl-3">
+            <p class="text-xs text-muted">
+              <span class="font-medium text-ink">Egasi javobi</span>
+              <span v-if="r.reply.role"> · {{ r.reply.role }}</span>
+              · {{ when(r.reply.createdAt) }}
+              <span v-if="r.reply.editedAt">· tahrirlangan</span>
+            </p>
+            <p class="mt-1 text-sm leading-relaxed whitespace-pre-line">{{ r.reply.body }}</p>
+          </div>
+
+          <template v-if="viewer.isOwner">
+            <form v-if="reply.id === r.id" class="mt-3 space-y-2" @submit.prevent="sendReply">
+              <label :for="`reply-${r.id}`" class="sr-only">Javob matni</label>
+              <textarea
+                :id="`reply-${r.id}`"
+                v-model="reply.body"
+                rows="3"
+                maxlength="2000"
+                placeholder="Mijozga javobingiz…"
+                class="w-full rounded-soft border border-line bg-canvas px-3 py-2"
+              />
+              <p v-if="reply.error" class="text-sm text-accent">{{ reply.error }}</p>
+              <div class="flex gap-2">
+                <button
+                  type="submit"
+                  :disabled="reply.busy || reply.body.trim().length < 5"
+                  class="rounded-pill bg-accent px-4 py-1.5 text-sm font-medium text-accent-ink disabled:opacity-60"
+                >{{ reply.busy ? 'Saqlanyapti…' : 'Yuboriş' }}</button>
+                <button type="button" class="rounded-pill border border-line px-4 py-1.5 text-sm" @click="reply.id = ''">
+                  Bekor qiliş
+                </button>
+              </div>
+            </form>
+            <div v-else class="mt-2 flex gap-3 text-sm">
+              <button class="text-accent hover:underline" @click="startReply(r)">
+                {{ r.reply ? 'Javobni tahrirlaş' : 'Javob yoziş' }}
+              </button>
+              <button v-if="r.reply" class="text-muted hover:text-accent" @click="removeReply(r.id)">Öçiriş</button>
+            </div>
+          </template>
         </li>
       </ol>
 

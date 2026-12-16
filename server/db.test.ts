@@ -34,7 +34,7 @@ run('schema', () => {
     // account, but an anonymous review has no user row to cascade from —
     // which is the point of it, and would otherwise leave rows behind
     // between tests.
-    await sql`truncate users, login_tokens, reviews cascade`
+    await sql`truncate users, login_tokens, reviews, owner_claims cascade`
   })
 
   const addUser = async (email: string) => {
@@ -390,7 +390,7 @@ run('schema', () => {
 
     it('keeps the throttling columns it replaced them with', async () => {
       const rows = await sql<{ column_name: string }[]>`
-        select column_name from information_schema.columns
+        select distinct column_name from information_schema.columns
          where table_schema = current_schema()
            and column_name in ('submitter_key', 'request_key', 'writer_key')
       order by column_name`
@@ -476,6 +476,207 @@ run('schema', () => {
       const left = await sql<{ user_id: string }[]>`select user_id from reviews`
       expect(left).toHaveLength(1)
       expect(left[0]!.user_id).toBe(theirs)
+    })
+  })
+
+  describe('reporting a review', () => {
+    const report = (id: string, reporter: string, reason = 'spam', note: string | null = null) =>
+      sql`insert into review_reports (review_id, reporter, reason, note)
+          values (${id}, ${reporter}, ${reason}, ${note})`
+
+    it('allows one report per reader per review', async () => {
+      const [r] = await addGuest('author-1')
+      await report(r!.id, 'a:reader-1')
+      await expect(report(r!.id, 'a:reader-1', 'fake')).rejects.toThrow(/duplicate key|unique/i)
+      // A different reader is a different report.
+      await report(r!.id, 'a:reader-2')
+    })
+
+    it('does nothing the second time, which is what the handler relies on', async () => {
+      const [r] = await addGuest('author-1')
+      await report(r!.id, 'a:reader-1')
+      const again = await sql`
+        insert into review_reports (review_id, reporter, reason)
+        values (${r!.id}, 'a:reader-1', 'spam')
+        on conflict (review_id, reporter) do nothing
+        returning review_id`
+      expect(again).toHaveLength(0)
+    })
+
+    it('refuses a reason the interface does not offer, and a novel for a note', async () => {
+      const [r] = await addGuest('author-1')
+      await expect(report(r!.id, 'a:x', 'dislike')).rejects.toThrow(/check/i)
+      await expect(report(r!.id, 'a:x', 'spam', 'n'.repeat(301))).rejects.toThrow(/check/i)
+    })
+
+    it('goes with the review when it is deleted', async () => {
+      const [r] = await addGuest('author-1')
+      await report(r!.id, 'a:reader-1')
+      await sql`delete from reviews where id = ${r!.id}`
+      expect(await sql`select 1 from review_reports`).toHaveLength(0)
+    })
+
+    it('hiding from the queue takes the review down and closes its reports, both or neither', async () => {
+      const [r] = await addGuest('author-1')
+      await report(r!.id, 'a:reader-1')
+      await report(r!.id, 'a:reader-2', 'offensive')
+
+      // Verbatim from admin/moderate.post.ts.
+      const done = await sql.begin(async (tx) => {
+        await tx`update reviews set hidden_at = coalesce(hidden_at, now()) where id = ${r!.id}`
+        return tx`
+          update review_reports
+             set resolved_at = now(), resolution = 'hidden'
+           where review_id = ${r!.id} and resolved_at is null
+          returning reporter`
+      })
+      expect(done).toHaveLength(2)
+
+      const [rev] = await sql<{ hidden_at: Date | null }[]>`select hidden_at from reviews where id = ${r!.id}`
+      expect(rev!.hidden_at).not.toBeNull()
+      // And the review leaves the average, because the stats view skips hidden rows.
+      expect(await sql`select * from review_stats`).toHaveLength(0)
+      // Nothing left open.
+      expect(await sql`select 1 from review_reports where resolved_at is null`).toHaveLength(0)
+    })
+
+    it('dismissing closes the reports and leaves the review up', async () => {
+      const [r] = await addGuest('author-1')
+      await report(r!.id, 'a:reader-1')
+      await sql`update review_reports set resolved_at = now(), resolution = 'dismissed'
+                 where review_id = ${r!.id} and resolved_at is null`
+      const [rev] = await sql<{ hidden_at: Date | null }[]>`select hidden_at from reviews where id = ${r!.id}`
+      expect(rev!.hidden_at).toBeNull()
+    })
+  })
+
+  describe('owner claims', () => {
+    const claim = (user: string, slug = 'ali-baba', proof = '+998 90 123 45 67') =>
+      sql<{ id: string }[]>`
+        insert into owner_claims (business_slug, user_id, proof)
+        values (${slug}, ${user}, ${proof}) returning id`
+
+    it('allows one live claim per person per place', async () => {
+      const u = await addUser('o@b.uz')
+      await claim(u)
+      await expect(claim(u)).rejects.toThrow(/duplicate key|unique/i)
+      // Another place is fine.
+      await claim(u, 'osh-markazi')
+    })
+
+    it('lets two people claim the same place; a maintainer decides between them', async () => {
+      await claim(await addUser('o1@b.uz'))
+      await claim(await addUser('o2@b.uz'))
+    })
+
+    it('lets a rejected claimant try again with better proof', async () => {
+      const u = await addUser('o@b.uz')
+      const [c] = await claim(u)
+      await sql`update owner_claims set status = 'rejected' where id = ${c!.id}`
+      await claim(u, 'ali-baba', 'https://ali-baba.uz — my own site')
+    })
+
+    it('refuses proof too short to check', async () => {
+      await expect(claim(await addUser('o@b.uz'), 'ali-baba', 'hi')).rejects.toThrow(/check/i)
+    })
+
+    it('only moves along the allowed path, enforced in the UPDATE', async () => {
+      const u = await addUser('o@b.uz')
+      const [c] = await claim(u)
+
+      // Revoking something that was never approved matches nothing.
+      const early = await sql`
+        update owner_claims set status = 'revoked'
+         where id = ${c!.id} and status = 'approved' returning id`
+      expect(early).toHaveLength(0)
+
+      const ok = await sql`
+        update owner_claims set status = 'approved'
+         where id = ${c!.id} and status = 'pending' returning id`
+      expect(ok).toHaveLength(1)
+
+      // Two maintainers approving at once: the second one loses.
+      const twice = await sql`
+        update owner_claims set status = 'approved'
+         where id = ${c!.id} and status = 'pending' returning id`
+      expect(twice).toHaveLength(0)
+    })
+  })
+
+  describe('owner replies', () => {
+    const setup = async () => {
+      const owner = await addUser('owner@b.uz')
+      const [claim] = await sql<{ id: string }[]>`
+        insert into owner_claims (business_slug, user_id, role, proof, status)
+        values ('ali-baba', ${owner}, 'Ega', 'phone matches', 'approved') returning id`
+      const [rev] = await addGuest('author-1', 'ali-baba')
+      return { owner, claimId: claim!.id, reviewId: rev!.id }
+    }
+
+    const visible = (reviewId: string) => sql<{ body: string; role: string | null }[]>`
+      select rp.body, oc.role
+        from review_replies rp
+        join owner_claims oc
+          on oc.user_id = rp.user_id and oc.business_slug = 'ali-baba' and oc.status = 'approved'
+       where rp.review_id = ${reviewId} and rp.hidden_at is null`
+
+    it('is one per review, and writing again rewrites it', async () => {
+      const { owner, reviewId } = await setup()
+      const write = (body: string) => sql`
+        insert into review_replies (review_id, user_id, body)
+        values (${reviewId}, ${owner}, ${body})
+        on conflict (review_id) do update
+           set body = excluded.body, user_id = excluded.user_id, edited_at = now(),
+               hidden_at = review_replies.hidden_at`
+      await write('Rahmat, tuzatamiz!')
+      await write('Rahmat, bugun tuzatdik.')
+      const rows = await sql<{ body: string; edited_at: Date | null }[]>`select body, edited_at from review_replies`
+      expect(rows).toHaveLength(1)
+      expect(rows[0]!.body).toBe('Rahmat, bugun tuzatdik.')
+      expect(rows[0]!.edited_at).not.toBeNull()
+    })
+
+    it('shows while the claim is approved and goes silent when it is revoked', async () => {
+      const { owner, claimId, reviewId } = await setup()
+      await sql`insert into review_replies (review_id, user_id, body) values (${reviewId}, ${owner}, 'Javob matni')`
+      expect(await visible(reviewId)).toHaveLength(1)
+
+      await sql`update owner_claims set status = 'revoked' where id = ${claimId}`
+      expect(await visible(reviewId)).toHaveLength(0)
+      // Silenced, not destroyed: approving again would bring it back.
+      expect(await sql`select 1 from review_replies`).toHaveLength(1)
+    })
+
+    it('does not show for an owner of a different place', async () => {
+      const { reviewId } = await setup()
+      const other = await addUser('other@b.uz')
+      await sql`insert into owner_claims (business_slug, user_id, proof, status)
+                values ('osh-markazi', ${other}, 'phone matches', 'approved')`
+      await sql`insert into review_replies (review_id, user_id, body) values (${reviewId}, ${other}, 'Javob matni')`
+      // Same query the page runs, for the review's own business: no match.
+      expect(await visible(reviewId)).toHaveLength(0)
+    })
+
+    it('goes with the review, and with the account', async () => {
+      const { owner, reviewId } = await setup()
+      await sql`insert into review_replies (review_id, user_id, body) values (${reviewId}, ${owner}, 'Javob matni')`
+      await sql`delete from reviews where id = ${reviewId}`
+      expect(await sql`select 1 from review_replies`).toHaveLength(0)
+
+      const [rev] = await addGuest('author-2', 'ali-baba')
+      await sql`insert into review_replies (review_id, user_id, body) values (${rev!.id}, ${owner}, 'Javob matni')`
+      await sql`delete from users where id = ${owner}`
+      expect(await sql`select 1 from review_replies`).toHaveLength(0)
+    })
+
+    it('can only be deleted by its own author', async () => {
+      const { owner, reviewId } = await setup()
+      await sql`insert into review_replies (review_id, user_id, body) values (${reviewId}, ${owner}, 'Javob matni')`
+      const stranger = await addUser('x@b.uz')
+      const gone = await sql`delete from review_replies where review_id = ${reviewId} and user_id = ${stranger} returning review_id`
+      expect(gone).toHaveLength(0)
+      const mine = await sql`delete from review_replies where review_id = ${reviewId} and user_id = ${owner} returning review_id`
+      expect(mine).toHaveLength(1)
     })
   })
 })

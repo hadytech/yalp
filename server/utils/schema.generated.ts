@@ -358,7 +358,97 @@ alter table reviews add column if not exists writer_key text;
 
 create index if not exists reviews_author_idx on reviews (author_key, created_at desc);
 create index if not exists reviews_writer_idx on reviews (writer_key, created_at desc);
+
+-- ===================================================== reports and owners
+--
+-- Two things a directory of opinions needs once it has readers: a way to
+-- say "this review should not be here", and a way for the business being
+-- reviewed to answer. Both are additive.
+
+-- ---------------------------------------------------------------- reports
+--
+-- A reader flags a review. Nothing happens automatically: a flag is a
+-- request for a person to look, never a verdict. Auto-hiding at N flags
+-- would hand every competitor a button that deletes a rival's reviews,
+-- which is the abuse this table exists to *reduce*.
+--
+-- The reporter is the same single text value votes use, 'u:<uuid>' or
+-- 'a:<author key>', so no account is needed and nothing here is joined
+-- to a person. One report per reporter per review is the primary key.
+
+create table if not exists review_reports (
+  review_id   uuid not null references reviews (id) on delete cascade,
+  reporter    text not null,
+  reason      text not null check (reason in ('spam', 'offensive', 'fake', 'personal', 'other')),
+  note        text check (note is null or length(note) <= 300),
+  created_at  timestamptz not null default now(),
+  -- Today's network pseudonym, kept only to throttle. See lib/privacy.ts.
+  writer_key  text,
+  -- Null while open. 'hidden' = the review was taken down because of this;
+  -- 'dismissed' = a person looked and left it up.
+  resolved_at timestamptz,
+  resolution  text check (resolution is null or resolution in ('hidden', 'dismissed')),
+  primary key (review_id, reporter)
+);
+
+create index if not exists review_reports_open_idx
+  on review_reports (created_at) where resolved_at is null;
+create index if not exists review_reports_reporter_idx
+  on review_reports (reporter, created_at desc);
+create index if not exists review_reports_writer_idx
+  on review_reports (writer_key, created_at desc);
+
+-- ------------------------------------------------------------ owner claims
+--
+-- "This is my business." Requires an account (an owner who cannot be
+-- contacted cannot be verified), and is approved by a maintainer from the
+-- queue, who sees the proof the claimant gave and their address.
+--
+-- Not self-service on purpose: the page that lets anybody become the
+-- "owner" of a competitor and answer its reviews in the owner's voice is
+-- worse than no replies at all.
+
+create table if not exists owner_claims (
+  id             uuid primary key default gen_random_uuid(),
+  business_slug  text not null,
+  user_id        uuid not null references users (id) on delete cascade,
+  -- "Ega", "Menejer", ... — shown beside the reply.
+  role           text check (role is null or length(role) <= 40),
+  -- How a maintainer can check: a phone that matches the listing, a
+  -- Telegram handle, a link to the business's own page. Never shown.
+  proof          text not null check (length(btrim(proof)) between 5 and 500),
+  status         text not null default 'pending'
+                   check (status in ('pending', 'approved', 'rejected', 'revoked')),
+  created_at     timestamptz not null default now(),
+  decided_at     timestamptz,
+  decided_by     text,
+  decision_note  text
+);
+
+-- One live claim per person per place. A rejected or revoked one does not
+-- count, so a person can try again with better proof.
+create unique index if not exists owner_claims_live_uniq
+  on owner_claims (business_slug, user_id) where status in ('pending', 'approved');
+create index if not exists owner_claims_status_idx on owner_claims (status, created_at);
+
+-- ----------------------------------------------------------------- replies
+--
+-- One reply per review, from an approved owner of that business. Editing
+-- is an update. The reply is shown only while the author still holds an
+-- approved claim, so revoking a claim silences their replies at once
+-- without deleting anything.
+
+create table if not exists review_replies (
+  review_id   uuid primary key references reviews (id) on delete cascade,
+  user_id     uuid not null references users (id) on delete cascade,
+  body        text not null check (length(btrim(body)) between 5 and 2000),
+  created_at  timestamptz not null default now(),
+  edited_at   timestamptz,
+  hidden_at   timestamptz
+);
+
+create index if not exists review_replies_user_idx on review_replies (user_id);
 `
 
 /** SHA-256 of the SQL above, used to skip a migration that already ran. */
-export const SCHEMA_DIGEST = '9692664ae60a5c4b39caa22e061f7b7cacc3f4e36ebe7651e292d0fb8c1ca739'
+export const SCHEMA_DIGEST = 'e701a986a8bb06774b0c40a65fb71f8b6093223620d3ed5c39ca57c81bbce536'
