@@ -49,7 +49,7 @@ export default defineEventHandler(async (event) => {
   if (review.mine) {
     throw createError({
       statusCode: 403,
-      statusMessage: 'Öz şarhingizdan şikoyat qilib bölmaydi — öçirib tashlang',
+      statusMessage: 'Öz şarhingizdan şikoyat qilib bölmaydi — öçirib taşlang',
     })
   }
 
