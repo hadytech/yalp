@@ -57,6 +57,7 @@ watch([from, to], async () => {
 
 const swap = () => { const f = from.value; from.value = to.value; to.value = f }
 const m = (x: number) => Math.round(x / 10) * 10
+const hop = (o: Option) => m(o.walkChange)
 
 /** The selected option as a map: outline, the walk, and the ride. */
 const map = computed(() => {
@@ -131,14 +132,14 @@ useHead({
                     <span aria-hidden="true">{{ l.route.mode === 'subway' ? '🚇' : '🚌' }}</span>{{ l.route.ref }}
                   </span>
                 </template>
-                <span class="ms-auto text-xs text-muted">{{ o.legs.length > 1 ? t('yol.change') : t('yol.direct') }}</span>
+                <span class="ms-auto text-xs text-muted">{{ o.legs.length > 1 ? t('yol.transfer') : t('yol.direct') }}</span>
               </div>
 
               <ul v-if="i === chosen" class="mt-3 space-y-1.5 text-sm">
                 <li>🚶 {{ t('yol.walkIn', { m: m(o.walkIn), stop: o.legs[0]!.board.name }) }}</li>
                 <template v-for="(l, k) in o.legs" :key="k">
                   <li>{{ l.route.mode === 'subway' ? '🚇' : '🚌' }} {{ t('yol.ride', { ref: l.route.ref, n: l.rides, stop: l.alight.name }) }}</li>
-                  <li v-if="k < o.legs.length - 1" class="text-muted">🔁 {{ t('yol.changeWalk', { m: m(o.walkChange) }) }}</li>
+                  <li v-if="k < o.legs.length - 1" class="text-muted">🔁 {{ t('yol.transferWalk', { m: hop(o) }) }}</li>
                 </template>
                 <li>🚶 {{ t('yol.walkOut', { m: m(o.walkOut) }) }}</li>
               </ul>

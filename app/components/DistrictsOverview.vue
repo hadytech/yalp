@@ -27,6 +27,7 @@ const dots = computed(() => districts.value
   .map((d) => ({ slug: d.slug, name: d.name, lat: d.center!.lat, lng: d.center!.lng })))
 
 const nf = computed(() => new Intl.NumberFormat(locale.value === 'ar' ? 'ar' : locale.value === 'en' ? 'en' : 'uz'))
+const km2 = (n: number) => nf.value.format(n)
 const asOf = (iso?: string) => iso ?? ''
 
 useHead({
@@ -47,7 +48,7 @@ void inCity
     <h1 class="mb-1 text-xl font-bold">{{ t('districts.of', { city: cityInfo?.name ?? '' }) }}</h1>
     <p v-if="cityInfo?.population" class="mb-4 text-sm text-muted">
       {{ t('districts.cityTotal', { city: cityInfo.name }) }}:
-      <strong class="tabular-nums text-ink">{{ nf.format(cityInfo.population) }}</strong>
+      <strong class="tabular-nums text-ink">{{ km2(cityInfo.population) }}</strong>
       ({{ asOf(cityInfo.populationAsOf) }})
     </p>
 
@@ -64,10 +65,10 @@ void inCity
         <NuxtLink :to="`/tuman/${d.slug}`" class="flex items-baseline gap-3 py-3 hover:bg-raised/40">
           <span class="font-medium">{{ d.name }}</span>
           <span class="ms-auto text-sm tabular-nums text-muted">
-            <template v-if="d.population">{{ nf.format(d.population) }} <span class="text-xs">({{ d.populationYear }})</span></template>
+            <template v-if="d.population">{{ km2(d.population) }} <span class="text-xs">({{ d.populationYear }})</span></template>
             <template v-else>—</template>
           </span>
-          <span v-if="d.areaKm2" class="w-24 text-end text-sm tabular-nums text-muted">{{ t('districts.km2', { n: nf.format(d.areaKm2) }) }}</span>
+          <span v-if="d.areaKm2" class="w-24 text-end text-sm tabular-nums text-muted">{{ t('districts.km2', { n: km2(d.areaKm2) }) }}</span>
         </NuxtLink>
       </li>
     </ul>
