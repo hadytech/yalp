@@ -1,10 +1,10 @@
 <script setup lang="ts">
 import type { IndexedBusiness } from '../../lib/search'
 import { distanceMetres, formatDistance, inTashkent, type Point } from '../../lib/geo'
-import MiniSearch from 'minisearch'
 import { ALL_CITIES, byName, filterBrowsable, initialCity } from '../../lib/browse'
 
 const route = useRoute()
+const { t } = useI18n()
 const router = useRouter()
 const { load } = useSearchIndex()
 
@@ -26,7 +26,7 @@ const locateError = ref('')
 
 function locate() {
   if (!navigator.geolocation) {
-    locateError.value = 'Brauzeringiz joylaşuvni qöllab-quvvatlamaydi.'
+    locateError.value = t('find.noGeo')
     return
   }
   locating.value = true
@@ -38,7 +38,7 @@ function locate() {
       // Sorting a Tashkent directory by distance from another city is
       // just a slow alphabetical shuffle — say so instead.
       if (!inTashkent(p)) {
-        locateError.value = 'Siz Toşkentdan tapqaridasiz — masofa böyiça saralaş öçirildi.'
+        locateError.value = t('find.outside')
         return
       }
       here.value = p
@@ -46,8 +46,8 @@ function locate() {
     (err) => {
       locating.value = false
       locateError.value = err.code === err.PERMISSION_DENIED
-        ? 'Joylaşuvga ruxsat berilmadi.'
-        : 'Joylaşuvni aniqlab bölmadi.'
+        ? t('find.denied')
+        : t('find.noFix')
     },
     { enableHighAccuracy: false, timeout: 10_000, maximumAge: 300_000 },
   )
@@ -70,7 +70,7 @@ const city = ref(initialCity(
 /** City tabs for the filter row, ending with "everywhere". */
 const cityChips = computed(() => [
   ...(facets.value?.cities ?? []).map((x) => ({ slug: x.slug, name: x.name })),
-  { slug: ALL_CITIES, name: 'Hamma şaharlar' },
+  { slug: ALL_CITIES, name: t('find.allCities') },
 ])
 
 const districtOptions = computed(() =>
@@ -110,6 +110,9 @@ const PAGE = 60
 const limit = ref(PAGE)
 const visible = computed(() => shown.value.slice(0, limit.value))
 
+const countText = computed(() => t('find.count', { n: shown.value.length }))
+const moreText = computed(() => t('find.more', { n: shown.value.length - visible.value.length }))
+
 const markers = computed(() =>
   shown.value.map((r) => ({ lat: r.lat, lng: r.lng, name: r.name, slug: r.id })))
 
@@ -132,7 +135,7 @@ async function refresh() {
   // Capping at 50 first meant a filter could only narrow the best 50.
   matches.value = (term
     ? index.search(term)
-    : index.search(MiniSearch.wildcard)) as never
+    : index.search((await import('minisearch')).default.wildcard)) as never
   limit.value = PAGE
   loading.value = false
 }
@@ -162,16 +165,16 @@ useHead({
     <input
       v-model="q"
       type="search"
-      aria-label="Joy qidiriş"
+      :aria-label="t('find.aria')"
       autofocus
-      placeholder="Nom, tuman yoki turi…"
+      :placeholder="t('find.placeholder')"
       class="w-full rounded-soft border border-line px-4 py-3 bg-transparent mb-3"
     >
 
     <!-- Always here. These used to appear only after a search had already
          returned something, so there was no way to browse by city,
          district or category without first guessing a word to type. -->
-    <div class="flex flex-wrap gap-2 mb-3" role="group" aria-label="Şahar">
+    <div class="flex flex-wrap gap-2 mb-3" role="group" :aria-label="t('find.cityGroup')">
       <button
         v-for="c in cityChips"
         :key="c.slug"
@@ -186,19 +189,19 @@ useHead({
     <div class="flex flex-wrap gap-2 mb-3 text-sm">
       <select
         v-model="category"
-        aria-label="Turi böyiça tanlaş"
+        :aria-label="t('find.typeAria')"
         class="rounded-soft border border-line px-2 py-1 bg-transparent"
       >
-        <option value="">Hamma turlar</option>
+        <option value="">{{ t('find.allTypes') }}</option>
         <option v-for="c in facets?.categories" :key="c.slug" :value="c.slug">{{ c.name }}</option>
       </select>
 
       <select
         v-model="district"
-        aria-label="Tuman böyiça tanlaş"
+        :aria-label="t('find.districtAria')"
         class="rounded-soft border border-line px-2 py-1 bg-transparent"
       >
-        <option value="">Hamma tumanlar</option>
+        <option value="">{{ t('find.allDistricts') }}</option>
         <option v-for="d in districtOptions" :key="d.slug" :value="d.slug">{{ d.name }}</option>
       </select>
 
@@ -208,26 +211,26 @@ useHead({
         :class="here ? 'border-accent text-accent' : 'border-line opacity-80'"
         :disabled="locating"
         @click="here ? (here = null) : locate()"
-      >{{ locating ? 'Aniqlanmoqda…' : here ? '✓ Yaqinimdagi' : 'Yaqinimdagi' }}</button>
+      >{{ locating ? t('find.locating') : here ? t('find.nearMeOn') : t('find.nearMe') }}</button>
     </div>
 
     <p v-if="locateError" class="text-sm text-muted mb-3">{{ locateError }}</p>
 
     <!-- Nothing asked for yet: offer the obvious next step instead of a blank page. -->
     <div v-if="!hasIntent && !ready && !loading" class="py-6">
-      <p class="text-muted text-sm mb-3">Nom yozing, yoki şahar, tur va tumanni tanlang.</p>
+      <p class="text-muted text-sm mb-3">{{ t('find.prompt') }}</p>
       <button
         type="button"
         class="rounded-pill bg-accent px-5 py-2.5 font-medium text-accent-ink"
         @click="refresh"
-      >Hammasini köriş</button>
+      >{{ t('find.showAll') }}</button>
     </div>
 
-    <p v-else-if="loading && !ready" class="text-muted text-sm">Yuklanmoqda…</p>
+    <p v-else-if="loading && !ready" class="text-muted text-sm">{{ t('find.loading') }}</p>
 
     <template v-else-if="ready">
       <div class="flex items-center justify-between mb-3">
-        <p class="text-sm text-muted" aria-live="polite">{{ shown.length }} ta joy</p>
+        <p class="text-sm text-muted" aria-live="polite">{{ countText }}</p>
         <div v-if="shown.length" class="flex gap-1 text-sm">
           <button
             v-for="v in (['list', 'map'] as const)"
@@ -236,16 +239,16 @@ useHead({
             class="px-3 py-1 rounded-pill border"
             :class="view === v ? 'border-accent text-accent' : 'border-line text-muted'"
             @click="view = v"
-          >{{ v === 'list' ? 'Röyxat' : 'Xarita' }}</button>
+          >{{ v === 'list' ? t('find.list') : t('find.map') }}</button>
         </div>
       </div>
 
       <p v-if="!shown.length" class="text-muted text-sm">
         <template v-if="q.trim() && !matches.length">
-          Heç narsa topilmadi. Boşqaça yozib köring — istagan alifbo işlaydi.
+          {{ t('find.nothing') }}
         </template>
         <template v-else>
-          Tanlovga mos joy yöq. Şartlarni kengaytirib köring.
+          {{ t('find.noMatch') }}
         </template>
       </p>
 
@@ -275,7 +278,7 @@ useHead({
           type="button"
           class="mt-4 w-full rounded-soft border border-line px-4 py-3 text-accent hover:border-accent"
           @click="limit += PAGE"
-        >Yana körsatiş ({{ shown.length - visible.length }} ta qoldi)</button>
+        >{{ moreText }}</button>
       </template>
     </template>
   </div>

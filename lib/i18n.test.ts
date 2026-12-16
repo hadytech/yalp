@@ -1,6 +1,8 @@
 import { describe, it, expect } from 'vitest'
 import { messages, translate, fill, loadLocale, LOCALES, DIRECTION, isLocale } from './i18n'
-import { uz } from './i18n/uz'
+import { uz as uzCore } from './i18n/uz'
+import { uzMore } from './i18n/uz-more'
+const uz = { ...uzCore, ...uzMore }
 import { en } from './i18n/en'
 import { ar } from './i18n/ar'
 
@@ -75,5 +77,34 @@ describe('lazy loading', () => {
   })
   it('Uzbek needs no loading', async () => {
     await expect(loadLocale('uz')).resolves.toBeUndefined()
+  })
+})
+
+import { readFileSync } from 'node:fs'
+import { parse } from 'yaml'
+
+describe('names of categories, districts and cities', () => {
+  const load = (f: string) => parse(readFileSync(f, 'utf8')) as { slug: string; name: string; children?: { slug: string; name: string }[] }[]
+
+  it('the Uzbek names are exactly the ones in the data files, so they cannot drift', () => {
+    for (const c of load('data/categories.yaml')) {
+      expect(uz[`name.cat.${c.slug}` as keyof typeof uz], c.slug).toBe(c.name)
+      for (const ch of c.children ?? []) expect(uz[`name.cat.${c.slug}/${ch.slug}` as keyof typeof uz], `${c.slug}/${ch.slug}`).toBe(ch.name)
+    }
+    for (const c of load('data/cities.yaml')) expect(uz[`name.city.${c.slug}` as keyof typeof uz], c.slug).toBe(c.name)
+    for (const d of load('data/districts.yaml')) expect(uz[`name.district.${d.slug}` as keyof typeof uz], d.slug).toBe(d.name)
+  })
+
+  it('every category, city and district has an English and an Arabic name', () => {
+    const slugs = [
+      ...load('data/categories.yaml').flatMap((c) => [`cat.${c.slug}`, ...(c.children ?? []).map((ch) => `cat.${c.slug}/${ch.slug}`)]),
+      ...load('data/cities.yaml').map((c) => `city.${c.slug}`),
+      ...load('data/districts.yaml').map((d) => `district.${d.slug}`),
+    ]
+    for (const s of slugs) {
+      expect(en[`name.${s}` as keyof typeof en], `en ${s}`).toBeTruthy()
+      expect(DICT.ar[`name.${s}`], `ar ${s}`).toMatch(/[؀-ۿ]/)
+    }
+    expect(slugs.length).toBeGreaterThan(50)
   })
 })

@@ -1,0 +1,10 @@
+name: "Yangihayot metro bekati"
+category: "transport/metro"
+district: sergeli
+address: "Çilonzor liniyasi, Sergeli tumani, Toşkent"
+location:
+  lat: 41.21387
+  lng: 69.21379
+description: "Toşkent metropolitenining Çilonzor liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

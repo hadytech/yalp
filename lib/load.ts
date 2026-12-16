@@ -7,13 +7,25 @@ import { toAscii, toSlug, toSearchKey, toStandardLatin, findLegacySpellings } fr
 export const DATA_DIR = join(process.cwd(), 'data')
 
 export interface Category { slug: string; name: string; icon?: string; children: { slug: string; name: string }[] }
-export interface District { slug: string; name: string; city: string }
+export interface District {
+  slug: string
+  name: string
+  city: string
+  population?: number
+  populationYear?: number
+  areaKm2?: number
+  /** Only where there is no boundary to take a centre from. */
+  center?: { lat: number; lng: number }
+}
 export interface City {
   slug: string
   name: string
   bbox: { latMin: number; latMax: number; lngMin: number; lngMax: number }
   /** Where the weather and the sun are measured. */
   center: { lat: number; lng: number }
+  population?: number
+  populationAsOf?: string
+  areaKm2?: number
   default?: boolean
 }
 

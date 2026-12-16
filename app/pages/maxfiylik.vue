@@ -106,7 +106,7 @@ const REPO = 'https://github.com/hadytech/yalp'
 
     <section class="mt-8">
       <h2 class="font-semibold text-lg">Kuzatuv va uçinçi tomonlar</h2>
-      <ul class="mt-3 space-y-2 text-sm leading-relaxed text-muted list-disc pl-5">
+      <ul class="mt-3 space-y-2 text-sm leading-relaxed text-muted list-disc ps-5">
         <li>Reklama tarmoqlari yöq, kuzatuv pikselleri yöq.</li>
         <li>
           Sahifa yuklanganda boşqa saytdan heç narsa çaqirilmaydi: skript ham,

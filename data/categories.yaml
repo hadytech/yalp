@@ -86,3 +86,12 @@
       name: Maydon va boğlar
     - slug: manzara
       name: Manzarali joylar
+
+# Jamoat transporti. Metro bekatlari joy sifatida: xaritada körinadi, şahar
+# yöl xaritasida (/metro) va "qanday borış" bölimida ishlatiladi.
+- slug: transport
+  name: Transport
+  icon: "🚇"
+  children:
+    - slug: metro
+      name: Metro bekatlari

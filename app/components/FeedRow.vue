@@ -11,6 +11,7 @@ const props = defineProps<{
   business: {
     slug: string; name: string; address?: string
     categoryName: string; districtName: string; price?: number
+    category?: string; district?: string
     icon?: string
     /** Filename in public/logos/, from the business's own website. */
     logo?: string | null
@@ -18,6 +19,7 @@ const props = defineProps<{
 }>()
 
 const asset = useAssetUrl()
+const { t, name } = useI18n()
 const { get, load } = useRatings()
 const rating = computed(() => get(props.business.slug))
 
@@ -36,7 +38,7 @@ onMounted(load)
       <img
         v-if="business.logo"
         :src="asset(`logos/${business.logo}`)"
-        :alt="`${business.name} logotipi`"
+        :alt="t('biz.logo', { name: business.name })"
         width="44"
         height="44"
         loading="lazy"
@@ -53,13 +55,13 @@ onMounted(load)
       <div class="min-w-0 flex-1">
         <div class="flex flex-wrap items-baseline gap-x-1.5">
           <span class="font-semibold leading-snug">{{ business.name }}</span>
-          <span class="text-sm text-muted">· {{ business.districtName }}</span>
+          <span class="text-sm text-muted">· {{ name('district', business.district, business.districtName) }}</span>
           <span v-if="business.price" class="text-sm text-accent">
             · {{ '$'.repeat(business.price) }}
           </span>
         </div>
 
-        <p class="text-sm text-muted">{{ business.categoryName }}</p>
+        <p class="text-sm text-muted">{{ name('cat', business.category, business.categoryName) }}</p>
         <p v-if="business.address" class="mt-0.5 text-sm text-muted/80 truncate">
           {{ business.address }}
         </p>

@@ -15,6 +15,9 @@
   bbox: { latMin: 41.15, latMax: 41.45, lngMin: 69.10, lngMax: 69.55 }
   # Havo va quyoş şu nuqtada öljanadi.
   center: { lat: 41.2995, lng: 69.2401 }
+  # Shahar aholisi, 2026-yil 1-iyul (rasmiy statistika, Vikipediya orqali).
+  population: 3212200
+  populationAsOf: "2026-07-01"
   default: true
 
 - slug: xorazm
@@ -25,3 +28,7 @@
   bbox: { latMin: 40.90, latMax: 42.20, lngMin: 59.90, lngMax: 61.60 }
   # Urganç — viloyat markazi; havo va quyoş şu nuqtada öljanadi.
   center: { lat: 41.55, lng: 60.6333 }
+  # Viloyat aholisi, 2023-yil (Xorazm viloyat statistika boşqarmasi, Vikipediya orqali).
+  population: 1959300
+  populationAsOf: "2023"
+  areaKm2: 6050

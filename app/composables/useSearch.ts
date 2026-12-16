@@ -1,4 +1,4 @@
-import MiniSearch from 'minisearch'
+import type MiniSearch from 'minisearch'
 import { searchOptions, type IndexedBusiness } from '../../lib/search'
 
 let indexPromise: Promise<MiniSearch<IndexedBusiness>> | null = null
@@ -13,9 +13,11 @@ export function useSearchIndex() {
 
   function load() {
     if (!indexPromise) {
-      indexPromise = fetch(`${base}search-index.json`.replace(/\/+/g, '/'))
-        .then((r) => r.text())
-        .then((json) => MiniSearch.loadJSON<IndexedBusiness>(json, searchOptions))
+      // The library is fetched with the index, not with the page.
+      indexPromise = Promise.all([
+        fetch(`${base}search-index.json`.replace(/\/+/g, '/')).then((r) => r.text()),
+        import('minisearch'),
+      ]).then(([json, mod]) => mod.default.loadJSON<IndexedBusiness>(json, searchOptions))
     }
     return indexPromise
   }

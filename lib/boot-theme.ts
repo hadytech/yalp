@@ -24,6 +24,7 @@
  * ignored on purpose — it used to stick forever.
  */
 import { OVERRIDE_KEY } from './theme-key'
+import { LANG_KEY } from './locale'
 export { OVERRIDE_KEY }
 
 export const BOOT_SCRIPT = `(function(){try{
@@ -41,5 +42,6 @@ var m=new Date(N.getTime()+18e6).getUTCMonth(),
 se=m===11||m<2?'winter':m<5?'spring':m<8?'summer':'autumn',night=!day,v;
 try{v=JSON.parse(localStorage.getItem('${OVERRIDE_KEY}'))}catch(e){}
 if(v&&typeof v==='object'&&v.until>N.getTime()&&(v.t==='dark'||v.t==='light'))night=v.t==='dark';
-D.setAttribute('data-season',se);D.setAttribute('data-theme',night?'dark':'light')
+D.setAttribute('data-season',se);D.setAttribute('data-theme',night?'dark':'light');
+try{v=JSON.parse(localStorage.getItem('${LANG_KEY}'));if(v&&v.l==='ar'&&v.at+864e5>N.getTime()){D.setAttribute('lang','ar');D.setAttribute('dir','rtl')}else if(v&&v.l==='en'&&v.at+864e5>N.getTime())D.setAttribute('lang','en')}catch(e){}
 }catch(e){}})()`

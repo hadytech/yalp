@@ -1,0 +1,10 @@
+name: "Xalqlar Döstligi metro bekati"
+category: "transport/metro"
+district: shayxontohur
+address: "Çilonzor liniyasi, Şayxontohur tumani, Toşkent"
+location:
+  lat: 41.31209
+  lng: 69.24338
+description: "Toşkent metropolitenining Çilonzor liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

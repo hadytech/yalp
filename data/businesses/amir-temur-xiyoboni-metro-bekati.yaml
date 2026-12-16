@@ -1,0 +1,10 @@
+name: "Amir Temur xiyoboni metro bekati"
+category: "transport/metro"
+district: mirzo-ulugbek
+address: "Çilonzor liniyasi, Mirzo Uluğbek tumani, Toşkent"
+location:
+  lat: 41.31296
+  lng: 69.28402
+description: "Toşkent metropolitenining Çilonzor liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

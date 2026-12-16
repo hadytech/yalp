@@ -212,7 +212,7 @@ const boxId = useId()
       <li v-for="h in hits" :key="h.id">
         <button
           type="button"
-          class="flex w-full items-baseline gap-2 px-4 py-3 text-left text-sm hover:bg-raised"
+          class="flex w-full items-baseline gap-2 px-4 py-3 text-start text-sm hover:bg-raised"
           @click="choose(h)"
         >
           <span class="font-medium">{{ h.name }}</span>
@@ -272,7 +272,7 @@ const boxId = useId()
       <button
         type="button"
         :disabled="!ready || busy"
-        class="ml-auto rounded-pill bg-accent px-6 py-2.5 font-medium text-accent-ink
+        class="ms-auto rounded-pill bg-accent px-6 py-2.5 font-medium text-accent-ink
                disabled:opacity-50"
         @click="post"
       >{{ busy ? 'Joylanyapti…' : 'Joylaş' }}</button>

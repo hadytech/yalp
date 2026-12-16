@@ -6,39 +6,75 @@
 - slug: bektemir
   name: Bektemir
   city: toshkent
+  population: 31400
+  populationYear: 2021
+  areaKm2: 35.7
 - slug: chilonzor
   name: Çilonzor
   city: toshkent
+  population: 260700
+  populationYear: 2021
+  areaKm2: 30.4
 - slug: mirobod
   name: Mirobod
   city: toshkent
+  population: 142800
+  populationYear: 2021
+  areaKm2: 16.8
 - slug: mirzo-ulugbek
   name: Mirzo Uluğbek
   city: toshkent
+  population: 285000
+  populationYear: 2021
+  areaKm2: 38.8
 - slug: olmazor
   name: Olmazor
   city: toshkent
+  population: 377100
+  populationYear: 2021
+  areaKm2: 33.8
 - slug: sergeli
   name: Sergeli
   city: toshkent
+  population: 105700
+  populationYear: 2021
+  areaKm2: 51.6
 - slug: shayxontohur
   name: Şayxontohur
   city: toshkent
+  population: 348300
+  populationYear: 2021
+  areaKm2: 27
 - slug: uchtepa
   name: Uçtepa
   city: toshkent
+  population: 278200
+  populationYear: 2021
+  areaKm2: 28.2
 - slug: yakkasaroy
   name: Yakkasaroy
   city: toshkent
+  population: 121600
+  populationYear: 2021
+  areaKm2: 14.1
 - slug: yangihayot
   name: Yangihayot
   city: toshkent
+  population: 132800
+  populationYear: 2021
+  areaKm2: 42.3
 - slug: yashnobod
   name: Yaşnobod
   city: toshkent
+  population: 258800
+  populationYear: 2021
+  areaKm2: 78.4
 - slug: yunusobod
   name: Yunusobod
   city: toshkent
+  population: 352000
+  populationYear: 2021
+  areaKm2: 41.4
 
 # ---------------------------------------------------------------- Xorazm
 #
@@ -52,39 +88,76 @@
 - slug: urganch-shahri
   name: Urganç şahri
   city: xorazm
+  population: 145000
+  populationYear: 2021
+  areaKm2: 36.8
 - slug: xiva-shahri
   name: Xiva şahri
   city: xorazm
+  center: { lat: 41.3786, lng: 60.36 }
+  population: 115000
+  populationYear: 2021
 - slug: bogot
   name: Boğot
   city: xorazm
+  population: 200000
+  populationYear: 2024
+  areaKm2: 443.6
 - slug: gurlan
   name: Gurlan
   city: xorazm
+  population: 149500
+  populationYear: 2021
+  areaKm2: 439
 - slug: hazorasp
   name: Hazorasp
   city: xorazm
+  population: 196900
+  populationYear: 2021
+  areaKm2: 388.9
 - slug: qoshkopir
   name: Qöşköpir
   city: xorazm
+  population: 173700
+  populationYear: 2021
+  areaKm2: 546.7
 - slug: shovot
   name: Şovot
   city: xorazm
+  population: 171700
+  populationYear: 2021
+  areaKm2: 445.4
 - slug: tuproqqala
   name: Tuproqqalʼa
   city: xorazm
+  areaKm2: 122.5
 - slug: urganch
   name: Urganç tumani
   city: xorazm
+  population: 201200
+  populationYear: 2021
+  areaKm2: 474.7
 - slug: xonqa
   name: Xonqa
   city: xorazm
+  population: 188300
+  populationYear: 2021
+  areaKm2: 418.7
 - slug: xiva
   name: Xiva tumani
   city: xorazm
+  population: 147400
+  populationYear: 2021
+  areaKm2: 464.4
 - slug: yangiariq
   name: Yangiariq
   city: xorazm
+  population: 117200
+  populationYear: 2021
+  areaKm2: 413
 - slug: yangibozor
   name: Yangibozor
   city: xorazm
+  population: 88000
+  populationYear: 2021
+  areaKm2: 340.4

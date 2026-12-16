@@ -1,0 +1,10 @@
+name: "Çoştepa metro bekati"
+category: "transport/metro"
+district: yangihayot
+address: "Çilonzor liniyasi, Yangihayot tumani, Toşkent"
+location:
+  lat: 41.23858
+  lng: 69.19586
+description: "Toşkent metropolitenining Çilonzor liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

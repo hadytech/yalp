@@ -1,0 +1,10 @@
+name: "Tolarik metro bekati"
+category: "transport/metro"
+district: sergeli
+address: "Halqa liniyasi, Sergeli tumani, Toşkent"
+location:
+  lat: 41.24447
+  lng: 69.28556
+description: "Toşkent metropolitenining Halqa liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

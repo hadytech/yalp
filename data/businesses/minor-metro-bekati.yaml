@@ -1,0 +1,10 @@
+name: "Minor metro bekati"
+category: "transport/metro"
+district: yunusobod
+address: "Yunusobod liniyasi, Yunusobod tumani, Toşkent"
+location:
+  lat: 41.32639
+  lng: 69.28336
+description: "Toşkent metropolitenining Yunusobod liniyasidagi bekat."
+status: published
+note: "generated: metro. Manba: OpenStreetMap (ODbL), marşrut munosabatlari; npm run metro bilan qayta yaratiladi. Iş vaqti tekşirilmagan."

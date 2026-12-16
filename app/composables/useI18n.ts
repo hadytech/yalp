@@ -1,4 +1,4 @@
-import { translate, loadLocale, DIRECTION, LANG_TAG, type Locale, type Params } from '../../lib/i18n'
+import { translate, loadLocale, loadExtras, messages, DIRECTION, LANG_TAG, type Locale, type Params } from '../../lib/i18n'
 
 /**
  * The page's language.
@@ -22,11 +22,29 @@ export function useI18n() {
     loaded.value = [...loaded.value, l]
   }
 
+  /** For pages that use the less common Uzbek text (trip planner, metro map). */
+  async function ensureExtras() {
+    await loadExtras()
+    loaded.value = [...loaded.value]
+  }
+
   const t = (key: string, params?: Params) => {
     void loaded.value
     return translate(locale.value, key, params)
   }
   const dir = computed(() => DIRECTION[locale.value])
 
-  return { locale, t, ensure, dir, lang: computed(() => LANG_TAG[locale.value]) }
+  /**
+   * The name of a category, district or city in the visitor's language.
+   * Uzbek is the data itself, so it is returned as is; for the others the
+   * dictionary is consulted and the data's own name is the fallback, never
+   * a blank.
+   */
+  const name = (kind: 'cat' | 'district' | 'city', slug: string | undefined, fallback: string) => {
+    void loaded.value
+    if (!slug || locale.value === 'uz') return fallback
+    return messages[locale.value]?.[`name.${kind}.${slug}`] ?? fallback
+  }
+
+  return { locale, t, name, ensure, ensureExtras, dir, lang: computed(() => LANG_TAG[locale.value]) }
 }
