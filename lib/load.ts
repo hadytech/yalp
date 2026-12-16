@@ -12,6 +12,8 @@ export interface City {
   slug: string
   name: string
   bbox: { latMin: number; latMax: number; lngMin: number; lngMax: number }
+  /** Where the weather and the sun are measured. */
+  center: { lat: number; lng: number }
   default?: boolean
 }
 

@@ -13,6 +13,8 @@
   name: Toşkent
   # Toşkent şahri.
   bbox: { latMin: 41.15, latMax: 41.45, lngMin: 69.10, lngMax: 69.55 }
+  # Havo va quyoş şu nuqtada öljanadi.
+  center: { lat: 41.2995, lng: 69.2401 }
   default: true
 
 - slug: xorazm
@@ -21,3 +23,5 @@
   # Gurlan ~41.85/60.38, Hazorasp ~41.32/61.07 — quti şularni va
   # atrofini qamraydi.
   bbox: { latMin: 40.90, latMax: 42.20, lngMin: 59.90, lngMax: 61.60 }
+  # Urganç — viloyat markazi; havo va quyoş şu nuqtada öljanadi.
+  center: { lat: 41.55, lng: 60.6333 }
