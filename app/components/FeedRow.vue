@@ -12,9 +12,12 @@ const props = defineProps<{
     slug: string; name: string; address?: string
     categoryName: string; districtName: string; price?: number
     icon?: string
+    /** Filename in public/logos/, from the business's own website. */
+    logo?: string | null
   }
 }>()
 
+const asset = useAssetUrl()
 const { get, load } = useRatings()
 const rating = computed(() => get(props.business.slug))
 
@@ -27,7 +30,21 @@ onMounted(load)
     <NuxtLink :to="`/b/${business.slug}`" class="flex gap-3 px-4 py-3">
       <!-- Stands in for an avatar. A category is the most honest thing
            a listing with no photo can show. -->
+      <!-- Their own mark, when we have it. On a light tile in both themes:
+           logos are drawn for white backgrounds, and a transparent one on
+           a dark card can simply disappear. -->
+      <img
+        v-if="business.logo"
+        :src="asset(`logos/${business.logo}`)"
+        :alt="`${business.name} logotipi`"
+        width="44"
+        height="44"
+        loading="lazy"
+        decoding="async"
+        class="mt-0.5 h-11 w-11 shrink-0 rounded-soft border border-line bg-white object-contain p-1"
+      >
       <span
+        v-else
         class="mt-0.5 grid h-11 w-11 shrink-0 place-items-center rounded-pill
                bg-accent-soft text-lg"
         aria-hidden="true"

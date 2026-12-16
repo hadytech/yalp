@@ -4,5 +4,8 @@ district: chilonzor
 address: "Bunyodkor şoh köçasi 156A, Toşkent"
 description: "Özbekistondagi eng katta ulgurji bozor — 167 000 kv.m maydonda 3000 ga yaqin dökon va rasta."
 phones: ["+998 78 150 09 90"]
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+location:
+  lat: 41.24159
+  lng: 69.16458
+status: published
+note: "Koordinata: OpenStreetMap way/134214389 (Abu-Saxiy chinni bozor); Bunyodkor köçasi bo'yiça qidiruv ~340 m ichida. Iş vaqti tekşirilmagan."

@@ -33,7 +33,8 @@
     "smoke:reviews": "node scripts/smoke-reviews.mjs",
     "schema": "tsx scripts/build-schema.ts",
     "check:uzbek": "tsx scripts/check-uzbek.ts",
-    "catalog": "tsx scripts/build-catalog.ts"
+    "catalog": "tsx scripts/build-catalog.ts",
+    "logos": "tsx scripts/logos.ts"
   },
   "dependencies": {
     "@protomaps/basemaps": "^5.7.2",

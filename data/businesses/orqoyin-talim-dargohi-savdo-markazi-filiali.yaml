@@ -1,0 +1,24 @@
+name: "Orqoyin Taʼlim Dargohi — Savdo Markazi Filiali"
+city: xorazm
+category: "talim/oquv-markaz"
+district: urganch-shahri
+address: "Urganç Siti Mall, Urganç"
+location:
+  lat: 41.55302
+  lng: 60.62365
+description: "Orqoyin akademiyasining ikkinçi filiali (Urganç Siti Mall)."
+phones: ["+998 77 623 25 50", "+998 77 024 25 50"]
+telegram: "@orqoyinTM"
+instagram: "orqoyinTM"
+website: "https://orqoyin.uz"
+logo: orqoyin-talim-dargohi-savdo-markazi-filiali.webp
+hours:
+  mon: ["09:00", "21:00"]
+  tue: ["09:00", "21:00"]
+  wed: ["09:00", "21:00"]
+  thu: ["09:00", "21:00"]
+  fri: ["09:00", "21:00"]
+  sat: ["09:00", "21:00"]
+  sun: ["09:00", "21:00"]
+status: published
+note: "Manba: orqoyin.uz (har kuni 9–21, telefon, ijtimoiy tarmoqlar) va Google Maps \"Urgench city mall\" nuqtasi. Ikki telefon raqami ikkala filial uçun umumiy."

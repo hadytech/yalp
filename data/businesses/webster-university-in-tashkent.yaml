@@ -4,5 +4,9 @@ district: shayxontohur
 address: "Alişer Navoiy köçasi 13, Toşkent"
 phones: ["+998 71 241 33 00"]
 website: "https://webster.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+logo: webster-university-in-tashkent.webp
+location:
+  lat: 41.32005
+  lng: 69.26160
+status: published
+note: "Koordinata: OpenStreetMap, aniq nom bo'yiça. Iş vaqti tekşirilmagan."

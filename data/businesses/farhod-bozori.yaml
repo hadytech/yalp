@@ -1,6 +1,10 @@
 name: "Farhod Bozori"
 category: "savdo/bozor"
+district: uchtepa
 address: "Farhod köçasi, Toşkent"
 description: "Şaharning janubidagi eng yirik bozorlardan biri, uç qismga bölingan; uçinçi qismi ulgurji savdo uçun."
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring); tuman manbalarda ziddiyatli — Çilonzor ham, Uçtepa ham körsatiladi."
+location:
+  lat: 41.28599
+  lng: 69.18506
+status: published
+note: "Koordinata: OpenStreetMap, aniq nom bo'yiça; Farhod köçasi 366 m ichida. tuman manbalarda ziddiyatli — Çilonzor ham, Uçtepa ham körsatiladi. Iş vaqti tekşirilmagan."

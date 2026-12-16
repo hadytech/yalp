@@ -12,5 +12,8 @@ hours:
   fri: ["08:30", "18:00"]
   sat: ["08:30", "18:00"]
   sun: closed
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+location:
+  lat: 41.34071
+  lng: 69.28784
+status: published
+note: "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan."

@@ -102,6 +102,15 @@ export const businessSchema = z.object({
   telegram: z.string().regex(/^@[A-Za-z0-9_]{4,32}$/).optional(),
   instagram: z.string().regex(/^[A-Za-z0-9_.]{1,30}$/).optional(),
   website: z.string().url().optional(),
+  /**
+   * The place's own mark, as a filename inside public/logos/.
+   *
+   * Fetched from the business's website by `npm run logos` and served from
+   * here rather than hot-linked: a third-party image on every card would
+   * tell that site who is browsing this directory, and would break the day
+   * they move it. Square, 128px, WebP, a few KB.
+   */
+  logo: z.string().regex(/^[a-z0-9-]+\.(webp|png)$/, 'logo fayl nomi: slug.webp').optional(),
   /** 1 = arzon, 4 = qimmat. */
   price: z.number().int().min(1).max(4).optional(),
   hours: hours.optional(),

@@ -4,5 +4,8 @@ district: yashnobod
 address: "Temur Malik köçasi 146, Toşkent"
 phones: ["+998 71 200 20 60"]
 website: "https://teamuni.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+location:
+  lat: 41.30904
+  lng: 69.34436
+status: published
+note: "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan."

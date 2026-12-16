@@ -4,5 +4,8 @@ district: yunusobod
 address: "Boğişamol köçasi 223, Toşkent"
 phones: ["+998 71 262 34 22"]
 website: "https://tashpmi.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+location:
+  lat: 41.35461
+  lng: 69.33185
+status: published
+note: "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan."

@@ -158,6 +158,9 @@ export function loadBusinesses(): { businesses: Business[]; issues: Issue[] } {
         issues.push({ file: rel, message: `rasm topilmadi: public/photos/${p.file}`, level: 'error' })
       }
     }
+    if (b.logo && !existsSync(join(process.cwd(), 'public', 'logos', b.logo))) {
+      issues.push({ file: rel, message: `logo topilmadi: public/logos/${b.logo}`, level: 'error' })
+    }
     const legacy = findLegacySpellings(b.name)
     if (legacy.length) {
       issues.push({

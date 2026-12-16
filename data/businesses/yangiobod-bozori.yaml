@@ -1,6 +1,10 @@
 name: "Yangiobod Bozori"
 category: "savdo/bozor"
+district: yashnobod
 address: "Quyi Talarik köçasi 1, Toşkent"
 description: "Faqat şanba va yakşanba işlaydigan eski buyumlar bozori (\"Tezikovka\"). Katta ombor majmuasida joylaşgan."
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring); tuman aniqlanmagan (manbalarda eski \"Hamza\" nomi uçraydi); iş vaqti — faqat dam oliş kunlari, aniq soatlar topilmadi."
+location:
+  lat: 41.29134
+  lng: 69.35876
+status: published
+note: "Koordinata: OpenStreetMap, aniq nom bo'yiça. Tuman OpenStreetMap chegarasi böyiça (manbalarda eski \"Hamza\" nomi uçraydi); iş vaqti — faqat dam oliş kunlari, aniq soatlar topilmadi. Iş vaqti tekşirilmagan."

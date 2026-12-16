@@ -4,5 +4,9 @@ district: olmazor
 address: "Universitet köçasi 2, Toşkent"
 phones: ["+998 71 207 44 45"]
 website: "https://tdtu.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+logo: toshkent-davlat-texnika-universiteti.webp
+location:
+  lat: 41.35325
+  lng: 69.20516
+status: published
+note: "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan."

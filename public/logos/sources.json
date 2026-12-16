@@ -1,0 +1,82 @@
+{
+  "abu-rayhon-beruniy-nomidagi-urganch-davlat-universiteti": {
+    "website": "https://urdu.uz/",
+    "icon": "https://urdu.uz/martxa/martxa/assets/images/logoursu.png",
+    "kind": "page logo"
+  },
+  "akfa-university": {
+    "website": "https://centralasian.uz",
+    "icon": "https://static.tildacdn.net/tild6461-3035-4331-a235-613030386137/152.png",
+    "kind": "apple-touch-icon"
+  },
+  "inha-university-in-tashkent": {
+    "website": "https://inha.uz",
+    "icon": "https://inha.uz/wp-content/uploads/2021/01/cropped-icon-blue-min-180x180.png",
+    "kind": "apple-touch-icon"
+  },
+  "orqoyin-talim-dargohi": {
+    "website": "https://orqoyin.uz",
+    "icon": "https://www.orqoyin.uz/favicon.svg?v=20260718",
+    "kind": "svg icon"
+  },
+  "orqoyin-talim-dargohi-savdo-markazi-filiali": {
+    "website": "https://orqoyin.uz",
+    "icon": "https://www.orqoyin.uz/favicon.svg?v=20260718",
+    "kind": "svg icon"
+  },
+  "ozbekiston-davlat-jahon-tillari-universiteti": {
+    "website": "https://uzswlu.uz",
+    "icon": "https://uzswlu.uz/backend/web/uploads/16976310475940.png",
+    "kind": "page logo"
+  },
+  "ozbekiston-milliy-universiteti": {
+    "website": "https://nuu.uz",
+    "icon": "https://nuu.uz/wp-content/themes/nuunew/assets/imgs/NUU%20LOGO%204.svg",
+    "kind": "page logo"
+  },
+  "toshkent-davlat-sharqshunoslik-universiteti": {
+    "website": "https://tsuos.uz",
+    "icon": "https://tsuos.uz/wp-content/uploads/2020/07/cropped-logo-180x180.png",
+    "kind": "apple-touch-icon"
+  },
+  "toshkent-davlat-texnika-universiteti": {
+    "website": "https://tdtu.uz",
+    "icon": "https://tdtu.uz/logo.png",
+    "kind": "png icon"
+  },
+  "toshkent-davlat-transport-universiteti": {
+    "website": "https://tstu.uz",
+    "icon": "https://tstu.uz/img/logo.png",
+    "kind": "apple-touch-icon"
+  },
+  "toshkent-davlat-yuridik-universiteti": {
+    "website": "https://tsul.uz",
+    "icon": "https://tsul.uz/front_assets/assets/img/logo_university/_Sign%20logo_EN_primary.png",
+    "kind": "page logo"
+  },
+  "toshkent-kimyo-texnologiya-instituti": {
+    "website": "https://tkti.uz",
+    "icon": "https://tkti.uz/assets/logo-Bj_3mMDH.png",
+    "kind": "png icon"
+  },
+  "urganch-davlat-pedagogika-instituti": {
+    "website": "https://www.urspi.uz/",
+    "icon": "https://www.urspi.uz/apple-touch-icon.png",
+    "kind": "default apple-touch-icon"
+  },
+  "urganch-davlat-tibbiyot-instituti": {
+    "website": "https://urdti.uz/",
+    "icon": "https://urdti.uz/wp-content/uploads/2026/01/cropped-UrDTI_Logo_bad-180x180.png",
+    "kind": "apple-touch-icon"
+  },
+  "urganch-ranch-texnologiya-universiteti": {
+    "website": "https://www.utu-ranch.uz/",
+    "icon": "https://www.utu-ranch.uz/ranch.png",
+    "kind": "apple-touch-icon"
+  },
+  "webster-university-in-tashkent": {
+    "website": "https://webster.uz",
+    "icon": "https://templates2020.webster.edu/_resources/images/favicons/apple-icon-180x180.png",
+    "kind": "apple-touch-icon"
+  }
+}

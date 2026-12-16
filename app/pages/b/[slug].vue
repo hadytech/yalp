@@ -51,6 +51,7 @@ const jsonLd = computed(() => ({
   },
   ...(b.value!.phones?.length ? { telephone: b.value!.phones[0] } : {}),
   ...(b.value!.website ? { url: b.value!.website } : {}),
+  ...(b.value!.logo ? { logo: `${config.public.siteUrl}/logos/${b.value!.logo}` } : {}),
   // One specification per range. A day with a break produces two, which
   // is exactly how schema.org expects it to be said.
   openingHoursSpecification: Object.entries(b.value!.hours ?? {})
@@ -149,7 +150,17 @@ useHead({
       </template>
     </nav>
 
-    <h1 class="text-2xl font-bold">{{ b.name }}</h1>
+    <div class="flex items-center gap-3">
+      <img
+        v-if="b.logo"
+        :src="asset(`logos/${b.logo}`)"
+        :alt="`${b.name} logotipi`"
+        width="56"
+        height="56"
+        class="h-14 w-14 shrink-0 rounded-soft border border-line bg-white object-contain p-1.5"
+      >
+      <h1 class="text-2xl font-bold">{{ b.name }}</h1>
+    </div>
 
     <!-- Visible, indexed, and genuinely useful: the spelling people know. -->
     <p v-if="b.nameAscii !== b.name" class="text-sm text-muted mt-1">

@@ -4,5 +4,8 @@ district: mirobod
 address: "Nukus köçasi, Toşkent"
 description: "XIX asr örtalarida harbiy gospital yonida paydo bölgan bozor. Katta soyabon ostida — meva-sabzavot, ziravor va mahalliy mahsulotlar."
 phones: ["+998 90 132 10 35"]
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring); iş vaqti bitta manbadan: har kuni 07:00–20:00 — tasdiqlang."
+location:
+  lat: 41.29105
+  lng: 69.27501
+status: published
+note: "Koordinata: OpenStreetMap, aniq nom bo'yiça. iş vaqti bitta manbadan: har kuni 07:00–20:00 — tasdiqlang. Iş vaqti tekşirilmagan."

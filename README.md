@@ -301,6 +301,35 @@ purely for link previews: Telegram and most other scrapers cannot decode
 AVIF, and an `og:image` they cannot read produces a preview card with no
 picture — which matters, because Telegram is where most sharing happens.
 
+## Logos
+
+```bash
+npm run logos                # every listing with a website and no logo yet
+npm run logos -- --force     # refetch all
+npm run logos -- some-slug   # just this one
+```
+
+A listing with a `website` can carry a `logo`, shown beside its name on
+cards and at the top of its page. The script takes the icon a site
+publishes for that purpose — an apple-touch-icon first, then an SVG or
+the largest PNG icon, then the site's own header logo if it is roughly
+square — and writes a 128px WebP to `public/logos/`. Not `og:image`: that
+is a banner, and a banner squeezed into a 44px square is a smudge.
+
+- **Self-hosted, never hot-linked.** A third-party image on every card
+  would tell that site who browses this directory, and would break the
+  day they move it.
+- **Where each came from** is in `public/logos/sources.json`, so a logo
+  can be traced and taken down. They are the businesses' own marks, shown
+  to identify them; if one wants theirs removed, remove the `logo:` line
+  and the file.
+- **Fails safe.** No usable icon, a blank one (white on transparent) or a
+  16px favicon blown up to 44px means no logo — the category icon stays.
+- **Automatic is not the same as right.** A site's header image can be a
+  partner's seal or a social-media icon. Look at the result, and add a
+  slug to `REJECTED` in `scripts/logos.ts` if one is wrong, so the next
+  run does not bring it back.
+
 ## Near me
 
 The search page can sort by distance. Geolocation is requested only on an

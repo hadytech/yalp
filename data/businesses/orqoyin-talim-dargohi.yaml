@@ -1,0 +1,24 @@
+name: "Orqoyin Taʼlim Dargohi"
+city: xorazm
+category: "talim/oquv-markaz"
+district: urganch
+address: "Göybu, Urganç tumani, Xorazm viloyati"
+location:
+  lat: 41.51495
+  lng: 60.60959
+description: "Urganç şahridagi kiberxavfsizlik, ingliz va arab tili akademiyasi. Asosiy filial: markaziy kompyuter laboratoriyasi (6 ta Mac mini) va CTF xonasi."
+phones: ["+998 77 623 25 50", "+998 77 024 25 50"]
+telegram: "@orqoyinTM"
+instagram: "orqoyinTM"
+website: "https://orqoyin.uz"
+logo: orqoyin-talim-dargohi.webp
+hours:
+  mon: ["09:00", "21:00"]
+  tue: ["09:00", "21:00"]
+  wed: ["09:00", "21:00"]
+  thu: ["09:00", "21:00"]
+  fri: ["09:00", "21:00"]
+  sat: ["09:00", "21:00"]
+  sun: ["09:00", "21:00"]
+status: published
+note: "Manba: orqoyin.uz (har kuni 9–21, telefon, ijtimoiy tarmoqlar) va Google Maps \"Orqoyin taʼlim\" nuqtasi. Ikki telefon raqami ikkala filial uçun umumiy."

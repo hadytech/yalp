@@ -1,0 +1,11 @@
+name: "Maʼmun Universiteti"
+city: xorazm
+category: "talim/universitet"
+district: xiva-shahri
+address: "Bol-xovuz köçasi 2, Xiva"
+location:
+  lat: 41.36810
+  lng: 60.33920
+description: "Xivadagi Maʼmun universitetining asosiy binosi."
+status: published
+note: "Manba: OpenStreetMap way/1503509670. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan."

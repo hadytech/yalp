@@ -1,0 +1,11 @@
+name: "Al-Khwarizmi University"
+city: xorazm
+category: "talim/universitet"
+district: urganch-shahri
+address: "Abduğozi Bahodirhon köçasi 195, Urganç"
+location:
+  lat: 41.56040
+  lng: 60.62710
+description: "Urganç şahridagi universitet."
+status: published
+note: "Manba: OpenStreetMap node/13629332610. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). OpenStreetMap faqat \"university\" deb belgilagan; maʼlumotni tekşiring. Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan."
