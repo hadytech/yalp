@@ -38,6 +38,56 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Abu Rayhon Beruniy Nomidagi Urganç Davlat Universiteti",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Hamid Olimjon köçasi 14, Urganç",
+      "location": {
+        "lat": 41.5563,
+        "lng": 60.6066
+      },
+      "description": "Xorazm viloyatining yetakçi oliy taʼlim muassasasi.",
+      "phones": [
+        "+998 62 224 67 00"
+      ],
+      "website": "https://urdu.uz/",
+      "logo": "abu-rayhon-beruniy-nomidagi-urganch-davlat-universiteti.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap way/458331866. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "abu-rayhon-beruniy-nomidagi-urganch-davlat-universiteti",
+      "nameStandard": "Abu Rayhon Beruniy Nomidagi Urganch Davlat Universiteti",
+      "nameAscii": "Abu Rayhon Beruniy Nomidagi Urganch Davlat Universiteti",
+      "searchKey": "abu rayhon beruniy nomidagi urganch davlat universiteti hamid olimjon kochasi 14 urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Abu Sahiy Bozori",
+      "city": "toshkent",
+      "category": "savdo/bozor",
+      "district": "chilonzor",
+      "address": "Bunyodkor şoh köçasi 156A, Toşkent",
+      "location": {
+        "lat": 41.24159,
+        "lng": 69.16458
+      },
+      "description": "Özbekistondagi eng katta ulgurji bozor — 167 000 kv.m maydonda 3000 ga yaqin dökon va rasta.",
+      "phones": [
+        "+998 78 150 09 90"
+      ],
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap way/134214389 (Abu-Saxiy chinni bozor); Bunyodkor köçasi bo'yiça qidiruv ~340 m ichida. Iş vaqti tekşirilmagan.",
+      "slug": "abu-sahiy-bozori",
+      "nameStandard": "Abu Sahiy Bozori",
+      "nameAscii": "Abu Sahiy Bozori",
+      "searchKey": "abu sahiy bozori bunyodkor shoh kochasi 156a toshkent chilonzor bozor",
+      "categoryTop": "savdo",
+      "categorySub": "bozor"
+    },
+    {
       "name": "Abulqosim Madrasasi",
       "city": "toshkent",
       "category": "diqqatga-sazovor/tarixiy",
@@ -60,6 +110,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Al-Khwarizmi University",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Abduğozi Bahodirhon köçasi 195, Urganç",
+      "location": {
+        "lat": 41.5604,
+        "lng": 60.6271
+      },
+      "description": "Urganç şahridagi universitet.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap node/13629332610. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). OpenStreetMap faqat \"university\" deb belgilagan; maʼlumotni tekşiring. Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "al-khwarizmi-university",
+      "nameStandard": "Al-Khwarizmi University",
+      "nameAscii": "Al-Khwarizmi University",
+      "searchKey": "al khwarizmi university abdugozi bahodirhon kochasi 195 urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
       "name": "Al-Xorazmiy Haykali",
       "city": "xorazm",
       "category": "diqqatga-sazovor/maydon",
@@ -80,28 +152,6 @@ export const CATALOG: {
       "searchKey": "al xorazmiy haykali urganch shahri xorazm viloyati urganch shahri maydon",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "maydon"
-    },
-    {
-      "name": "Alay Bozori",
-      "city": "toshkent",
-      "category": "savdo/bozor",
-      "district": "yunusobod",
-      "address": "Oloy (C-2) mahallasi, Yunusobod tumani, Toşkent",
-      "location": {
-        "lat": 41.31876,
-        "lng": 69.28507
-      },
-      "description": "Toşkentning eng mashhur bozorlaridan biri.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "Manba: OpenStreetMap way/31961842. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan.",
-      "slug": "alay-bozori",
-      "nameStandard": "Alay Bozori",
-      "nameAscii": "Alay Bozori",
-      "searchKey": "alay bozori oloy c 2 mahallasi yunusobod tumani toshkent yunusobod bozor",
-      "categoryTop": "savdo",
-      "categorySub": "bozor"
     },
     {
       "name": "Alişer Navoiy Nomidagi Katta Teatr",
@@ -237,6 +287,30 @@ export const CATALOG: {
       "searchKey": "amir tura madrasasi zargarlar kochasi 85 xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Amity University Tashkent",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "shayxontohur",
+      "address": "Labzak köçasi 70, Toşkent",
+      "location": {
+        "lat": 41.33253,
+        "lng": 69.26426
+      },
+      "phones": [
+        "+998 71 207 90 06"
+      ],
+      "website": "https://amity.uz",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap (nom bo'yiça qidiruv), manzil bilan 43 m ichida mos. Iş vaqti tekşirilmagan.",
+      "slug": "amity-university-tashkent",
+      "nameStandard": "Amity University Tashkent",
+      "nameAscii": "Amity University Tashkent",
+      "searchKey": "amity university tashkent labzak kochasi 70 toshkent shayxontohur universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
     },
     {
       "name": "Anuşaxon Hammomi",
@@ -457,6 +531,28 @@ export const CATALOG: {
       "searchKey": "dost olam madrasasi tashpulatov kochasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Farhod Bozori",
+      "city": "toshkent",
+      "category": "savdo/bozor",
+      "district": "uchtepa",
+      "address": "Farhod köçasi, Toşkent",
+      "location": {
+        "lat": 41.28599,
+        "lng": 69.18506
+      },
+      "description": "Şaharning janubidagi eng yirik bozorlardan biri, uç qismga bölingan; uçinçi qismi ulgurji savdo uçun.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, aniq nom bo'yiça; Farhod köçasi 366 m ichida. tuman manbalarda ziddiyatli — Çilonzor ham, Uçtepa ham körsatiladi. Iş vaqti tekşirilmagan.",
+      "slug": "farhod-bozori",
+      "nameStandard": "Farhod Bozori",
+      "nameAscii": "Farhod Bozori",
+      "searchKey": "farhod bozori farhod kochasi toshkent uchtepa bozor",
+      "categoryTop": "savdo",
+      "categorySub": "bozor"
     },
     {
       "name": "Ğafur Ğulom Nomidagi Park",
@@ -767,6 +863,28 @@ export const CATALOG: {
       "categorySub": "maydon"
     },
     {
+      "name": "Malika Bozori",
+      "city": "toshkent",
+      "category": "savdo/kompyuter",
+      "district": "shayxontohur",
+      "address": "Kiçik Halqa Yöli köçasi 59, Toşkent",
+      "location": {
+        "lat": 41.33818,
+        "lng": 69.27131
+      },
+      "description": "Mamlakatdagi eng katta elektronika va kompyuter bozori — 80 ga yaqin dökon.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap (\"Fleshka texno-bozori (Malika)\"). kategoriya savdo/bozor dan savdo/kompyuter ga özgartirildi — elektronika bozori, oddiy dehqon bozori emas. Iş vaqti tekşirilmagan.",
+      "slug": "malika-bozori",
+      "nameStandard": "Malika Bozori",
+      "nameAscii": "Malika Bozori",
+      "searchKey": "malika bozori kichik halqa yoli kochasi 59 toshkent shayxontohur kompyuter",
+      "categoryTop": "savdo",
+      "categorySub": "kompyuter"
+    },
+    {
       "name": "Matniyoz Devonbegi Madrasasi",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -809,6 +927,74 @@ export const CATALOG: {
       "searchKey": "matpanoboy madrasasi palvon qori kochasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Maʼmun Universiteti",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "xiva-shahri",
+      "address": "Bol-xovuz köçasi 2, Xiva",
+      "location": {
+        "lat": 41.3681,
+        "lng": 60.3392
+      },
+      "description": "Xivadagi Maʼmun universitetining asosiy binosi.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap way/1503509670. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "mamun-universiteti",
+      "nameStandard": "Maʼmun Universiteti",
+      "nameAscii": "Mamun Universiteti",
+      "searchKey": "mamun universiteti bol xovuz kochasi 2 xiva xiva shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Maʼmun Universiteti (Urganç Binosi)",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Sanoatçilar köçasi 9, Urganç",
+      "location": {
+        "lat": 41.5357,
+        "lng": 60.6005
+      },
+      "description": "Maʼmun universitetining Urganç şahridagi binosi.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap way/1503510878. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "mamun-universiteti-urganch-binosi",
+      "nameStandard": "Maʼmun Universiteti (Urganch Binosi)",
+      "nameAscii": "Mamun Universiteti (Urganch Binosi)",
+      "searchKey": "mamun universiteti urganch binosi sanoatchilar kochasi 9 urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "MDIS Tashkent",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "chilonzor",
+      "address": "Bunyodkor şoh köçasi 28, Toşkent",
+      "location": {
+        "lat": 41.26937,
+        "lng": 69.20287
+      },
+      "phones": [
+        "+998 71 271 77 01"
+      ],
+      "website": "https://mdis.uz",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap r2591088 (MDIST); manzil bo'yiça qidiruv 200 m ichida mos. Iş vaqti tekşirilmagan.",
+      "slug": "mdis-tashkent",
+      "nameStandard": "MDIS Tashkent",
+      "nameAscii": "MDIS Tashkent",
+      "searchKey": "mdis tashkent bunyodkor shoh kochasi 28 toshkent chilonzor universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
     },
     {
       "name": "Mediapark Urganç",
@@ -875,6 +1061,30 @@ export const CATALOG: {
       "searchKey": "minor masjidi minor mahallasi yunusobod tumani toshkent yunusobod tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Mirobod Bozori",
+      "city": "toshkent",
+      "category": "savdo/bozor",
+      "district": "mirobod",
+      "address": "Nukus köçasi, Toşkent",
+      "location": {
+        "lat": 41.29105,
+        "lng": 69.27501
+      },
+      "description": "XIX asr örtalarida harbiy gospital yonida paydo bölgan bozor. Katta soyabon ostida — meva-sabzavot, ziravor va mahalliy mahsulotlar.",
+      "phones": [
+        "+998 90 132 10 35"
+      ],
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, aniq nom bo'yiça. iş vaqti bitta manbadan: har kuni 07:00–20:00 — tasdiqlang. Iş vaqti tekşirilmagan.",
+      "slug": "mirobod-bozori",
+      "nameStandard": "Mirobod Bozori",
+      "nameAscii": "Mirobod Bozori",
+      "searchKey": "mirobod bozori nukus kochasi toshkent mirobod bozor",
+      "categoryTop": "savdo",
+      "categorySub": "bozor"
     },
     {
       "name": "Möyi Muborak Madrasasi",
@@ -987,6 +1197,28 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Oloy Bozori",
+      "city": "toshkent",
+      "category": "savdo/bozor",
+      "district": "yunusobod",
+      "address": "Amir Temur şoh köçasi, Oloy bozori, Toşkent",
+      "location": {
+        "lat": 41.31878,
+        "lng": 69.28511
+      },
+      "description": "Şahar markazidagi eng eski bozorlardan biri. Meva-sabzavot, ziravor va sut mahsulotlari bilan maşhur. Abdulla Qodiriy metro bekatidan bir neça daqiqalik yöl.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, aniq nom bo'yiça. iş vaqti manbalarda har xil — joyida tasdiqlang. Iş vaqti tekşirilmagan.",
+      "slug": "oloy-bozori",
+      "nameStandard": "Oloy Bozori",
+      "nameAscii": "Oloy Bozori",
+      "searchKey": "oloy bozori amir temur shoh kochasi oloy bozori toshkent yunusobod bozor",
+      "categoryTop": "savdo",
+      "categorySub": "bozor"
+    },
+    {
       "name": "Oq Masjid (Xiva)",
       "city": "xorazm",
       "category": "diqqatga-sazovor/tarixiy",
@@ -1029,6 +1261,124 @@ export const CATALOG: {
       "searchKey": "oq shayx bobo istehkomi abdullah rahmonov kochasi xiva xiva shahri tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Orqoyin Taʼlim Dargohi",
+      "city": "xorazm",
+      "category": "talim/oquv-markaz",
+      "district": "urganch",
+      "address": "Göybu, Urganç tumani, Xorazm viloyati",
+      "location": {
+        "lat": 41.51495,
+        "lng": 60.60959
+      },
+      "description": "Urganç şahridagi kiberxavfsizlik, ingliz va arab tili akademiyasi. Asosiy filial: markaziy kompyuter laboratoriyasi (6 ta Mac mini) va CTF xonasi.",
+      "phones": [
+        "+998 77 623 25 50",
+        "+998 77 024 25 50"
+      ],
+      "telegram": "@orqoyinTM",
+      "instagram": "orqoyinTM",
+      "website": "https://orqoyin.uz",
+      "logo": "orqoyin-talim-dargohi.webp",
+      "hours": {
+        "mon": [
+          "09:00",
+          "21:00"
+        ],
+        "tue": [
+          "09:00",
+          "21:00"
+        ],
+        "wed": [
+          "09:00",
+          "21:00"
+        ],
+        "thu": [
+          "09:00",
+          "21:00"
+        ],
+        "fri": [
+          "09:00",
+          "21:00"
+        ],
+        "sat": [
+          "09:00",
+          "21:00"
+        ],
+        "sun": [
+          "09:00",
+          "21:00"
+        ]
+      },
+      "photos": [],
+      "status": "published",
+      "note": "Manba: orqoyin.uz (har kuni 9–21, telefon, ijtimoiy tarmoqlar) va Google Maps \"Orqoyin taʼlim\" nuqtasi. Ikki telefon raqami ikkala filial uçun umumiy.",
+      "slug": "orqoyin-talim-dargohi",
+      "nameStandard": "Orqoyin Taʼlim Dargohi",
+      "nameAscii": "Orqoyin Talim Dargohi",
+      "searchKey": "orqoyin talim dargohi goybu urganch tumani xorazm viloyati urganch oquv markaz",
+      "categoryTop": "talim",
+      "categorySub": "oquv-markaz"
+    },
+    {
+      "name": "Orqoyin Taʼlim Dargohi — Savdo Markazi Filiali",
+      "city": "xorazm",
+      "category": "talim/oquv-markaz",
+      "district": "urganch-shahri",
+      "address": "Urganç Siti Mall, Urganç",
+      "location": {
+        "lat": 41.55302,
+        "lng": 60.62365
+      },
+      "description": "Orqoyin akademiyasining ikkinçi filiali (Urganç Siti Mall).",
+      "phones": [
+        "+998 77 623 25 50",
+        "+998 77 024 25 50"
+      ],
+      "telegram": "@orqoyinTM",
+      "instagram": "orqoyinTM",
+      "website": "https://orqoyin.uz",
+      "logo": "orqoyin-talim-dargohi-savdo-markazi-filiali.webp",
+      "hours": {
+        "mon": [
+          "09:00",
+          "21:00"
+        ],
+        "tue": [
+          "09:00",
+          "21:00"
+        ],
+        "wed": [
+          "09:00",
+          "21:00"
+        ],
+        "thu": [
+          "09:00",
+          "21:00"
+        ],
+        "fri": [
+          "09:00",
+          "21:00"
+        ],
+        "sat": [
+          "09:00",
+          "21:00"
+        ],
+        "sun": [
+          "09:00",
+          "21:00"
+        ]
+      },
+      "photos": [],
+      "status": "published",
+      "note": "Manba: orqoyin.uz (har kuni 9–21, telefon, ijtimoiy tarmoqlar) va Google Maps \"Urgench city mall\" nuqtasi. Ikki telefon raqami ikkala filial uçun umumiy.",
+      "slug": "orqoyin-talim-dargohi-savdo-markazi-filiali",
+      "nameStandard": "Orqoyin Taʼlim Dargohi — Savdo Markazi Filiali",
+      "nameAscii": "Orqoyin Talim Dargohi — Savdo Markazi Filiali",
+      "searchKey": "orqoyin talim dargohi savdo markazi filiali urganch siti mall urganch urganch shahri oquv markaz",
+      "categoryTop": "talim",
+      "categorySub": "oquv-markaz"
     },
     {
       "name": "Ota Darvoza",
@@ -1117,6 +1467,54 @@ export const CATALOG: {
       "searchKey": "ozbekiston davlat sanat muzeyi amir temur shoh kochasi 16 toshkent mirobod muzey",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "muzey"
+    },
+    {
+      "name": "Özbekiston Davlat Xoreografiya Akademiyasi Urganç Filiali",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Al-Beruniy köçasi 2a, Urganç",
+      "location": {
+        "lat": 41.5507,
+        "lng": 60.6359
+      },
+      "description": "Özbekiston davlat xoreografiya akademiyasining Urganç filiali.",
+      "phones": [
+        "+998 93 411 94 12"
+      ],
+      "website": "https://uzdxauf.uz/",
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap way/1503399866. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "ozbekiston-davlat-xoreografiya-akademiyasi-urganch-filiali",
+      "nameStandard": "Oʻzbekiston Davlat Xoreografiya Akademiyasi Urganch Filiali",
+      "nameAscii": "Ozbekiston Davlat Xoreografiya Akademiyasi Urganch Filiali",
+      "searchKey": "ozbekiston davlat xoreografiya akademiyasi urganch filiali al beruniy kochasi 2a urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Özbekiston Milliy Universiteti",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "olmazor",
+      "address": "Universitet köçasi 4, Toşkent",
+      "location": {
+        "lat": 41.34991,
+        "lng": 69.20248
+      },
+      "phones": [],
+      "website": "https://nuu.uz",
+      "logo": "ozbekiston-milliy-universiteti.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap w1501491817 (NUUz); manzil bo'yiça qidiruv 150 m ichida mos. Iş vaqti tekşirilmagan.",
+      "slug": "ozbekiston-milliy-universiteti",
+      "nameStandard": "Oʻzbekiston Milliy Universiteti",
+      "nameAscii": "Ozbekiston Milliy Universiteti",
+      "searchKey": "ozbekiston milliy universiteti universitet kochasi 4 toshkent olmazor universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
     },
     {
       "name": "Özbekiston Qurolli Kuçlari Muzeyi",
@@ -1647,6 +2045,30 @@ export const CATALOG: {
       "categorySub": "muzey"
     },
     {
+      "name": "TEAM University",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "yashnobod",
+      "address": "Temur Malik köçasi 146, Toşkent",
+      "location": {
+        "lat": 41.30904,
+        "lng": 69.34436
+      },
+      "phones": [
+        "+998 71 200 20 60"
+      ],
+      "website": "https://teamuni.uz",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan.",
+      "slug": "team-university",
+      "nameStandard": "TEAM University",
+      "nameAscii": "TEAM University",
+      "searchKey": "team university temur malik kochasi 146 toshkent yashnobod universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
       "name": "Temir Yöl Texnikasi Muzeyi",
       "city": "toshkent",
       "category": "diqqatga-sazovor/muzey",
@@ -1757,6 +2179,80 @@ export const CATALOG: {
       "categorySub": "tarixiy"
     },
     {
+      "name": "Toşkent Axborot Texnologiyalari Universiteti",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "yunusobod",
+      "address": "Amir Temur şoh köçasi 108, Toşkent",
+      "location": {
+        "lat": 41.34071,
+        "lng": 69.28784
+      },
+      "phones": [
+        "+998 71 238 64 15"
+      ],
+      "website": "https://tuit.uz",
+      "hours": {
+        "mon": [
+          "08:30",
+          "18:00"
+        ],
+        "tue": [
+          "08:30",
+          "18:00"
+        ],
+        "wed": [
+          "08:30",
+          "18:00"
+        ],
+        "thu": [
+          "08:30",
+          "18:00"
+        ],
+        "fri": [
+          "08:30",
+          "18:00"
+        ],
+        "sat": [
+          "08:30",
+          "18:00"
+        ],
+        "sun": "closed"
+      },
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan.",
+      "slug": "toshkent-axborot-texnologiyalari-universiteti",
+      "nameStandard": "Toshkent Axborot Texnologiyalari Universiteti",
+      "nameAscii": "Toshkent Axborot Texnologiyalari Universiteti",
+      "searchKey": "toshkent axborot texnologiyalari universiteti amir temur shoh kochasi 108 toshkent yunusobod universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Toşkent Axborot Texnologiyalari Universiteti Urganç Filiali",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Al-Xorazmiy köçasi, Urganç",
+      "location": {
+        "lat": 41.5702,
+        "lng": 60.632
+      },
+      "description": "Toşkent axborot texnologiyalari universitetining Urganç filiali.",
+      "phones": [],
+      "website": "https://www.urgench-tuit.uz/",
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap way/462282590. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "toshkent-axborot-texnologiyalari-universiteti-urganch-filiali",
+      "nameStandard": "Toshkent Axborot Texnologiyalari Universiteti Urganch Filiali",
+      "nameAscii": "Toshkent Axborot Texnologiyalari Universiteti Urganch Filiali",
+      "searchKey": "toshkent axborot texnologiyalari universiteti urganch filiali al xorazmiy kochasi urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
       "name": "Toşkent Botanika Boği",
       "city": "toshkent",
       "category": "diqqatga-sazovor/maydon",
@@ -1779,6 +2275,80 @@ export const CATALOG: {
       "categorySub": "maydon"
     },
     {
+      "name": "Toşkent Davlat Iqtisodiyot Universiteti",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "chilonzor",
+      "address": "Islom Karimov köçasi 49, Toşkent",
+      "location": {
+        "lat": 41.30892,
+        "lng": 69.24915
+      },
+      "phones": [
+        "+998 71 239 01 49"
+      ],
+      "website": "https://tsue.uz",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. tuman tasdiqlanmagan. Iş vaqti tekşirilmagan.",
+      "slug": "toshkent-davlat-iqtisodiyot-universiteti",
+      "nameStandard": "Toshkent Davlat Iqtisodiyot Universiteti",
+      "nameAscii": "Toshkent Davlat Iqtisodiyot Universiteti",
+      "searchKey": "toshkent davlat iqtisodiyot universiteti islom karimov kochasi 49 toshkent chilonzor universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Toşkent Davlat Texnika Universiteti",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "olmazor",
+      "address": "Universitet köçasi 2, Toşkent",
+      "location": {
+        "lat": 41.35325,
+        "lng": 69.20516
+      },
+      "phones": [
+        "+998 71 207 44 45"
+      ],
+      "website": "https://tdtu.uz",
+      "logo": "toshkent-davlat-texnika-universiteti.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan.",
+      "slug": "toshkent-davlat-texnika-universiteti",
+      "nameStandard": "Toshkent Davlat Texnika Universiteti",
+      "nameAscii": "Toshkent Davlat Texnika Universiteti",
+      "searchKey": "toshkent davlat texnika universiteti universitet kochasi 2 toshkent olmazor universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Toşkent Davlat Yuridik Universiteti",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "yunusobod",
+      "address": "Sayilgoh köçasi 35, Toşkent",
+      "location": {
+        "lat": 41.31091,
+        "lng": 69.27752
+      },
+      "phones": [
+        "+998 71 233 66 36"
+      ],
+      "website": "https://tsul.uz",
+      "logo": "toshkent-davlat-yuridik-universiteti.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. tuman tasdiqlanmagan (Sayilgoh 35 — Mirobod bölişi mumkin). Iş vaqti tekşirilmagan.",
+      "slug": "toshkent-davlat-yuridik-universiteti",
+      "nameStandard": "Toshkent Davlat Yuridik Universiteti",
+      "nameAscii": "Toshkent Davlat Yuridik Universiteti",
+      "searchKey": "toshkent davlat yuridik universiteti sayilgoh kochasi 35 toshkent yunusobod universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
       "name": "Toşkent Hayvonot Boği",
       "city": "toshkent",
       "category": "diqqatga-sazovor/maydon",
@@ -1799,6 +2369,30 @@ export const CATALOG: {
       "searchKey": "toshkent hayvonot bogi bogishamol kochasi 232a toshkent yunusobod maydon",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "maydon"
+    },
+    {
+      "name": "Toşkent Pediatriya Tibbiyot Instituti",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "yunusobod",
+      "address": "Boğişamol köçasi 223, Toşkent",
+      "location": {
+        "lat": 41.35461,
+        "lng": 69.33185
+      },
+      "phones": [
+        "+998 71 262 34 22"
+      ],
+      "website": "https://tashpmi.uz",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan.",
+      "slug": "toshkent-pediatriya-tibbiyot-instituti",
+      "nameStandard": "Toshkent Pediatriya Tibbiyot Instituti",
+      "nameAscii": "Toshkent Pediatriya Tibbiyot Instituti",
+      "searchKey": "toshkent pediatriya tibbiyot instituti bogishamol kochasi 223 toshkent yunusobod universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
     },
     {
       "name": "Toşkent Planetariyi",
@@ -1966,6 +2560,58 @@ export const CATALOG: {
       "categorySub": "manzara"
     },
     {
+      "name": "Urganç Davlat Pedagogika Instituti",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Gurlan köçasi 1-a, Urganç",
+      "location": {
+        "lat": 41.5673,
+        "lng": 60.6173
+      },
+      "description": "Urganç şahridagi pedagogika oliy taʼlim muassasasi.",
+      "phones": [
+        "+998 62 226 18 32"
+      ],
+      "website": "https://www.urspi.uz/",
+      "logo": "urganch-davlat-pedagogika-instituti.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap way/1501827864. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "urganch-davlat-pedagogika-instituti",
+      "nameStandard": "Urganch Davlat Pedagogika Instituti",
+      "nameAscii": "Urganch Davlat Pedagogika Instituti",
+      "searchKey": "urganch davlat pedagogika instituti gurlan kochasi 1 a urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Urganç Davlat Tibbiyot Instituti",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Al-Xorazmiy köçasi 28, Urganç",
+      "location": {
+        "lat": 41.5483,
+        "lng": 60.6336
+      },
+      "description": "Urganç şahridagi tibbiyot oliy taʼlim muassasasi.",
+      "phones": [
+        "+998 62 224 84 84"
+      ],
+      "website": "https://urdti.uz/",
+      "logo": "urganch-davlat-tibbiyot-instituti.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap relation/7316181. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "urganch-davlat-tibbiyot-instituti",
+      "nameStandard": "Urganch Davlat Tibbiyot Instituti",
+      "nameAscii": "Urganch Davlat Tibbiyot Instituti",
+      "searchKey": "urganch davlat tibbiyot instituti al xorazmiy kochasi 28 urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
       "name": "Urganç Dehqon Bozori",
       "city": "xorazm",
       "category": "savdo/bozor",
@@ -1988,6 +2634,54 @@ export const CATALOG: {
       "categorySub": "bozor"
     },
     {
+      "name": "Urganç Innovatsion Universiteti",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Gurlan köçasi, Urganç",
+      "location": {
+        "lat": 41.5697,
+        "lng": 60.614
+      },
+      "description": "Urganç şahridagi innovatsion universitet.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap node/11875865553. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "urganch-innovatsion-universiteti",
+      "nameStandard": "Urganch Innovatsion Universiteti",
+      "nameAscii": "Urganch Innovatsion Universiteti",
+      "searchKey": "urganch innovatsion universiteti gurlan kochasi urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Urganç RANCH Texnologiya Universiteti",
+      "city": "xorazm",
+      "category": "talim/universitet",
+      "district": "urganch-shahri",
+      "address": "Xonqa köçasi 26, Urganç",
+      "location": {
+        "lat": 41.5427,
+        "lng": 60.6205
+      },
+      "description": "Urganç şahridagi texnologiya universiteti.",
+      "phones": [
+        "+998 62 227 77 72"
+      ],
+      "website": "https://www.utu-ranch.uz/",
+      "logo": "urganch-ranch-texnologiya-universiteti.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Manba: OpenStreetMap way/1503737557. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan.",
+      "slug": "urganch-ranch-texnologiya-universiteti",
+      "nameStandard": "Urganch RANCH Texnologiya Universiteti",
+      "nameAscii": "Urganch RANCh Texnologiya Universiteti",
+      "searchKey": "urganch ranch texnologiya universiteti xonqa kochasi 26 urganch urganch shahri universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
       "name": "Uspenskiy Sobori",
       "city": "toshkent",
       "category": "diqqatga-sazovor/tarixiy",
@@ -2008,6 +2702,55 @@ export const CATALOG: {
       "searchKey": "uspenskiy sobori avliyoota kochasi toshkent mirobod tarixiy",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "tarixiy"
+    },
+    {
+      "name": "Webster University in Tashkent",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "shayxontohur",
+      "address": "Alişer Navoiy köçasi 13, Toşkent",
+      "location": {
+        "lat": 41.32005,
+        "lng": 69.2616
+      },
+      "phones": [
+        "+998 71 241 33 00"
+      ],
+      "website": "https://webster.uz",
+      "logo": "webster-university-in-tashkent.webp",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, aniq nom bo'yiça. Iş vaqti tekşirilmagan.",
+      "slug": "webster-university-in-tashkent",
+      "nameStandard": "Webster University in Tashkent",
+      "nameAscii": "Webster University in Tashkent",
+      "searchKey": "webster university in tashkent alisher navoiy kochasi 13 toshkent shayxontohur universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
+    },
+    {
+      "name": "Westminster International University in Tashkent",
+      "city": "toshkent",
+      "category": "talim/universitet",
+      "district": "mirobod",
+      "address": "Istiqbol köçasi 12, Toşkent",
+      "location": {
+        "lat": 41.30661,
+        "lng": 69.28182
+      },
+      "phones": [
+        "+998 71 238 74 00"
+      ],
+      "website": "https://www.wiut.uz",
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan.",
+      "slug": "westminster-international-university-in-tashkent",
+      "nameStandard": "Westminster International University in Tashkent",
+      "nameAscii": "Westminster International University in Tashkent",
+      "searchKey": "westminster international university in tashkent istiqbol kochasi 12 toshkent mirobod universitet",
+      "categoryTop": "talim",
+      "categorySub": "universitet"
     },
     {
       "name": "Xon Dorixonasi",
@@ -2096,6 +2839,28 @@ export const CATALOG: {
       "searchKey": "yangi ozbekiston parki chingildi yashnobod tumani toshkent yashnobod maydon",
       "categoryTop": "diqqatga-sazovor",
       "categorySub": "maydon"
+    },
+    {
+      "name": "Yangiobod Bozori",
+      "city": "toshkent",
+      "category": "savdo/bozor",
+      "district": "yashnobod",
+      "address": "Quyi Talarik köçasi 1, Toşkent",
+      "location": {
+        "lat": 41.29134,
+        "lng": 69.35876
+      },
+      "description": "Faqat şanba va yakşanba işlaydigan eski buyumlar bozori (\"Tezikovka\"). Katta ombor majmuasida joylaşgan.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "Koordinata: OpenStreetMap, aniq nom bo'yiça. Tuman OpenStreetMap chegarasi böyiça (manbalarda eski \"Hamza\" nomi uçraydi); iş vaqti — faqat dam oliş kunlari, aniq soatlar topilmadi. Iş vaqti tekşirilmagan.",
+      "slug": "yangiobod-bozori",
+      "nameStandard": "Yangiobod Bozori",
+      "nameAscii": "Yangiobod Bozori",
+      "searchKey": "yangiobod bozori quyi talarik kochasi 1 toshkent yashnobod bozor",
+      "categoryTop": "savdo",
+      "categorySub": "bozor"
     },
     {
       "name": "Yoqubboy Xoja Madrasasi",
@@ -2462,5 +3227,5 @@ export const CATALOG: {
       }
     }
   ],
-  "pendingCount": 31
+  "pendingCount": 14
 }

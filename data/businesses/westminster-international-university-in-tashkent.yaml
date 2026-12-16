@@ -4,5 +4,8 @@ district: mirobod
 address: "Istiqbol köçasi 12, Toşkent"
 phones: ["+998 71 238 74 00"]
 website: "https://www.wiut.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+location:
+  lat: 41.30661
+  lng: 69.28182
+status: published
+note: "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. Iş vaqti tekşirilmagan."

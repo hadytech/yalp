@@ -4,5 +4,6 @@ district: uchtepa
 address: "Kiçik Halqa Yöli köçasi 21A, Toşkent"
 phones: ["+998 71 230 12 91"]
 website: "https://uzswlu.uz"
+logo: ozbekiston-davlat-jahon-tillari-universiteti.webp
 status: draft
 note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."

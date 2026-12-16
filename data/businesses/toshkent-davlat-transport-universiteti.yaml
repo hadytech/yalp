@@ -4,5 +4,6 @@ district: mirobod
 address: "Temiryölçilar köçasi 1, Toşkent"
 phones: ["+998 71 299 00 01"]
 website: "https://tstu.uz"
+logo: toshkent-davlat-transport-universiteti.webp
 status: draft
 note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."

@@ -4,5 +4,6 @@ district: mirzo-ulugbek
 address: "Amir Temur şoh köçasi 20, Toşkent"
 phones: ["+998 71 233 34 24"]
 website: "https://tsuos.uz"
+logo: toshkent-davlat-sharqshunoslik-universiteti.webp
 status: draft
 note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring); ikki manzil uçraydi: Amir Temur 20 va Ziyolilar 33 — qaysi bino asosiy ekanini tekşiring."

@@ -1,0 +1,14 @@
+name: "Urganç Davlat Tibbiyot Instituti"
+city: xorazm
+category: "talim/universitet"
+district: urganch-shahri
+address: "Al-Xorazmiy köçasi 28, Urganç"
+location:
+  lat: 41.54830
+  lng: 60.63360
+description: "Urganç şahridagi tibbiyot oliy taʼlim muassasasi."
+phones: ["+998 62 224 84 84"]
+website: "https://urdti.uz/"
+logo: urganch-davlat-tibbiyot-instituti.webp
+status: published
+note: "Manba: OpenStreetMap relation/7316181. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan."

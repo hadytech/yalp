@@ -1,0 +1,14 @@
+name: "Urganç RANCH Texnologiya Universiteti"
+city: xorazm
+category: "talim/universitet"
+district: urganch-shahri
+address: "Xonqa köçasi 26, Urganç"
+location:
+  lat: 41.54270
+  lng: 60.62050
+description: "Urganç şahridagi texnologiya universiteti."
+phones: ["+998 62 227 77 72"]
+website: "https://www.utu-ranch.uz/"
+logo: urganch-ranch-texnologiya-universiteti.webp
+status: published
+note: "Manba: OpenStreetMap way/1503737557. Koordinata, manzil, sayt va telefon — OpenStreetMap (ODbL). Oliy taʼlim muassasalari röyxati OpenStreetMap'da belgilanganlar böyiça; rasmiy röyxat bilan solişturilsin. Iş vaqti tekşirilmagan."

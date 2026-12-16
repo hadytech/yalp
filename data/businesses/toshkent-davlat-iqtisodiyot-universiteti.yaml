@@ -1,7 +1,11 @@
 name: "Toşkent Davlat Iqtisodiyot Universiteti"
 category: "talim/universitet"
+district: chilonzor
 address: "Islom Karimov köçasi 49, Toşkent"
 phones: ["+998 71 239 01 49"]
 website: "https://tsue.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring); tuman tasdiqlanmagan."
+location:
+  lat: 41.30892
+  lng: 69.24915
+status: published
+note: "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. tuman tasdiqlanmagan. Iş vaqti tekşirilmagan."

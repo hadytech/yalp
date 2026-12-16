@@ -4,5 +4,8 @@ district: shayxontohur
 address: "Labzak köçasi 70, Toşkent"
 phones: ["+998 71 207 90 06"]
 website: "https://amity.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+location:
+  lat: 41.33253
+  lng: 69.26426
+status: published
+note: "Koordinata: OpenStreetMap (nom bo'yiça qidiruv), manzil bilan 43 m ichida mos. Iş vaqti tekşirilmagan."

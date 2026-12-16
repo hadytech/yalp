@@ -4,5 +4,6 @@ district: mirzo-ulugbek
 address: "Milliy Boğ köçasi 264, Toşkent"
 phones: ["+998 71 200 05 22"]
 website: "https://centralasian.uz"
+logo: akfa-university.webp
 status: draft
 note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring); 2023-yilda Central Asian University (CAU) deb qayta nomlangan — nomni va slugni qayta körib çiqing."

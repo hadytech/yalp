@@ -4,5 +4,6 @@ district: mirzo-ulugbek
 address: "Ziyolilar köçasi 9, Toşkent"
 phones: ["+998 71 269 00 58"]
 website: "https://inha.uz"
+logo: inha-university-in-tashkent.webp
 status: draft
 note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."

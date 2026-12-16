@@ -4,5 +4,8 @@ district: chilonzor
 address: "Bunyodkor şoh köçasi 28, Toşkent"
 phones: ["+998 71 271 77 01"]
 website: "https://mdis.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."
+location:
+  lat: 41.26937
+  lng: 69.20287
+status: published
+note: "Koordinata: OpenStreetMap r2591088 (MDIST); manzil bo'yiça qidiruv 200 m ichida mos. Iş vaqti tekşirilmagan."

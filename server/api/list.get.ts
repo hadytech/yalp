@@ -54,6 +54,7 @@ export default defineEventHandler(async (event) => {
     city: b.city,
     price: b.price,
     photo: b.photos[0]?.file ?? null,
+    logo: (b as { logo?: string }).logo ?? null,
   })
 
   // The home page needs eight rows and some counts, not the whole

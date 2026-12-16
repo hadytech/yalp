@@ -4,5 +4,6 @@ district: shayxontohur
 address: "Alişer Navoiy köçasi 32, Toşkent"
 phones: ["+998 71 244 79 20"]
 website: "https://tkti.uz"
+logo: toshkent-kimyo-texnologiya-instituti.webp
 status: draft
 note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring)."

@@ -1,7 +1,12 @@
 name: "Toşkent Davlat Yuridik Universiteti"
 category: "talim/universitet"
+district: yunusobod
 address: "Sayilgoh köçasi 35, Toşkent"
 phones: ["+998 71 233 66 36"]
 website: "https://tsul.uz"
-status: draft
-note: "TEKŞIRILSIN: koordinata kerak (xaritadan olib `npm run entry` ga joylaştiring); tuman tasdiqlanmagan (Sayilgoh 35 — Mirobod bölişi mumkin)."
+logo: toshkent-davlat-yuridik-universiteti.webp
+location:
+  lat: 41.31091
+  lng: 69.27752
+status: published
+note: "Koordinata: OpenStreetMap, nom va manzil bo'yiça qidiruv bir joyni körsatdi. tuman tasdiqlanmagan (Sayilgoh 35 — Mirobod bölişi mumkin). Iş vaqti tekşirilmagan."
