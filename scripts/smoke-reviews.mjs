@@ -464,11 +464,11 @@ check('the default city is first and current',
 const otherTab = tabs.nth(1)
 const otherName = (await otherTab.innerText()).trim()
 check('the second tab is Xorazm', /xorazm/i.test(otherName), otherName)
-check('each tab is its own page', (await otherTab.getAttribute('href')) === '/xorazm',
+check('each tab is its own page', (await otherTab.getAttribute('href')) === '/xorazm/royxat',
   String(await otherTab.getAttribute('href')))
 
 // A file, not a filtered render: it has to be right before any JS runs.
-const xorazmHtml = await (await fetch(`${ORIGIN}/xorazm`)).text()
+const xorazmHtml = await (await fetch(`${ORIGIN}/xorazm/royxat`)).text()
 check('the Xorazm page is served as its own document',
   xorazmHtml.includes('Xorazm') && xorazmHtml.includes('Şahar tanlaş'))
 
