@@ -1,0 +1,10 @@
+name: "Samarqand Darvoza"
+category: "savdo/savdo-markazi"
+district: shayxontohur
+address: "Qoratoş köçasi 5a, Toşkent"
+location:
+  lat: 41.31627
+  lng: 69.23098
+description: "Toşkentdagi savdo majmuasi."
+status: published
+note: "Manba: OpenStreetMap way/241233098. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

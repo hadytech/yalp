@@ -1,0 +1,10 @@
+name: "Toşkent Siti Mall"
+category: "savdo/savdo-markazi"
+district: shayxontohur
+address: "Botir Zokirov köçasi 7, Toşkent"
+location:
+  lat: 41.31629
+  lng: 69.25244
+description: "Toşkent Siti hududidagi savdo markazi."
+status: published
+note: "Manba: OpenStreetMap way/1056268200. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

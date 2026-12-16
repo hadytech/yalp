@@ -194,7 +194,7 @@ export function loadBusinesses(): { businesses: Business[]; issues: Issue[] } {
     seen.set(b.searchKey, b.slug)
   }
 
-  businesses.sort((a, b) => a.name.localeCompare(b.name))
+  businesses.sort((a, b) => a.name.localeCompare(b.name, 'en'))
   return { businesses, issues }
 }
 

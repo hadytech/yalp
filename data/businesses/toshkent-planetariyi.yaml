@@ -1,0 +1,10 @@
+name: "Toşkent Planetariyi"
+category: "diqqatga-sazovor/muzey"
+district: olmazor
+address: "Zarqaynar köçasi 6, Toşkent"
+location:
+  lat: 41.32662
+  lng: 69.24219
+description: "Toşkentdagi planetariy: osmon va koinot haqida namoyişlar."
+status: published
+note: "Manba: OpenStreetMap way/144714783. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

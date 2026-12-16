@@ -1,0 +1,11 @@
+name: "Xorazm Tabiat Muzeyi"
+city: xorazm
+category: "diqqatga-sazovor/muzey"
+district: xiva-shahri
+address: "Palvon Qori köçasi, Xiva"
+location:
+  lat: 41.37738
+  lng: 60.36109
+description: "Xivadagi tabiat muzeyi."
+status: published
+note: "Manba: OpenStreetMap node/4886614123. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

@@ -1,0 +1,10 @@
+name: "Compass Mall"
+category: "savdo/savdo-markazi"
+district: bektemir
+address: "Farğona Yöli 17, Toşkent"
+location:
+  lat: 41.23904
+  lng: 69.32857
+description: "Toşkentdagi savdo markazi."
+status: published
+note: "Manba: OpenStreetMap way/637541617. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

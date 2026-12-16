@@ -1,0 +1,10 @@
+name: "Özbek Milliy Akademik Drama Teatri"
+category: "diqqatga-sazovor/teatr"
+district: shayxontohur
+address: "Navoiy şoh köçasi 34, Toşkent"
+location:
+  lat: 41.32273
+  lng: 69.24529
+description: "Toşkentdagi özbek drama teatri."
+status: published
+note: "Manba: OpenStreetMap way/32133277 wd:Q24934965; Wikidata Q24934965. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

@@ -1,0 +1,11 @@
+name: "Çodra Hovli"
+city: xorazm
+category: "diqqatga-sazovor/tarixiy"
+district: xiva
+address: "Xiva tumani, Xorazm viloyati"
+location:
+  lat: 41.38299
+  lng: 60.48333
+description: "Xiva tumanidagi tarixiy hovli."
+status: published
+note: "Manba: OpenStreetMap node/6618132473. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."

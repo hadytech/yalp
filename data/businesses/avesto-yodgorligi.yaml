@@ -1,0 +1,11 @@
+name: "Avesto Yodgorligi"
+city: xorazm
+category: "diqqatga-sazovor/maydon"
+district: urganch-shahri
+address: "Avesto köçasi, Urganç"
+location:
+  lat: 41.54710
+  lng: 60.62625
+description: "Avesto kitobiga bağişlangan yodgorlik."
+status: published
+note: "Manba: OpenStreetMap node/4527550419. Koordinata, manzil va tuman — OpenStreetMap (ODbL). Tanlov: ommabop va tanilgan joylar (ochiq maʼlumotda tashrif sonlari yöq). Iş vaqti va aloqa tekşirilmagan."
