@@ -227,6 +227,11 @@ export default defineNuxtConfig({
    * second half-measure that looks like coverage.
    */
   routeRules: staticBuild ? {} : {
+    // Metro stations whose official names changed or were corrected: the old addresses keep working.
+    '/b/almas-metro-bekati': { redirect: { to: '/b/olmos-metro-bekati', statusCode: 301 } },
+    '/b/tolarik-metro-bekati': { redirect: { to: '/b/tolariq-metro-bekati', statusCode: 301 } },
+    '/b/qipchok-metro-bekati': { redirect: { to: '/b/qipchoq-metro-bekati', statusCode: 301 } },
+    '/b/mingorik-metro-bekati': { redirect: { to: '/b/ming-orik-metro-bekati', statusCode: 301 } },
     /**
      * Applied to everything the server renders.
      *

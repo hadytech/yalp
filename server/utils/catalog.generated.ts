@@ -5262,28 +5262,6 @@ export const CATALOG: {
       "categorySub": "maktab"
     },
     {
-      "name": "106-maktab",
-      "city": "toshkent",
-      "category": "talim/maktab",
-      "district": "uchtepa",
-      "address": "Uçtepa tumani, Toşkent",
-      "location": {
-        "lat": 41.3251,
-        "lng": 69.18767
-      },
-      "description": "Uçtepadagi maktab.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap way/408823198 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "106-maktab-uctepa",
-      "nameStandard": "106-maktab",
-      "nameAscii": "106-maktab",
-      "searchKey": "106 maktab uchtepa tumani toshkent uchtepa maktab",
-      "categoryTop": "talim",
-      "categorySub": "maktab"
-    },
-    {
       "name": "107",
       "city": "toshkent",
       "category": "talim/bogcha",
@@ -7311,6 +7289,28 @@ export const CATALOG: {
       "categorySub": "maktab"
     },
     {
+      "name": "19-maktab",
+      "city": "toshkent",
+      "category": "talim/maktab",
+      "district": "yashnobod",
+      "address": "Yaşnobod tumani, Toşkent",
+      "location": {
+        "lat": 41.33302,
+        "lng": 69.40657
+      },
+      "description": "Yaşnoboddagi maktab.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap way/1085844410 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "343-maktab-yasnobod",
+      "nameStandard": "19-maktab",
+      "nameAscii": "19-maktab",
+      "searchKey": "19 maktab yashnobod tumani toshkent yashnobod maktab",
+      "categoryTop": "talim",
+      "categorySub": "maktab"
+    },
+    {
       "name": "19-Maktab",
       "city": "xorazm",
       "category": "talim/maktab",
@@ -7933,28 +7933,6 @@ export const CATALOG: {
       "searchKey": "202 boychechak yunusobod tumani toshkent yunusobod bogcha",
       "categoryTop": "talim",
       "categorySub": "bogcha"
-    },
-    {
-      "name": "203-maktab",
-      "city": "toshkent",
-      "category": "talim/maktab",
-      "district": "uchtepa",
-      "address": "Uçtepa tumani, Toşkent",
-      "location": {
-        "lat": 41.27082,
-        "lng": 69.15848
-      },
-      "description": "Uçtepadagi maktab.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap way/172117435 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "203-maktab-uctepa",
-      "nameStandard": "203-maktab",
-      "nameAscii": "203-maktab",
-      "searchKey": "203 maktab uchtepa tumani toshkent uchtepa maktab",
-      "categoryTop": "talim",
-      "categorySub": "maktab"
     },
     {
       "name": "205-maktab",
@@ -11897,28 +11875,6 @@ export const CATALOG: {
       "searchKey": "341 bolalar bogchasi uchtepa tumani toshkent uchtepa bogcha",
       "categoryTop": "talim",
       "categorySub": "bogcha"
-    },
-    {
-      "name": "343-maktab",
-      "city": "toshkent",
-      "category": "talim/maktab",
-      "district": "yashnobod",
-      "address": "Yaşnobod tumani, Toşkent",
-      "location": {
-        "lat": 41.33302,
-        "lng": 69.40657
-      },
-      "description": "Yaşnoboddagi maktab.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap way/1085844410 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "343-maktab-yasnobod",
-      "nameStandard": "343-maktab",
-      "nameAscii": "343-maktab",
-      "searchKey": "343 maktab yashnobod tumani toshkent yashnobod maktab",
-      "categoryTop": "talim",
-      "categorySub": "maktab"
     },
     {
       "name": "345",
@@ -18092,6 +18048,50 @@ export const CATALOG: {
       "categorySub": "maktab"
     },
     {
+      "name": "Akademiçeskiy litsey pri Avtodorojnom institute",
+      "city": "toshkent",
+      "category": "talim/kollej",
+      "district": "uchtepa",
+      "address": "Toşkent halqa avtomobil yöli, Uçtepa tumani, Toşkent",
+      "location": {
+        "lat": 41.26557,
+        "lng": 69.15019
+      },
+      "description": "Uçtepadagi kollej.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap node/4320670196 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "akademiceskiy-litsey-pri-avtodorojnom-institute-uctepa",
+      "nameStandard": "Akademicheskiy litsey pri Avtodorojnom institute",
+      "nameAscii": "Akademicheskiy litsey pri Avtodorojnom institute",
+      "searchKey": "akademicheskiy litsey pri avtodorojnom institute toshkent halqa avtomobil yoli uchtepa tumani toshkent uchtepa kollej",
+      "categoryTop": "talim",
+      "categorySub": "kollej"
+    },
+    {
+      "name": "Akademiçeskiy litsey pri Taşkentskom Gosudarstvennom Institute Vostokovedeniya",
+      "city": "toshkent",
+      "category": "talim/kollej",
+      "district": "olmazor",
+      "address": "Olmazor tumani, Toşkent",
+      "location": {
+        "lat": 41.35113,
+        "lng": 69.25129
+      },
+      "description": "Olmazordagi kollej.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap way/377459505 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "akademiceskiy-litsey-pri-taskentskom-gosudarstvennom-institute-vostokovedeniya-o",
+      "nameStandard": "Akademicheskiy litsey pri Tashkentskom Gosudarstvennom Institute Vostokovedeniya",
+      "nameAscii": "Akademicheskiy litsey pri Tashkentskom Gosudarstvennom Institute Vostokovedeniya",
+      "searchKey": "akademicheskiy litsey pri tashkentskom gosudarstvennom institute vostokovedeniya olmazor tumani toshkent olmazor kollej",
+      "categoryTop": "talim",
+      "categorySub": "kollej"
+    },
+    {
       "name": "Akademiçeskiy litsey pri UzGUMYa №2",
       "city": "toshkent",
       "category": "talim/kollej",
@@ -18133,50 +18133,6 @@ export const CATALOG: {
       "nameStandard": "Akademicheskiy litsey pri UzGUMYa №3",
       "nameAscii": "Akademicheskiy litsey pri UzGUMYa №3",
       "searchKey": "akademicheskiy litsey pri uzgumya 3 yakkasaroy tumani toshkent yakkasaroy kollej",
-      "categoryTop": "talim",
-      "categorySub": "kollej"
-    },
-    {
-      "name": "Akademicheskiy litsey pri Avtodorojnom institute",
-      "city": "toshkent",
-      "category": "talim/kollej",
-      "district": "uchtepa",
-      "address": "Toşkent halqa avtomobil yöli, Uçtepa tumani, Toşkent",
-      "location": {
-        "lat": 41.26557,
-        "lng": 69.15019
-      },
-      "description": "Uçtepadagi kollej.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap node/4320670196 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "akademiceskiy-litsey-pri-avtodorojnom-institute-uctepa",
-      "nameStandard": "Akademicheskiy litsey pri Avtodorojnom institute",
-      "nameAscii": "Akademicheskiy litsey pri Avtodorojnom institute",
-      "searchKey": "akademicheskiy litsey pri avtodorojnom institute toshkent halqa avtomobil yoli uchtepa tumani toshkent uchtepa kollej",
-      "categoryTop": "talim",
-      "categorySub": "kollej"
-    },
-    {
-      "name": "Akademicheskiy litsey pri Tashkentskom Gosudarstvennom Institute Vostokovedeniya",
-      "city": "toshkent",
-      "category": "talim/kollej",
-      "district": "olmazor",
-      "address": "Olmazor tumani, Toşkent",
-      "location": {
-        "lat": 41.35113,
-        "lng": 69.25129
-      },
-      "description": "Olmazordagi kollej.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap way/377459505 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "akademiceskiy-litsey-pri-taskentskom-gosudarstvennom-institute-vostokovedeniya-o",
-      "nameStandard": "Akademicheskiy litsey pri Tashkentskom Gosudarstvennom Institute Vostokovedeniya",
-      "nameAscii": "Akademicheskiy litsey pri Tashkentskom Gosudarstvennom Institute Vostokovedeniya",
-      "searchKey": "akademicheskiy litsey pri tashkentskom gosudarstvennom institute vostokovedeniya olmazor tumani toshkent olmazor kollej",
       "categoryTop": "talim",
       "categorySub": "kollej"
     },
@@ -25678,7 +25634,7 @@ export const CATALOG: {
       "categorySub": "maktab"
     },
     {
-      "name": "Barkamol Avlod Childrenʼs School",
+      "name": "Barkamol Avlod Children's School",
       "city": "toshkent",
       "category": "talim/maktab",
       "district": "yashnobod",
@@ -25691,9 +25647,9 @@ export const CATALOG: {
       "phones": [],
       "photos": [],
       "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap node/13515690726 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan.",
+      "note": "generated: osm. Manba: OpenStreetMap node/13515690726 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan.",
       "slug": "barkamol-avlod-cildrens-scool-yasnobod",
-      "nameStandard": "Barkamol Avlod Childrenʼs School",
+      "nameStandard": "Barkamol Avlod Children's School",
       "nameAscii": "Barkamol Avlod Childrens School",
       "searchKey": "barkamol avlod childrens school yashnobod tumani toshkent yashnobod maktab",
       "categoryTop": "talim",
@@ -31648,6 +31604,32 @@ export const CATALOG: {
       "categorySub": "klinika"
     },
     {
+      "name": "Çastnaya şkola: Virtus international school",
+      "city": "toshkent",
+      "category": "talim/maktab",
+      "district": "chilonzor",
+      "address": "Arnasoy köçasi 1а/2, Çilonzor tumani, Toşkent",
+      "location": {
+        "lat": 41.2727,
+        "lng": 69.22243
+      },
+      "description": "Çilonzordagi maktab.",
+      "phones": [
+        "+998 55 588 65 55"
+      ],
+      "website": "http://virtusschool.uz",
+      "logo": "castnaya-skola-virtus-international-school-cilonzor.webp",
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap node/14338265802 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "castnaya-skola-virtus-international-school-cilonzor",
+      "nameStandard": "Chastnaya shkola: Virtus international school",
+      "nameAscii": "Chastnaya shkola: Virtus international school",
+      "searchKey": "chastnaya shkola virtus international school arnasoy kochasi 1a 2 chilonzor tumani toshkent chilonzor maktab",
+      "categoryTop": "talim",
+      "categorySub": "maktab"
+    },
+    {
       "name": "Çastniy Det Sad",
       "city": "toshkent",
       "category": "talim/bogcha",
@@ -32242,32 +32224,6 @@ export const CATALOG: {
       "searchKey": "chashma kafe urganch tumani xorazm urganch kafe",
       "categoryTop": "ovqatlanish",
       "categorySub": "kafe"
-    },
-    {
-      "name": "Chastnaya shkola: Virtus international school",
-      "city": "toshkent",
-      "category": "talim/maktab",
-      "district": "chilonzor",
-      "address": "Arnasoy köçasi 1а/2, Çilonzor tumani, Toşkent",
-      "location": {
-        "lat": 41.2727,
-        "lng": 69.22243
-      },
-      "description": "Çilonzordagi maktab.",
-      "phones": [
-        "+998 55 588 65 55"
-      ],
-      "website": "http://virtusschool.uz",
-      "logo": "castnaya-skola-virtus-international-school-cilonzor.webp",
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap node/14338265802 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "castnaya-skola-virtus-international-school-cilonzor",
-      "nameStandard": "Chastnaya shkola: Virtus international school",
-      "nameAscii": "Chastnaya shkola: Virtus international school",
-      "searchKey": "chastnaya shkola virtus international school arnasoy kochasi 1a 2 chilonzor tumani toshkent chilonzor maktab",
-      "categoryTop": "talim",
-      "categorySub": "maktab"
     },
     {
       "name": "Check Point",
@@ -62047,7 +62003,7 @@ export const CATALOG: {
       "categorySub": "dokon"
     },
     {
-      "name": "Lilly Education uchebniy tsentr",
+      "name": "Lilly Education uçebniy tsentr",
       "city": "toshkent",
       "category": "talim/maktab",
       "district": "chilonzor",
@@ -62061,7 +62017,7 @@ export const CATALOG: {
       "website": "https://lilyedu.uz/",
       "photos": [],
       "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap node/3784376588 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
+      "note": "generated: osm. Manba: OpenStreetMap node/3784376588 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
       "slug": "lilly-education-ucebniy-tsentr-cilonzor",
       "nameStandard": "Lilly Education uchebniy tsentr",
       "nameAscii": "Lilly Education uchebniy tsentr",
@@ -76453,28 +76409,6 @@ export const CATALOG: {
       "searchKey": "nur studiya gurlan tumani xorazm gurlan boshqa",
       "categoryTop": "xizmat",
       "categorySub": "boshqa"
-    },
-    {
-      "name": "Nurhayot",
-      "city": "toshkent",
-      "category": "transport/vokzal",
-      "district": "mirzo-ulugbek",
-      "address": "Qodirdon köçasi 38, Mirzo Uluğbek tumani, Toşkent",
-      "location": {
-        "lat": 41.36478,
-        "lng": 69.38679
-      },
-      "description": "Mirzo Uluğbekdagi temir yöl vokzali.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap node/2205078665 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "nurhayot-mirzo-ulugbek",
-      "nameStandard": "Nurhayot",
-      "nameAscii": "Nurhayot",
-      "searchKey": "nurhayot qodirdon kochasi 38 mirzo ulugbek tumani toshkent mirzo ulugbek vokzal",
-      "categoryTop": "transport",
-      "categorySub": "vokzal"
     },
     {
       "name": "Nurjonov Metan",
@@ -91839,6 +91773,28 @@ export const CATALOG: {
       "categorySub": "bogcha"
     },
     {
+      "name": "Şeikh Muhammad Sadyk Muhammad Yusuf",
+      "city": "toshkent",
+      "category": "diqqatga-sazovor/masjid",
+      "district": "chilonzor",
+      "address": "Çilonzor tumani, Toşkent",
+      "location": {
+        "lat": 41.25928,
+        "lng": 69.18644
+      },
+      "description": "Çilonzordagi masjid.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap node/6466250605 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "seikh-muhammad-sadyk-muhammad-yusuf-cilonzor",
+      "nameStandard": "Sheikh Muhammad Sadyk Muhammad Yusuf",
+      "nameAscii": "Sheikh Muhammad Sadyk Muhammad Yusuf",
+      "searchKey": "sheikh muhammad sadyk muhammad yusuf chilonzor tumani toshkent chilonzor masjid",
+      "categoryTop": "diqqatga-sazovor",
+      "categorySub": "masjid"
+    },
+    {
       "name": "Semeynaya poliklinika №3",
       "city": "xorazm",
       "category": "sogliq/klinika",
@@ -92699,28 +92655,6 @@ export const CATALOG: {
       "searchKey": "shax market xonqa tumani xorazm xonqa supermarket",
       "categoryTop": "savdo",
       "categorySub": "supermarket"
-    },
-    {
-      "name": "Sheikh Muhammad Sadyk Muhammad Yusuf",
-      "city": "toshkent",
-      "category": "diqqatga-sazovor/masjid",
-      "district": "chilonzor",
-      "address": "Çilonzor tumani, Toşkent",
-      "location": {
-        "lat": 41.25928,
-        "lng": 69.18644
-      },
-      "description": "Çilonzordagi masjid.",
-      "phones": [],
-      "photos": [],
-      "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap node/6466250605 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan.",
-      "slug": "seikh-muhammad-sadyk-muhammad-yusuf-cilonzor",
-      "nameStandard": "Sheikh Muhammad Sadyk Muhammad Yusuf",
-      "nameAscii": "Sheikh Muhammad Sadyk Muhammad Yusuf",
-      "searchKey": "sheikh muhammad sadyk muhammad yusuf chilonzor tumani toshkent chilonzor masjid",
-      "categoryTop": "diqqatga-sazovor",
-      "categorySub": "masjid"
     },
     {
       "name": "SHER & BEK dökon",
@@ -93869,6 +93803,28 @@ export const CATALOG: {
       "categorySub": "maktab"
     },
     {
+      "name": "şkola №106",
+      "city": "toshkent",
+      "category": "talim/maktab",
+      "district": "uchtepa",
+      "address": "Uçtepa tumani, Toşkent",
+      "location": {
+        "lat": 41.3251,
+        "lng": 69.18767
+      },
+      "description": "Uçtepadagi maktab.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap way/408823198 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "106-maktab-uctepa",
+      "nameStandard": "shkola №106",
+      "nameAscii": "shkola №106",
+      "searchKey": "shkola 106 uchtepa tumani toshkent uchtepa maktab",
+      "categoryTop": "talim",
+      "categorySub": "maktab"
+    },
+    {
       "name": "Şkola №12",
       "city": "xorazm",
       "category": "talim/maktab",
@@ -94485,6 +94441,28 @@ export const CATALOG: {
       "nameStandard": "Shkola №200",
       "nameAscii": "Shkola №200",
       "searchKey": "shkola 200 chilonzor tumani toshkent chilonzor maktab",
+      "categoryTop": "talim",
+      "categorySub": "maktab"
+    },
+    {
+      "name": "Şkola №203",
+      "city": "toshkent",
+      "category": "talim/maktab",
+      "district": "uchtepa",
+      "address": "Uçtepa tumani, Toşkent",
+      "location": {
+        "lat": 41.27082,
+        "lng": 69.15848
+      },
+      "description": "Uçtepadagi maktab.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap way/172117435 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "203-maktab-uctepa",
+      "nameStandard": "Shkola №203",
+      "nameAscii": "Shkola №203",
+      "searchKey": "shkola 203 uchtepa tumani toshkent uchtepa maktab",
       "categoryTop": "talim",
       "categorySub": "maktab"
     },
@@ -111421,6 +111399,28 @@ export const CATALOG: {
       "categorySub": "klinika"
     },
     {
+      "name": "Yalanğoç",
+      "city": "toshkent",
+      "category": "transport/vokzal",
+      "district": "mirzo-ulugbek",
+      "address": "Qodirdon köçasi 38, Mirzo Uluğbek tumani, Toşkent",
+      "location": {
+        "lat": 41.36478,
+        "lng": 69.38679
+      },
+      "description": "Mirzo Uluğbekdagi temir yöl vokzali.",
+      "phones": [],
+      "photos": [],
+      "status": "published",
+      "note": "generated: osm. Manba: OpenStreetMap node/2205078665 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan.",
+      "slug": "nurhayot-mirzo-ulugbek",
+      "nameStandard": "Yalangʻoch",
+      "nameAscii": "Yalangoch",
+      "searchKey": "yalangoch qodirdon kochasi 38 mirzo ulugbek tumani toshkent mirzo ulugbek vokzal",
+      "categoryTop": "transport",
+      "categorySub": "vokzal"
+    },
+    {
       "name": "Yamgibozor DXA",
       "city": "xorazm",
       "category": "xizmat/idora",
@@ -113142,7 +113142,7 @@ export const CATALOG: {
       "categorySub": "masjid"
     },
     {
-      "name": "Yunusabadskiy akademicheskiy litsey pri Tashkentskom institute irrigatsii i melioratsii",
+      "name": "Yunusabadskiy akademiçeskiy litsey pri Taşkentskom institute irrigatsii i melioratsii",
       "city": "toshkent",
       "category": "talim/maktab",
       "district": "yunusobod",
@@ -113155,7 +113155,7 @@ export const CATALOG: {
       "phones": [],
       "photos": [],
       "status": "published",
-      "note": "generated: osm. Manba: OpenStreetMap way/418253279 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
+      "note": "generated: osm. Manba: OpenStreetMap way/418253279 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan.",
       "slug": "yunusabadskiy-akademiceskiy-litsey-pri-taskentskom-institute-irrigatsii-i-melior",
       "nameStandard": "Yunusabadskiy akademicheskiy litsey pri Tashkentskom institute irrigatsii i melioratsii",
       "nameAscii": "Yunusabadskiy akademicheskiy litsey pri Tashkentskom institute irrigatsii i melioratsii",

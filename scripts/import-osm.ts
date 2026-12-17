@@ -13,6 +13,7 @@
 import { readFileSync, writeFileSync, existsSync, readdirSync } from 'node:fs'
 import { join } from 'node:path'
 import { districtAt, type BoundaryFeature } from '../lib/geomap'
+import { nameFromTags } from '../lib/osmname'
 
 const ROOT = process.cwd()
 const dir = process.argv[2]!
@@ -201,7 +202,8 @@ for (const file of readdirSync(dir).filter((f) => /^(mosque|library|books|rail|a
     if (kind === 'rail' && t.railway !== 'station') continue
     if (kind === 'air' && t.aeroway === 'terminal' && els.some((o) => o !== e && o.tags?.aeroway === 'aerodrome')) continue
 
-    const name = spec.chains && brand?.label ? rawName : converted || ENG.test(rawName) ? rawName : fold(rawName)
+    // The same rule the refresher uses (lib/osmname.ts), so an imported name and a re-read one cannot differ.
+    const name = spec.chains && brand?.label ? rawName : nameFromTags(t)!.name
     const street = [t['addr:street'], t['addr:housenumber']].filter(Boolean).join(' ')
     const address = `${street ? fold(street) + ', ' : ''}${dName(district)}${/tumani|şahri/.test(dName(district)) ? '' : ' tumani'}, ${CITY[city]}`
     let slug = ascii(`${name}-${dName(district)}`).slice(0, 80).replace(/-+$/, '')

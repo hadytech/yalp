@@ -1,4 +1,4 @@
-name: "203-maktab"
+name: "Şkola №203"
 city: toshkent
 category: "talim/maktab"
 district: uchtepa
@@ -8,4 +8,4 @@ location:
   lng: 69.15848
 description: "Uçtepadagi maktab."
 status: published
-note: "generated: osm. Manba: OpenStreetMap way/172117435 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."
+note: "generated: osm. Manba: OpenStreetMap way/172117435 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan."

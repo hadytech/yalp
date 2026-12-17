@@ -1,4 +1,4 @@
-name: "106-maktab"
+name: "şkola №106"
 city: toshkent
 category: "talim/maktab"
 district: uchtepa
@@ -8,4 +8,4 @@ location:
   lng: 69.18767
 description: "Uçtepadagi maktab."
 status: published
-note: "generated: osm. Manba: OpenStreetMap way/408823198 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."
+note: "generated: osm. Manba: OpenStreetMap way/408823198 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan."

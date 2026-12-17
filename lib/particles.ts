@@ -46,6 +46,9 @@ export const MAX_PARTICLES = 320
 const sizeFactor = (w: number, h: number) => Math.min(1, (w * h) / (1280 * 800))
 
 /** How many of each kind this weather wants on a screen this size. */
+/** How much of a real snowfall a clear winter sky gets as mood. */
+export const WINTER_MOOD = 0.3
+
 export function planCounts(scene: Scene, w: number, h: number): Partial<Record<Kind, number>> {
   const k = sizeFactor(w, h)
   const plan: Partial<Record<Kind, number>> = {}
@@ -54,6 +57,10 @@ export function planCounts(scene: Scene, w: number, h: number): Partial<Record<K
   if (scene.rain > 0) plan.rain = Math.round(scene.rain * (80 + 160 * k))
   if (scene.snow > 0) plan.snow = Math.round(scene.snow * (60 + 140 * k))
   if (scene.dust) plan.dust = Math.round(40 + 70 * k)
+
+  // Winter mood: even a clear winter sky has a light, slow snowfall, so the season is felt and not only read.
+  // Real precipitation (above) replaces it; fog and rain keep their own look.
+  if (scene.season === 'winter' && calmSky) plan.snow = Math.round(WINTER_MOOD * (60 + 140 * k))
 
   if (scene.wind === 'windy') plan.streak = Math.round(14 + 14 * k)
   if (scene.wind !== 'calm' && calmSky) {

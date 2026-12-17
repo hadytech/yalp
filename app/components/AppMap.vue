@@ -122,7 +122,7 @@ function fetchData() {
 async function start() {
   try {
     const data = fetchData()
-    const [{ default: maplibregl }] = await Promise.all([import('maplibre-gl'), import('maplibre-gl/dist/maplibre-gl.css')])
+    const { default: maplibregl } = await loadMaplibre()
     if (!el.value) return
     mapgl = maplibregl
     const pad = country.value ? 1.5 : 0.6

@@ -17,6 +17,21 @@ describe('what each weather asks for', () => {
   it('a clear day has nothing falling or blowing', () => {
     expect(planCounts(sc({}), 1280, 800)).toEqual({})
   })
+  it('a clear winter day has a light snowfall as mood, much lighter than a real snowfall', () => {
+    const mood = planCounts(sc({}, '2026-12-16T12:00'), 1280, 800)
+    const real = planCounts(sc({ code: 75 }, '2026-12-16T12:00'), 1280, 800)
+    expect(mood.snow).toBeGreaterThan(20)
+    expect(mood.snow!).toBeLessThan(real.snow! / 2)
+    expect(mood.rain).toBeUndefined()
+  })
+  it('no other season gets it', () => {
+    for (const when of ['2026-04-10T12:00', '2026-07-10T12:00', '2026-10-10T12:00']) expect(planCounts(sc({}, when), 1280, 800).snow).toBeUndefined()
+  })
+  it('rain in winter is rain, not snow', () => {
+    const p = planCounts(sc({ code: 63 }, '2026-12-16T12:00'), 1280, 800)
+    expect(p.rain).toBeGreaterThan(50)
+    expect(p.snow).toBeUndefined()
+  })
   it('rain', () => {
     const p = planCounts(sc({ code: 63 }), 1280, 800)
     expect(p.rain).toBeGreaterThan(50)

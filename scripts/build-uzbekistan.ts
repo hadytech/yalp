@@ -187,6 +187,23 @@ for (const m of meta) {
       else {
         const hit = gb.features.findIndex((g, i) => !usedGb.has(i) && inGeo(d.center!.lon, d.center!.lat, g.geometry))
         if (hit >= 0) { usedGb.add(hit); rings = ringsFromGeo(gb.features[hit]!.geometry) }
+        else {
+          // The centre did not land in any outline (a district's centre can sit outside a simplified shape): match by name and kind within this region.
+          const base = dn.replace(/\s+(tumani|şahri|shahri)$/i, '')
+          const byName = gb.features.map((g, i) => ({ g, i })).filter(({ g }) => {
+            const gn = String(g.properties.shapeName ?? '')
+            const gKind = /city$/i.test(gn) ? 'sh' : 't'
+            const gbase = gn.replace(/\s*city$/i, '')
+            const k1 = nameKey(gbase).replace(/kh/g, 'x').replace(/ /g, ''), k2 = nameKey(base).replace(/kh/g, 'x').replace(/ /g, '')
+            // Looser than the dedupe rule: English spellings of Uzbek names differ by several letters (Chinaz / Çinaz, Khavast / Xovos).
+            if (gKind !== kind || !(sameName(gbase, base) || (Math.min(k1.length, k2.length) >= 6 && lev(k1, k2) <= 3))) return false
+            const gr = ringsFromGeo(g.geometry)
+            const c0 = gr.length ? centroid(gr) : null
+            return Boolean(c0 && regionOfPoint(c0[0], c0[1]) === R.slug)
+          })
+          const pick = byName.find(({ i }) => !usedGb.has(i)) ?? byName[0]
+          if (pick) { usedGb.add(pick.i); rings = ringsFromGeo(pick.g.geometry) }
+        }
       }
       emit(dn, d.tags['name:en'], kind, slug, d.tags.wikidata, rings, [d.center!.lon, d.center!.lat])
     }
@@ -264,6 +281,41 @@ for (const e of [...read<Rel[]>('river-geom.json', []), ...read<Rel[]>('amu-geom
   const n = natName(e.tags)
   const n2 = /amu ?dar|amudar|амудар/i.test(`${e.tags.name} ${e.tags['name:en']}`) ? 'Amudaryo' : n
   nat.push({ type: 'Feature', properties: { n: n2, k: 'river' }, geometry: { type: 'MultiLineString', coordinates: s } })
+}
+
+// ------------------------------------------------------------ district populations
+// Wikidata statements dated 2019 or later, matched to a district by where the item is (inside its outline)
+// and, when several items fall in one outline, by name. Nothing is guessed: no match, no number.
+{
+  const file = join(process.cwd(), 'data/osm/uz-district-population.json')
+  const items = existsSync(file) ? (JSON.parse(readFileSync(file, 'utf8')) as { items: { en: string; uz?: string; p: number; y: number; la: number; lo: number }[] }).items : []
+  let attached = 0
+  const byDistrict = new Map<string, { p: number; y: number; score: number }>()
+  for (const it of items) {
+    const inside = districtFeatures.filter((f) => {
+      const polys = (f.geometry as { coordinates: Ring[][] }).coordinates
+      return polys.some(([outer]) => outer && inRingLL(it.lo, it.la, outer))
+    })
+    if (!inside.length) continue
+    const label = (it.uz ?? it.en).replace(/\s+(District|city|tumani|shahri)$/i, '')
+    const named = inside.filter((f) => sameName(String(f.properties!.n).replace(/\s+(tumani|şahri)$/i, ''), label))
+    // A match by name wins; otherwise only an item that is alone in its outline is trusted.
+    const pick = named[0] ?? (inside.length === 1 ? inside[0] : undefined)
+    if (!pick) continue
+    const key = String(pick.properties!.s)
+    const score = (named[0] ? 2 : 1) * 10000 + it.y
+    const cur = byDistrict.get(key)
+    if (!cur || score > cur.score) byDistrict.set(key, { p: it.p, y: it.y, score })
+  }
+  for (const f of districtFeatures) {
+    const v = byDistrict.get(String(f.properties!.s))
+    const props = f.properties as Record<string, unknown>
+    if (!v || props.p) continue
+    props.p = v.p; props.py = v.y; attached++
+    const row = index.find((x) => x.s === props.s)
+    if (row) { row.p = v.p; row.py = v.y }
+  }
+  console.log('district populations attached from Wikidata:', attached)
 }
 
 const fc = (features: GeoJSON.Feature[]) => ({ type: 'FeatureCollection', features })
