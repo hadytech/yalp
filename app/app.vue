@@ -49,11 +49,6 @@ if (!indexable) {
     </div>
     <LazySceneParticles v-if="hydrated && particlesReady" :scene="scene.scene.value" />
 
-    <!-- Wide screens have no top bar; the clock floats at the top centre. -->
-    <div class="pointer-events-none fixed inset-x-0 top-3 z-40 hidden justify-center lg:flex">
-      <ClockBadge pill />
-    </div>
-
     <a
       href="#asosiy"
       class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:m-2 focus:rounded-soft
@@ -81,7 +76,9 @@ if (!indexable) {
 
           <NavRail variant="rail" />
 
-          <div class="mt-auto flex items-center gap-1 pb-2">
+          <!-- Time and weather together at the foot of the sidebar: it used to float over the city tabs. -->
+          <div class="mt-auto flex flex-wrap items-center gap-1.5 pb-2">
+            <ClockBadge pill />
             <WeatherBadge />
             <ThemeToggle />
           </div>

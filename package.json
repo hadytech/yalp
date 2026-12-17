@@ -41,6 +41,7 @@
     "icons": "tsx scripts/vendor-icons.ts",
     "places": "tsx scripts/build-places.ts",
     "xorazm": "tsx scripts/build-xorazm-transit.ts",
+    "names": "tsx scripts/refresh-osm-names.ts",
     "uzbekistan": "tsx scripts/build-uzbekistan.ts"
   },
   "dependencies": {

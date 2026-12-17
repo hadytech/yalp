@@ -174,3 +174,26 @@
   .scene-cloud { transform: translateX(var(--rest, 30vw)); }
   :root { transition: none; }
 }
+
+/* ---- winter mood: frost creeping in from the edges, over the sky and over the map */
+:root[data-season="winter"] .scene::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(120% 90% at 50% 0%, transparent 55%, rgba(205, 228, 255, 0.28) 100%),
+    radial-gradient(120% 90% at 50% 100%, transparent 60%, rgba(205, 228, 255, 0.22) 100%);
+}
+:root[data-season="winter"] .map-page,
+:root[data-season="winter"] .xarita-page { position: relative; }
+:root[data-season="winter"] .map-page::after,
+:root[data-season="winter"] .xarita-page::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 15;
+  pointer-events: none;
+  box-shadow: inset 0 0 90px 12px rgba(205, 228, 255, 0.32), inset 0 0 12px rgba(255, 255, 255, 0.35);
+}
+@media (prefers-reduced-motion: reduce) { :root[data-season="winter"] .map-page::after { box-shadow: inset 0 0 60px 8px rgba(205, 228, 255, 0.25); } }

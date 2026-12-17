@@ -1,4 +1,4 @@
-name: "Nurhayot"
+name: "Yalanğoç"
 city: toshkent
 category: "transport/vokzal"
 district: mirzo-ulugbek
@@ -8,4 +8,4 @@ location:
   lng: 69.38679
 description: "Mirzo Uluğbekdagi temir yöl vokzali."
 status: published
-note: "generated: osm. Manba: OpenStreetMap node/2205078665 (ODbL), 2026-12-16. Iş vaqti va telefon tekşirilmagan."
+note: "generated: osm. Manba: OpenStreetMap node/2205078665 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Iş vaqti va telefon tekşirilmagan."

@@ -1,4 +1,4 @@
-name: "Lilly Education uchebniy tsentr"
+name: "Lilly Education uçebniy tsentr"
 city: toshkent
 category: "talim/maktab"
 district: chilonzor
@@ -9,4 +9,4 @@ location:
 description: "Çilonzordagi maktab."
 website: "https://lilyedu.uz/"
 status: published
-note: "generated: osm. Manba: OpenStreetMap node/3784376588 (ODbL), 2026-12-16. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."
+note: "generated: osm. Manba: OpenStreetMap node/3784376588 (ODbL), 2026-12-16. Nomi 2026-12-17 holatiga yangilandi. Nom kirilldan lotinga özgartirildi. Iş vaqti va telefon tekşirilmagan."

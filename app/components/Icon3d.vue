@@ -30,6 +30,7 @@ const key = computed(() => {
     :height="size"
     loading="lazy"
     decoding="async"
+    fetchpriority="low"
     class="inline-block shrink-0 align-[-0.25em] drop-shadow-sm"
     :style="{ width: size + 'px', height: size + 'px' }"
   >
